@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>株式会社ナノカ｜nanoca inc.</title>
+<meta name="description" content="株式会社ナノカ（nanoca inc.・東京都新宿区）は、声を科学で読み取り、かたちや体験へ翻訳して届ける会社です。声標本 KOE-HYOHON、声名刺、forTUNE STOCK、ぽちコメ、Takeme2mix Studio。">
+<meta property="og:title" content="株式会社ナノカ｜nanoca inc.">
+<meta property="og:description" content="声の宛先を、つくる。声を科学で読み取り、かたちや体験へ翻訳して届ける会社です。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nanoca-japan.github.io/">
+<meta name="theme-color" content="#FBF8F3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2730'/%3E%3Cpath d='M18 44V20l28 24V20' fill='none' stroke='%23E8C98A' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{
+  --bg:#FBF8F3; --paper:#FFFFFF; --ink:#2B2730; --sub:#6B6470; --line:#E9E1D8;
+  --gold:#A8741A; --gold-soft:#F6ECD9; --rose:#B5566F; --rose-soft:#F8E9EE; --teal:#2F7A70; --teal-soft:#E2F1EE;
+  --f-mincho:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;
+  --f-gothic:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-gothic);font-size:16px;line-height:1.9;-webkit-font-smoothing:antialiased;letter-spacing:.02em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(251,248,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font-family:var(--f-mincho);font-weight:700;font-size:20px;text-decoration:none;letter-spacing:.06em;white-space:nowrap}
+.logo small{font-family:var(--f-gothic);font-weight:500;font-size:11px;color:var(--sub);margin-left:8px;letter-spacing:.12em}
+nav.menu{display:flex;gap:20px;font-size:14px}
+nav.menu a{text-decoration:none;color:var(--sub)}
+nav.menu a:hover{color:var(--ink)}
+@media (max-width:640px){nav.menu{display:none}}
+
+.hero{padding:96px 0 88px;position:relative;overflow:hidden}
+.hero .eyebrow{font-size:12px;letter-spacing:.32em;color:var(--gold);font-weight:700}
+.hero h1{font-family:var(--f-mincho);font-weight:700;font-size:clamp(38px,7vw,68px);line-height:1.35;margin:18px 0 22px;letter-spacing:.04em}
+.hero p{max-width:34em;color:var(--sub);font-size:17px;margin:0}
+.wave{position:absolute;right:-40px;top:40px;width:min(520px,70vw);opacity:.9;pointer-events:none}
+@media (max-width:640px){.hero{padding:64px 0 56px}.wave{opacity:.35;right:-120px}}
+
+section{padding:72px 0;border-top:1px solid var(--line)}
+.sec-label{font-size:12px;letter-spacing:.3em;color:var(--gold);font-weight:700;margin:0 0 10px}
+h2{font-family:var(--f-mincho);font-weight:700;font-size:clamp(26px,4vw,36px);line-height:1.5;margin:0 0 24px;letter-spacing:.04em}
+.lead{font-size:17px;max-width:38em;margin:0 0 36px}
+
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:760px){.pillars{grid-template-columns:1fr}}
+.pillar{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:24px}
+.pillar b{display:block;font-size:12px;letter-spacing:.3em;color:var(--gold)}
+.pillar h3{font-family:var(--f-mincho);font-size:21px;margin:6px 0 8px}
+.pillar p{margin:0;color:var(--sub);font-size:15px;line-height:1.8}
+
+.services{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+@media (max-width:760px){.services{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:28px 26px 24px;display:flex;flex-direction:column;gap:10px;position:relative}
+.card.main{grid-column:1 / -1;background:linear-gradient(135deg,#FFFDF8 0%,var(--gold-soft) 100%);border-color:#EBD9B6}
+.card .tag{align-self:flex-start;font-size:11px;letter-spacing:.14em;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--teal-soft);color:var(--teal)}
+.card .tag.prep{background:var(--gold-soft);color:var(--gold)}
+.card h3{font-family:var(--f-mincho);font-size:24px;margin:2px 0 0;line-height:1.4}
+.card h3 small{display:block;font-family:var(--f-gothic);font-size:11px;letter-spacing:.24em;color:var(--sub);font-weight:500;margin-top:4px}
+.card .catch{font-family:var(--f-mincho);font-size:18px;color:var(--rose);margin:4px 0 0}
+.card p{margin:0;font-size:15px;line-height:1.85}
+.card .sizes{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.card .sizes span{font-size:13px;background:var(--paper);border:1px solid #EBD9B6;border-radius:999px;padding:3px 12px}
+.card .more{margin-top:auto;padding-top:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;text-decoration:none;border:1.5px solid var(--ink);border-radius:999px;padding:9px 18px;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn.solid:hover{background:var(--rose);border-color:var(--rose)}
+.note{font-size:13px;color:var(--sub)}
+
+.profile{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:start}
+@media (max-width:760px){.profile{grid-template-columns:1fr;gap:18px}}
+.profile .name{font-family:var(--f-mincho);font-size:30px;font-weight:700;line-height:1.3}
+.profile .name small{display:block;font-family:var(--f-gothic);font-size:12px;letter-spacing:.28em;color:var(--sub);font-weight:500;margin-top:6px}
+.profile .role{margin-top:12px;font-size:14px;color:var(--gold);font-weight:700}
+.profile p{margin:0 0 14px}
+.profile ul{margin:0;padding-left:1.2em;color:var(--sub);font-size:15px}
+
+table.co{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+table.co th,table.co td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+table.co tr:last-child th,table.co tr:last-child td{border-bottom:0}
+table.co th{width:9em;color:var(--sub);font-weight:500;white-space:nowrap}
+@media (max-width:520px){table.co th{width:auto}table.co th,table.co td{display:block;padding:10px 18px}table.co th{padding-bottom:0;border-bottom:0}}
+
+.contact{text-align:center;padding:88px 0}
+.contact h2{margin-bottom:12px}
+.contact p{color:var(--sub);margin:0 auto 28px;max-width:30em}
+
+footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13px;color:var(--sub)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">nanoca<small>株式会社ナノカ</small></a>
+    <nav class="menu" aria-label="ページ内のメニュー">
+      <a href="#about">ナノカについて</a>
+      <a href="#services">しごと</a>
+      <a href="#profile">代表</a>
+      <a href="#company">会社概要</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <svg class="wave" viewBox="0 0 520 260" aria-hidden="true">
+      <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#E8C98A"/><stop offset=".55" stop-color="#D98AA0"/><stop offset="1" stop-color="#7FBFB4"/></linearGradient></defs>
+      <g fill="none" stroke="url(#g)" stroke-linecap="round">
+        <path d="M10 130 C60 60 90 200 140 130 S220 40 270 130 S350 220 400 130 S470 70 510 130" stroke-width="3"/>
+        <path d="M10 130 C70 90 100 175 150 130 S230 75 280 130 S360 190 410 130 S475 100 510 130" stroke-width="2" opacity=".6"/>
+        <path d="M10 130 C80 110 110 150 160 130 S240 105 290 130 S370 160 420 130 S480 118 510 130" stroke-width="1.5" opacity=".4"/>
+      </g>
+    </svg>
+    <div class="wrap">
+      <div class="eyebrow">VOICE × SCIENCE × ART</div>
+      <h1>声の宛先を、<br>つくる。</h1>
+      <p>声は、一瞬で生まれて、一瞬で消えていきます。<br>ナノカは、その声を科学で読み取り、かたちや体験へ翻訳して、届けたい人のもとへ渡す会社です。</p>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <p class="sec-label">ABOUT</p>
+      <h2>科学は、声を測る。<br>ナノカは、その声を翻訳する。</h2>
+      <p class="lead">写真には写真館があります。でも、声にはまだ、残しておく場所がありません。ナノカは、声を聴き、測り、かたちにすることで、声に宛先をつくります。</p>
+      <div class="pillars">
+        <div class="pillar"><b>VOICE</b><h3>声を聴く</h3><p>話す声も、歌う声も。その人だけの響きに、まず耳を澄ませます。</p></div>
+        <div class="pillar"><b>SCIENCE</b><h3>声を測る</h3><p>高さ、抑揚、響きの明るさ。声の特徴を、音響の物差しで読み取ります。</p></div>
+        <div class="pillar"><b>ART</b><h3>かたちにする</h3><p>読み取った声を、手に取れるかたちや、何度でも出会える体験へ翻訳します。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="sec-label">SERVICES</p>
+      <h2>しごと</h2>
+      <div class="services">
+
+        <article class="card main">
+          <span class="tag prep">最初のご依頼の準備中</span>
+          <h3>声標本<small>KOE-HYOHON</small></h3>
+          <p class="catch">声は一度きり、標本は遺る。</p>
+          <p>声を録音して、その音の特徴を測り、乱数を使わない決まった規則で、その人だけの一点物のかたちへ翻訳する受注制作です。同じ声からは、いつでも同じかたちが生まれます。仕上げに、代表の手で花を添えてお届けします。記念日や贈りもの、大切な人の声を手元に置いておきたいときに。</p>
+          <div class="sizes" aria-label="三つの大きさ"><span>トワニサク</span><span>コエニサク</span><span>ニワニサク</span></div>
+          <p class="note">大きさは三つ。価格とご依頼の流れは、お問い合わせください。</p>
+          <div class="more"><a class="btn" href="https://nanoca-japan.github.io/koe-hyohon/" target="_blank" rel="noopener">声標本を見る →</a></div>
+        </article>
+
+        <article class="card">
+          <span class="tag">対面で体験</span>
+          <h3>声名刺<small>KOE-MEISHI</small></h3>
+          <p class="catch">30秒で、声がかたちになる。</p>
+          <p>名刺のQRを読み取って、その場でひとこと吹き込むと、その人の声のかたちが一枚になります。お会いしたときにお見せしている、声標本の小さな入口です。</p>
+        </article>
+
+        <article class="card">
+          <span class="tag">公開中</span>
+          <h3>forTUNE STOCK<small>フォーチュン・ストック</small></h3>
+          <p class="catch">今のわたしが、会いたい音を。</p>
+          <p>歌い手・VTuberのための、音の診断とアーカイブのサービスです。アーティストごとの「店舗」で、リスナーが何度でも、その人の音と出会いなおせます。</p>
+          <div class="more"><a class="btn" href="https://nanoca-japan.github.io/fortunestock/" target="_blank" rel="noopener">forTUNE STOCK を見る →</a></div>
+        </article>
+
+        <article class="card">
+          <span class="tag">公開中</span>
+          <h3>ぽちコメ<small>ぽちっと配信屋</small></h3>
+          <p>わんコメで使える、配信のコメント演出テンプレートです。コメントが泡や雪、風船やハートになって配信画面で動き、スパチャは金額で7段階に変わります。赤スパは「3・2・1」で記念写真。無料おためし版があります。推しマークで作るオーダーメイドも受け付けています。</p>
+          <div class="more"><a class="btn" href="https://pochittolive.booth.pm/" target="_blank" rel="noopener">ぽちコメを見る（BOOTH）→</a></div>
+        </article>
+
+        <article class="card">
+          <span class="tag">公開中</span>
+          <h3>Takeme2mix Studio<small>テイクミー・トゥ・ミックス スタジオ</small></h3>
+          <p class="catch">MIX師さんの予定が合わない時の、歌い手のための自動2MIX。</p>
+          <p>歌とインストを預けるだけで、ピッチ補正からマスタリングまで済んだ2MIXの候補が4つ。選んで仕上げて、YouTube・ショート用の動画まで。はじめての1曲は無料です（メールアドレスの確認だけ・1つのアドレスで1回）。</p>
+          <div class="more"><a class="btn" href="https://takeme2mix.com/?utm_source=nanoca_hp" target="_blank" rel="noopener">Takeme2mix Studio を見る →</a></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="profile">
+    <div class="wrap">
+      <p class="sec-label">PROFILE</p>
+      <div class="profile">
+        <div>
+          <div class="name">大浦 詩帆<small>OURA SHIHO</small></div>
+          <div class="role">株式会社ナノカ 代表</div>
+        </div>
+        <div>
+          <p>プランナー・コピーライター。SNS・PRの実務を約10年。お客さまが帰り道に口にする言葉から逆算して企画を立てる「愛され設計」を大切にしています。</p>
+          <p>台湾最大級のSNSの日本版の立ち上げ、インフルエンサーメディアの編集長を経て独立。2024年に株式会社ナノカを設立し、声と言葉で人の気持ちをかたちにする仕事に取り組んでいます。日本語・中国語・英語。</p>
+          <ul>
+            <li>大手食品メーカーのキーメッセージ（ハッシュタグが商品パッケージに掲載）</li>
+            <li>化粧品ブランドの愛称の発案（関連動画 486万回再生）</li>
+            <li>家電メーカーの縦型動画の構成（広告の成果で社内の過去最高を更新）</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="company">
+    <div class="wrap">
+      <p class="sec-label">COMPANY</p>
+      <h2>会社概要</h2>
+      <table class="co">
+        <tr><th>社名</th><td>株式会社ナノカ（nanoca inc.）</td></tr>
+        <tr><th>代表</th><td>代表取締役　大浦 詩帆</td></tr>
+        <tr><th>設立</th><td>2024年5月</td></tr>
+        <tr><th>所在地</th><td>東京都新宿区</td></tr>
+        <tr><th>法人番号</th><td>3011101107300</td></tr>
+        <tr><th>事業内容</th><td>声の標本・声のサービスの企画・開発・制作<br>企画・コピー・SNS・PRの受託</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <p class="sec-label">CONTACT</p>
+      <h2>お問い合わせ</h2>
+      <p>声標本のご相談、お仕事のご依頼、取材など、お気軽にどうぞ。フォームから、内容を添えてお送りください。</p>
+      <a class="btn solid" href="https://docs.google.com/forms/d/e/1FAIpQLSdRgX-u-eE5KU1qkhRmx0d37y7mv2VDnHoKipM0QugViYm18A/viewform" target="_blank" rel="noopener">お問い合わせフォーム →</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© nanoca inc. 株式会社ナノカ</span>
+    <span>VOICE × SCIENCE × ART</span>
+  </div>
+</footer>
+</body>
+</html>
