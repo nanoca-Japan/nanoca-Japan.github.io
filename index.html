@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>株式会社ナノカ｜nanoca inc.</title>
-<meta name="description" content="株式会社ナノカ（nanoca inc.・東京都新宿区）は、みんなの言い訳をつくる会社です。声を科学で読み取り、かたちや体験へ翻訳して届けます。声標本 KOE-HYOHON、声名刺、forTUNE STOCK、ぽちコメ、Takeme2mix Studio。">
+<meta name="description" content="株式会社ナノカ（nanoca inc.・東京都新宿区）は、いいわけする会社です。“良い訳”をつくる企画・コピー・アートプロダクトと、“言い訳”をなくすウェブサービス。声標本 KOE-HYOHON、ぽちっと配信屋、Takeme2mix Studio。">
 <meta property="og:title" content="株式会社ナノカ｜nanoca inc.">
-<meta property="og:description" content="みんなの言い訳を、つくる会社。声にしたい、言葉にしたい、踏み出したいに、“良い言い訳”を。">
+<meta property="og:description" content="ナノカは、いいわけする会社。声にしたい、言葉にしたい、踏み出したいに、“良い言い分け”を。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nanoca-japan.github.io/">
 <meta name="theme-color" content="#FBF8F3">
@@ -95,9 +95,171 @@ table.co th{width:9em;color:var(--sub);font-weight:500;white-space:nowrap}
 footer{border-top:1px solid var(--line);padding:28px 0 40px;font-size:13px;color:var(--sub)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 h2,h3,.lead,.profile p{word-break:auto-phrase}
+
+.split{display:grid;grid-template-columns:1fr;gap:0}
+.big{margin-top:56px;padding-top:40px;border-top:1px dashed var(--line)}
+.big.first{margin-top:8px;padding-top:0;border-top:0}
+.big .no{font-family:var(--f-mincho);font-size:15px;color:var(--gold);font-weight:700;letter-spacing:.1em}
+.big .bt{font-family:var(--f-mincho);font-weight:700;font-size:clamp(26px,3.6vw,34px);margin:4px 0 4px;line-height:1.4;word-break:auto-phrase}
+.big .bl{color:var(--sub);font-size:16px;margin:0 0 8px}
+.sub{margin-top:30px}
+.sub .axis{display:inline-block;font-size:12px;letter-spacing:.22em;color:var(--gold);font-weight:700}
+.sub .st{font-family:var(--f-mincho);font-weight:700;font-size:21px;margin:4px 0 14px}
+.sub .services{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+dl.ex{display:grid;grid-template-columns:8em 1fr;gap:6px 12px;margin:6px 0 0;font-size:14.5px;line-height:1.75}
+dl.ex dt{color:var(--sub);font-size:12.5px;letter-spacing:.08em;padding-top:2px}
+dl.ex dd{margin:0}
+dl.ex dt.ii{color:var(--rose);font-weight:700}
+dl.ex dd.ii{font-family:var(--f-mincho);font-size:16.5px;line-height:1.7;color:var(--rose);font-weight:700}
+dl.ex dt.nn{color:var(--teal);font-weight:700}
+dl.ex dd.nn{font-family:var(--f-mincho);font-size:16.5px;line-height:1.7;color:var(--teal);font-weight:700}
+dl.ex dd ul{margin:0;padding-left:1.1em}
+@media (max-width:520px){dl.ex{grid-template-columns:1fr;gap:0}dl.ex dt{padding-top:10px}}
+.poem{font-family:var(--f-mincho);font-weight:500;font-size:clamp(18px,2.4vw,22px);line-height:2.15;margin:0;word-break:auto-phrase}
+.hero .eyebrow{letter-spacing:.24em}
+.team{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}
+@media (max-width:640px){.team{grid-template-columns:1fr}}
+.team h3{font-family:var(--f-mincho);font-size:24px;margin:0 0 4px}
+.team p{margin:0;font-size:15px;color:var(--sub)}
+.profile ul.arts{list-style:none;margin:6px 0 16px;padding:0;border-top:1px solid var(--line);color:var(--ink);font-size:15px}
+.arts li{display:grid;grid-template-columns:9em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.8}
+.arts li b{font-size:13px;color:var(--gold);letter-spacing:.06em}
+@media (max-width:520px){.arts li{grid-template-columns:1fr;gap:2px}}
+.soon{display:inline-block;font-size:11px;letter-spacing:.14em;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--rose-soft);color:var(--rose);margin-left:6px;vertical-align:2px}
+
+/* ===== スワイプ版 ===== */
+.no-js .deck-view,.no-js .to-deck{display:none}
+.js body.mode-deck .list-view{display:none}
+.js body.mode-list .deck-view{display:none}
+body.mode-deck{overflow:hidden;overscroll-behavior:none}
+.deck-view{position:fixed;inset:0;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;background:var(--bg);overflow:hidden}
+.dk-top{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 18px;max-width:1040px;width:100%;margin:0 auto}
+.dk-link{font:inherit;font-size:12px;color:var(--sub);background:none;border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer;white-space:nowrap}
+@media (max-width:430px){.dk-top .logo small{display:none}}
+.dk-link:hover{color:var(--ink);border-color:var(--ink)}
+.dk-col{max-width:456px;width:100%;margin:0 auto;padding:0 18px}
+.dk-bar{height:3px;background:var(--line);border-radius:3px;overflow:hidden}
+.dk-bar i{display:block;height:100%;width:0;background:var(--ink);border-radius:3px;transition:width .3s}
+.dk-line{display:grid;grid-template-columns:5.6em 1fr 5.6em;align-items:center;height:42px;font-size:12.5px;color:var(--sub)}
+.dk-say{text-align:center;font-family:var(--f-mincho);font-size:15px;color:var(--ink);white-space:nowrap;transition:opacity .2s}
+.dk-say.hint{font-family:var(--f-gothic);font-size:12px;color:var(--sub);letter-spacing:.04em}
+.dk-stage{position:relative;min-height:0;max-width:456px;width:100%;margin:0 auto}
+.sw{position:absolute;inset:0;margin:auto;width:min(calc(100% - 36px),420px);height:min(calc(100% - 26px),620px);perspective:1400px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .32s;will-change:transform}
+.sw.drag{transition:none;cursor:grabbing}
+.sw.p0{z-index:3}
+.sw.p1{z-index:2;transform:translateY(12px) scale(.955)}
+.sw.p2{z-index:1;transform:translateY(24px) scale(.91);opacity:.6}
+.sw.p1,.sw.p2{pointer-events:none}
+.sw.go-yes{transform:translate(130vw,-4vh) rotate(18deg);opacity:0;transition:transform .34s ease-in,opacity .34s ease-in;pointer-events:none;z-index:4}
+.sw.go-no{transform:translate(-130vw,-4vh) rotate(-18deg);opacity:0;transition:transform .34s ease-in,opacity .34s ease-in;pointer-events:none;z-index:4}
+.sw-in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.sw.flip .sw-in{transform:rotateY(180deg)}
+.sw-face{position:absolute;inset:0;display:flex;flex-direction:column;padding:24px 24px 20px;border-radius:26px;background:var(--paper);border:1px solid var(--line);box-shadow:0 22px 44px -22px rgba(43,39,48,.38);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.sw-back{transform:rotateY(180deg);overflow-y:auto;gap:12px}
+.sw-chip{font-size:11.5px;letter-spacing:.14em;font-weight:700;color:var(--gold)}
+.sw-chip small{display:inline-block;margin-left:10px;padding:1px 9px;border:1px solid currentColor;border-radius:999px;font-size:10.5px;letter-spacing:.1em;font-weight:700}
+.sw-main{margin:auto 0;padding:8px 0}
+.sw-lab{font-size:12px;letter-spacing:.12em;font-weight:700;color:var(--rose);margin-bottom:10px}
+.k-nn .sw-lab{color:var(--teal)}
+.k-info .sw-lab{color:var(--gold)}
+.sw-line{font-family:var(--f-mincho);font-weight:700;font-size:clamp(22px,6.4vw,29px);line-height:1.62;letter-spacing:.03em;margin:0;word-break:auto-phrase;text-wrap:balance}
+.sw-line s{text-decoration:none;background:linear-gradient(var(--teal),var(--teal)) 0 56%/0% 2px no-repeat;transition:background-size .8s .3s ease-out}
+.sw.p0 .sw-line s,.sw.go-yes .sw-line s,.sw.go-no .sw-line s{background-size:100% 2px}
+.sw-wave{display:block;width:100%;height:auto;margin-top:16px}
+.sw.nudge{animation:nudge 1.5s 1.1s ease-in-out 1}
+@keyframes nudge{0%,100%{transform:none}28%{transform:translateX(16px) rotate(1.4deg)}64%{transform:translateX(-16px) rotate(-1.4deg)}}
+.sw-note{margin:14px 0 0;font-size:14px;line-height:1.8;opacity:.82;word-break:auto-phrase}
+.sw-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.sw-foot b{display:block;font-family:var(--f-mincho);font-size:18px;line-height:1.4}
+.sw-foot small{display:block;font-size:10.5px;letter-spacing:.14em;color:var(--sub);margin-top:3px;line-height:1.5}
+.k-top .sw-front{background:var(--ink);border-color:var(--ink);color:#FBF8F3}
+.k-top .sw-front .sw-chip{color:#E8C98A}
+.k-top .sw-front .sw-line{font-size:clamp(28px,8.4vw,38px);line-height:1.45}
+.k-top .sw-front .sw-foot{border-top-color:rgba(251,248,243,.22)}
+.k-top .sw-front .sw-foot b{font-family:var(--f-gothic);font-size:13px;font-weight:500;letter-spacing:.06em}
+.wave2{position:absolute;right:-70px;top:54px;width:300px;opacity:.55;pointer-events:none}
+.k-info .sw-front{background:linear-gradient(150deg,#FFFDF8 0%,var(--gold-soft) 100%);border-color:#EBD9B6}
+.sw-bh b{display:block;font-family:var(--f-mincho);font-size:20px;line-height:1.4}
+.sw-bh small{display:block;font-size:10.5px;letter-spacing:.14em;color:var(--sub);margin-top:3px}
+.sw-bh .tag{display:inline-block;margin-bottom:8px;font-size:10.5px;letter-spacing:.12em;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--teal-soft);color:var(--teal)}
+.sw-bb{font-size:14px;line-height:1.8}
+.sw-bb p{margin:0 0 10px}
+.sw-bb dl{margin:0}
+.sw-bb dt{font-size:11.5px;letter-spacing:.08em;color:var(--sub);margin-top:10px}
+.sw-bb dt:first-child{margin-top:0}
+.sw-bb dd{margin:0}
+.sw-bb dt.k{color:var(--rose);font-weight:700}
+.sw-bb dd.k{font-family:var(--f-mincho);font-weight:700;font-size:15.5px;color:var(--rose)}
+.k-nn .sw-bb dt.k,.k-nn .sw-bb dd.k{color:var(--teal)}
+.sw-bb ul{margin:0;padding-left:1.1em}
+.sw-bb .poem2{font-family:var(--f-mincho);font-size:17px;line-height:2.05;margin:0 0 14px}
+.sw-back .btn{align-self:flex-start;font-size:13px;padding:7px 15px;user-select:none}
+.stamp{position:absolute;top:26px;z-index:5;padding:3px 12px;border:2.5px solid;border-radius:10px;font-weight:700;font-size:19px;letter-spacing:.06em;background:rgba(255,255,255,.94);pointer-events:none;opacity:0}
+.stamp.yes{left:20px;transform:rotate(-9deg);color:var(--teal);opacity:var(--y,0)}
+.stamp.no{right:20px;transform:rotate(9deg);color:var(--rose);opacity:var(--n,0)}
+.sw.go-yes .stamp.yes,.sw.go-no .stamp.no{opacity:1}
+.dk-actions{display:flex;justify-content:space-between;max-width:456px;width:100%;margin:0 auto;padding:0 24px calc(12px + env(safe-area-inset-bottom))}
+.dk-actions[hidden]{display:none}
+.dk-btn{font:inherit;font-weight:700;font-size:14px;letter-spacing:.08em;background:none;border:0;padding:12px 4px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.dk-btn.no{color:var(--rose)}
+.dk-btn.yes{color:var(--teal)}
+.dk-btn span{font-weight:400}
+.dk-sad{display:none}
+.deck-view.dead{grid-template-rows:1fr;place-items:center}
+.deck-view.dead>*:not(.dk-sad){display:none}
+.deck-view.dead .dk-sad{display:block;width:100%;max-width:340px;padding:24px;text-align:center}
+.dk-ex{margin-top:46px;animation:deadin 1.2s 1.4s both}
+.dk-ex p{margin:0 0 10px;font-size:11.5px;letter-spacing:.24em;color:var(--sub)}
+.dk-ex button{display:block;width:100%;font:inherit;font-size:15px;letter-spacing:.06em;color:var(--ink);background:none;border:0;border-top:1px solid var(--line);padding:13px 8px;cursor:pointer}
+.dk-ex button:last-child{border-bottom:1px solid var(--line)}
+.dk-ex button:hover{background:rgba(43,39,48,.04)}
+.dk-pray{display:inline-block;font-family:var(--f-mincho);font-weight:500;color:var(--ink);animation:deadin 2.6s .4s both;user-select:none;-webkit-user-select:none}
+.dk-pray p{margin:0;font-size:clamp(12.5px,3.7vw,16px);letter-spacing:.06em;white-space:nowrap}
+.dk-pray .sg{margin-top:22px;text-align:right;font-size:clamp(12px,3.3vw,14px);line-height:1.95}
+.dk-dead{margin:0;font-family:var(--f-mincho);font-weight:700;font-size:clamp(26px,7.4vw,38px);letter-spacing:.14em;color:var(--ink);animation:deadin 1.6s .2s both;user-select:none;-webkit-user-select:none}
+@keyframes deadin{from{opacity:0}to{opacity:1}}
+.rs{position:absolute;inset:0;overflow-y:auto;padding:14px 18px 36px}
+.rs-k{font-size:12px;letter-spacing:.3em;color:var(--gold);font-weight:700;margin:0 0 6px}
+.rs h2{font-family:var(--f-mincho);font-size:clamp(28px,8vw,36px);line-height:1.45;margin:0 0 6px}
+.rs-s{margin:0 0 20px;color:var(--sub);font-size:15px}
+.rs-g{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:12px}
+.rs-g h3{font-size:12px;letter-spacing:.14em;margin:0 0 8px;color:var(--teal)}
+.rs-g.n h3{color:var(--rose)}
+.rs-g ul{list-style:none;margin:0;padding:0;font-size:14.5px;line-height:1.7}
+.rs-g li{padding:5px 0;border-top:1px solid var(--line)}
+.rs-g li:first-child{border-top:0}
+.rs-g li a{text-underline-offset:3px}
+.rs-again{font:inherit;font-size:13px;color:var(--rose);background:none;border:0;padding:10px 0 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.rs-cta{display:flex;justify-content:center;margin:18px 0 12px}
+.to-deck{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;font:inherit;font-size:13px;font-weight:700;color:var(--bg);background:var(--ink);border:0;border-radius:999px;padding:11px 18px;cursor:pointer;box-shadow:0 10px 24px -10px rgba(43,39,48,.6)}
+.js body.mode-deck .to-deck{display:none}
+@media (max-height:660px){.sw-wave{display:none}}
+@media (max-height:620px){.sw-face{padding:18px 20px 16px}.sw-line{font-size:21px}.k-top .sw-front .sw-line{font-size:27px}}
+@media (prefers-reduced-motion:reduce){.sw,.sw-in,.dk-bar i,.sw-line s{transition:none!important}.sw.nudge,.dk-dead,.dk-ex,.dk-pray{animation:none}}
 </style>
+<script>document.documentElement.className='js';</script>
 </head>
 <body>
+<script>document.body.className=/^#[a-z]/.test(location.hash)?'mode-list':'mode-deck';</script>
+
+<div class="deck-view" id="deck">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gw" x1="0" x2="1"><stop offset="0" stop-color="#E8C98A"/><stop offset=".55" stop-color="#D98AA0"/><stop offset="1" stop-color="#7FBFB4"/></linearGradient></defs></svg>
+  <div class="dk-top">
+    <a class="logo" href="#" id="dkLogo">nanoca<small>株式会社ナノカ</small></a>
+    <button class="dk-link" id="toList" type="button">快適に読みたい人向けボタン</button>
+  </div>
+  <div class="dk-col">
+    <div class="dk-bar" aria-hidden="true"><i id="dkBar"></i></div>
+    <div class="dk-line"><span id="dkCount"></span><span class="dk-say hint" id="dkSay" aria-live="polite"></span><span></span></div>
+  </div>
+  <div class="dk-stage" id="dkStage" aria-label="ナノカのしごとのカード。右へスワイプで「興味ある」、左へスワイプで「興味ない」。タップかスペースキーで、くわしい面にめくれます。"></div>
+  <div class="dk-actions" id="dkActs">
+    <button class="dk-btn no" id="btnNo" type="button"><span aria-hidden="true">←</span>興味ない</button>
+    <button class="dk-btn yes" id="btnYes" type="button">興味ある<span aria-hidden="true">→</span></button>
+  </div>
+  <div class="dk-sad" id="dkSad"></div>
+</div>
+<div class="list-view" id="list">
 
 <header class="top">
   <div class="wrap">
@@ -105,8 +267,8 @@ h2,h3,.lead,.profile p{word-break:auto-phrase}
     <nav class="menu" aria-label="ページ内のメニュー">
       <a href="#about">ナノカについて</a>
       <a href="#services">しごと</a>
+      <a href="#team">所属</a>
       <a href="#profile">代表</a>
-      <a href="#works">作品</a>
       <a href="#company">会社概要</a>
       <a href="#contact">お問い合わせ</a>
     </nav>
@@ -124,71 +286,53 @@ h2,h3,.lead,.profile p{word-break:auto-phrase}
       </g>
     </svg>
     <div class="wrap">
-      <div class="eyebrow">VOICE × SCIENCE × ART</div>
-      <h1>みんなの言い訳を、<br>つくる会社。</h1>
-      <p>声にしたい、言葉にしたい、<wbr>踏み出したいに、<wbr><span style="white-space:nowrap">“良い言い訳”を。</span></p>
+      <div class="eyebrow">NANOCA INC.</div>
+      <h1>ナノカは、<br>いいわけする会社。</h1>
+      <p>声にしたい、言葉にしたい、<wbr>踏み出したいに、<wbr><span style="white-space:nowrap">“良い言い分け”を。</span></p>
     </div>
   </div>
 
   <section id="about">
     <div class="wrap">
       <p class="sec-label">ABOUT</p>
-      <h2>科学は、声を測る。<br>ナノカは、その声を翻訳する。</h2>
-      <p class="lead">写真には写真館があります。でも、声にはまだ、残しておく場所がありません。ナノカは、声を聴き、測り、かたちにすることで、声を残して届ける“良い言い訳”をつくります。</p>
-      <div class="pillars">
-        <div class="pillar"><b>VOICE</b><h3>声を聴く</h3><p>話す声も、歌う声も。その人だけの響きに、まず耳を澄ませます。</p></div>
-        <div class="pillar"><b>SCIENCE</b><h3>声を測る</h3><p>高さ、抑揚、響きの明るさ。声の特徴を、音響の物差しで読み取ります。</p></div>
-        <div class="pillar"><b>ART</b><h3>かたちにする</h3><p>読み取った声を、手に取れるかたちや、何度でも出会える体験へ翻訳します。</p></div>
-      </div>
+      <h2>ナノカのしごとってなんナノカ？</h2>
+      <p class="poem">こうなのか、そうなのか、ああなのか、どうなのか。<br>たくさんの言い訳をかんがえると、<br>あなたが次に、間に合う理由になる。</p>
     </div>
   </section>
 
   <section id="services">
     <div class="wrap">
-      <p class="sec-label">SERVICES</p>
-      <h2>しごと</h2>
-      <div class="services">
+      <p class="sec-label">WORKS</p>
+      <h2>いいわけの、言い分け</h2>
+      <p class="lead" style="margin-bottom:0">ナノカの「いいわけ」には、ふたつの言い分けがあります。踏み出す理由になる“良い訳”を、つくること。やらない理由になる“言い訳”を、なくすこと。</p>
 
-        <article class="card main">
-          <span class="tag prep">最初のご依頼の準備中</span>
-          <h3>声標本<small>KOE-HYOHON</small></h3>
-          <p class="catch">声は一度きり、標本は遺る。</p>
-          <p>声を録音して、その音の特徴を測り、乱数を使わない決まった規則で、その人だけの一点物のかたちへ翻訳する受注制作です。同じ声からは、いつでも同じかたちが生まれます。仕上げに、代表の手で花を添えてお届けします。記念日や贈りもの、大切な人の声を手元に置いておきたいときに。</p>
-          <div class="sizes" aria-label="三つの大きさ"><span>トワニサク</span><span>コエニサク</span><span>ニワニサク</span></div>
-          <p class="note">大きさは三つ。価格とご依頼の流れは、お問い合わせください。</p>
-          <div class="more"><a class="btn" href="https://nanoca-japan.github.io/koe-hyohon/" target="_blank" rel="noopener">声標本を見る →</a></div>
-        </article>
+      <div class="big first">
+        <div class="no">01</div>
+        <div class="bt">“良い訳”を、つくる</div>
+        <p class="bl">踏み出す理由を、ことばとかたちに。</p>
+        <div class="sub"><span class="axis">ことば｜SNSの企画設計・コピーライティング・デザイン</span><h4 class="st">伝えたい人と一緒に、受け取る人が動きたくなる理由を考える</h4><div class="services"><article class="card"><span class="tag">継続中</span><h3>コエトワ<small>ラジオ大阪 ／ 協業</small></h3><dl class="ex"><dt>だれの</dt><dd>声の価値をひもとくラジオ番組の（ラジオ大阪・YouTube同時配信）</dd><dt>なにを</dt><dd>SNSと、切り抜き動画を</dd><dt>どうした</dt><dd>SNSマーケティングコンサルタントとして、SNSの運用と縦型の切り抜き動画を担当。音声だけの番組の切り抜きが、1本で数千〜1万回を超えて再生されています。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">耳だけの番組を、指で止めて「見てみる」理由に。</dd></dl></article><article class="card"><span class="tag">社名は伏せています</span><h3>企業のことば<small>KEY MESSAGE ／ NAMING ／ VERTICAL VIDEO</small></h3><dl class="ex"><dt>だれの</dt><dd>大手食品メーカー・化粧品ブランド・家電メーカーの</dd><dt>なにを</dt><dd>商品の伝え方を</dd><dt>どうした</dt><dd><ul><li>キーメッセージ（ハッシュタグが商品パッケージに掲載）</li><li>愛称の発案（関連動画 486万回再生）</li><li>縦型動画の構成（広告の成果で社内の過去最高を更新）</li></ul></dd><dt class="ii">つくった良い訳</dt><dd class="ii">商品を口実に、誰かと話したくなる。試したくなる。</dd></dl></article><article class="card"><h3>出演のお願いの提案書<small>PROPOSAL</small></h3><dl class="ex"><dt>だれの</dt><dd>自治体と俳優のタイアップの</dd><dt>なにを</dt><dd>出演のお願いを</dd><dt>どうした</dt><dd>一度は見送られた出演交渉の提案書を、ひと晩で制作。ご本人の承諾につながり、マネージャーの方から「ラブレターでした」と言っていただきました。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">「ゆかりがない」を、「出る理由」に変えた。</dd></dl></article><article class="card"><h3>ClaN Entertainment<small>日本テレビグループ ／ VTuberエンターテインメント</small></h3><dl class="ex"><dt>だれの</dt><dd>VTuberエンターテインメント事業の</dd><dt>なにを</dt><dd>展示ブースと、配信の画面を</dd><dt>どうした</dt><dd>「VTuberがとにかく熱い、ということを大きなパネルにしたい」というご相談に、コンテンツ東京（東京ビッグサイト）のブースの巨大パネルを企画・デザイン。VTuber事務所と食品メーカーのタイアップ配信の画面デザインも手がけました。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">通りがかった人が足を止めて、VTuberの熱に触れる理由。</dd></dl></article></div></div>
+        <div class="sub"><span class="axis">かたち｜アートプロダクト</span><h4 class="st">声を測って、かたちに遺す</h4><div class="services"><article class="card"><span class="tag prep">最初のご依頼の準備中</span><h3>声標本<small>KOE-HYOHON ／ 科学監修：心理学の博士</small></h3><dl class="ex"><dt>だれの</dt><dd>大切な人の声を、手元に置いておきたい人の</dd><dt>なにを</dt><dd>声を</dd><dt>どうした</dt><dd>録音して音の特徴を測り、乱数を使わない決まった規則で、その人だけの一点物のかたちへ翻訳。代表の手で花を添えてお届けする受注制作です。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">記念日や贈りものを口実に、後回しにしていた「声を残す」を、今日にする。</dd></dl><div class="more"><a class="btn" href="https://nanoca-japan.github.io/koe-hyohon/" target="_blank" rel="noopener">声標本を見る →</a></div></article><article class="card"><span class="tag">対面で体験</span><h3>声名刺<small>KOE-MEISHI</small></h3><dl class="ex"><dt>だれの</dt><dd>お会いした方の</dd><dt>なにを</dt><dd>その場のひとことを</dd><dt>どうした</dt><dd>名刺のQRを読み取って吹き込むと、声のかたちが一枚になります。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">初対面でも、声の話からはじめられる。</dd></dl></article></div></div>
+      </div>
 
-        <article class="card">
-          <span class="tag">対面で体験</span>
-          <h3>声名刺<small>KOE-MEISHI</small></h3>
-          <p class="catch">30秒で、声がかたちになる。</p>
-          <p>名刺のQRを読み取って、その場でひとこと吹き込むと、その人の声のかたちが一枚になります。お会いしたときにお見せしている、声標本の小さな入口です。</p>
-        </article>
+      <div class="big">
+        <div class="no">02</div>
+        <div class="bt">“言い訳”を、なくす</div>
+        <p class="bl">やらない理由を、道具で消す。</p>
+        <div class="sub"><span class="axis">ウェブサービス｜ぽちっと配信屋</span><h4 class="st">配信者とリスナーのあいだに</h4><div class="services"><article class="card"><span class="tag">公開中</span><h3>ぽちコメ<small>ぽちっと配信屋</small></h3><dl class="ex"><dt>だれの</dt><dd>配信者と、リスナーの</dd><dt>なにを</dt><dd>コメントとスパチャを</dd><dt>どうした</dt><dd>わんコメで使える演出テンプレートに。コメントが泡や雪、風船やハートになって画面で動き、スパチャは金額で7段階に。赤スパは「3・2・1」で記念写真。推しマークで作るオーダーメイドも。</dd><dt class="nn">なくした言い訳</dt><dd class="nn">「何を送っても、流れて気づかれないかも」</dd></dl><div class="more"><a class="btn" href="https://pochittolive.booth.pm/" target="_blank" rel="noopener">ぽちコメを見る（BOOTH）→</a></div></article><article class="card"><span class="tag">公開中</span><h3>forTUNE STOCK<small>ぽちっと配信屋</small></h3><dl class="ex"><dt>だれの</dt><dd>歌い手・VTuberと、リスナーの</dd><dt>なにを</dt><dd>音を</dd><dt>どうした</dt><dd>音の診断とアーカイブ。アーティストごとの「店舗」で、リスナーが何度でも、その人の音と出会いなおせます。</dd><dt class="nn">なくした言い訳</dt><dd class="nn">「どの歌から聴けばいいか、わからない」</dd></dl><div class="more"><a class="btn" href="https://nanoca-japan.github.io/fortunestock/" target="_blank" rel="noopener">forTUNE STOCK を見る →</a></div></article></div></div>
+        <div class="sub"><span class="axis">ウェブサービス｜歌い手のために</span><h4 class="st">歌を出す日を、待たせない</h4><div class="services"><article class="card"><span class="tag">公開中</span><h3>Takeme2mix Studio<small>テイクミー・トゥ・ミックス スタジオ</small></h3><dl class="ex"><dt>だれの</dt><dd>歌い手の</dd><dt>なにを</dt><dd>歌とインストを</dd><dt>どうした</dt><dd>預けるだけで、ピッチ補正からマスタリングまで済んだ2MIXの候補を4つ。YouTube・ショート用の動画まで。はじめての1曲は無料です（メールアドレスの確認だけ・1つのアドレスで1回）。</dd><dt class="nn">なくした言い訳</dt><dd class="nn">「MIX師さんの予定が合わないから、まだ出せない」</dd></dl><div class="more"><a class="btn" href="https://takeme2mix.com/?utm_source=nanoca_hp" target="_blank" rel="noopener">Takeme2mix Studio を見る →</a></div></article></div></div>
+      </div>
+    </div>
+  </section>
 
-        <article class="card">
-          <span class="tag">公開中</span>
-          <h3>forTUNE STOCK<small>フォーチュン・ストック</small></h3>
-          <p class="catch">今のわたしが、会いたい音を。</p>
-          <p>歌い手・VTuberのための、音の診断とアーカイブのサービスです。アーティストごとの「店舗」で、リスナーが何度でも、その人の音と出会いなおせます。</p>
-          <div class="more"><a class="btn" href="https://nanoca-japan.github.io/fortunestock/" target="_blank" rel="noopener">forTUNE STOCK を見る →</a></div>
-        </article>
-
-        <article class="card">
-          <span class="tag">公開中</span>
-          <h3>ぽちコメ<small>ぽちっと配信屋</small></h3>
-          <p>わんコメで使える、配信のコメント演出テンプレートです。コメントが泡や雪、風船やハートになって配信画面で動き、スパチャは金額で7段階に変わります。赤スパは「3・2・1」で記念写真。無料おためし版があります。推しマークで作るオーダーメイドも受け付けています。</p>
-          <div class="more"><a class="btn" href="https://pochittolive.booth.pm/" target="_blank" rel="noopener">ぽちコメを見る（BOOTH）→</a></div>
-        </article>
-
-        <article class="card">
-          <span class="tag">公開中</span>
-          <h3>Takeme2mix Studio<small>テイクミー・トゥ・ミックス スタジオ</small></h3>
-          <p class="catch">MIX師さんの予定が合わない時の、歌い手のための自動2MIX。</p>
-          <p>歌とインストを預けるだけで、ピッチ補正からマスタリングまで済んだ2MIXの候補が4つ。選んで仕上げて、YouTube・ショート用の動画まで。はじめての1曲は無料です（メールアドレスの確認だけ・1つのアドレスで1回）。</p>
-          <div class="more"><a class="btn" href="https://takeme2mix.com/?utm_source=nanoca_hp" target="_blank" rel="noopener">Takeme2mix Studio を見る →</a></div>
-        </article>
-
+  <section id="team">
+    <div class="wrap">
+      <p class="sec-label">TEAM</p>
+      <div class="team">
+        <div>
+          <h3>声遊楽プロジェクト 公式Team</h3>
+          <p>ナノカは、声の研究を社会とともに進める「声遊楽プロジェクト」の公式Teamに所属しています（企画・発信パートナー・2026年11月〜）。</p>
+        </div>
+        <div><a class="btn" href="https://seiyugaku.jp/team" target="_blank" rel="noopener">声遊楽プロジェクトのTeam →</a></div>
       </div>
     </div>
   </section>
@@ -202,38 +346,15 @@ h2,h3,.lead,.profile p{word-break:auto-phrase}
           <div class="role">「いいわけ」のアーティスト<br>株式会社ナノカ 代表</div>
         </div>
         <div>
-          <p>作詞・作曲・編曲と歌、造形で作品をつくり、ナレーター・モデルとして声と姿でも表現しています。YouTubeへの出演や登壇も。</p>
-          <p>伝えたい相手はいるのに、届ける理由が見つからなくて、後回しにしてしまう。そんな一歩の前に、声にする・動きだすための“言い訳”をつくるのが、わたしの仕事です。</p>
-          <p>表現者の目で、企画もします。SNS・PRの実務を約10年。台湾最大級のSNSの日本版の立ち上げ、インフルエンサーメディアの編集長を経て独立し、2024年に株式会社ナノカを設立。日本語・中国語・英語。</p>
-          <ul>
-            <li>大手食品メーカーのキーメッセージ（ハッシュタグが商品パッケージに掲載）</li>
-            <li>化粧品ブランドの愛称の発案（関連動画 486万回再生）</li>
-            <li>家電メーカーの縦型動画の構成（広告の成果で社内の過去最高を更新）</li>
+          <p>声とことばと手で、作品をつくっています。伝えたい相手はいるのに、届ける理由が見つからなくて後回しにしてしまう。そんな一歩の前に、声にする・動きだすための“いいわけ”をつくるのが、わたしの仕事です。</p>
+          <ul class="arts">
+            <li><b>顔を出さない表現</b><span>名義を伏せて、作詞・作曲・編曲と歌をしています（名義は非公開）。</span></li>
+            <li><b>顔を出す表現</b><span>ナレーション（日台のキャンプ番組「Let's camping」）／YouTube出演（日本の食文化を台湾へ伝えるチャンネルのシリーズ・台湾のYouTuberアワード「走鐘獎」ノミネート）／登壇（ブランドサミット2021ほか）／モデル</span></li>
+            <li><b>HIO<span class="soon">coming soon</span></b><span>声を、そっと身につける。</span></li>
           </ul>
+          <p>表現者の目で、企画もします。SNS・PRの実務を約10年。台湾最大級のSNSの日本版の立ち上げ、インフルエンサーメディアの編集長を経て独立し、2024年に株式会社ナノカを設立。日本語・中国語・英語。</p>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section id="works">
-    <div class="wrap">
-      <p class="sec-label">WORKS</p>
-      <h2>表現のしごと</h2>
-      <div class="services" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">
-        <article class="card">
-          <h3>声と姿で<small>VOICE &amp; FIGURE</small></h3>
-          <p>ナレーション／モデル／YouTubeへの出演／登壇</p>
-        </article>
-        <article class="card">
-          <h3>音とことばで<small>MUSIC &amp; WORDS</small></h3>
-          <p>作詞・作曲・編曲／歌</p>
-        </article>
-        <article class="card">
-          <h3>手で<small>CRAFT</small></h3>
-          <p>造形（花・声標本）</p>
-        </article>
-      </div>
-      <p class="note">作品は、順にご紹介していきます。ご依頼・ご相談はお問い合わせから。</p>
     </div>
   </section>
 
@@ -247,7 +368,7 @@ h2,h3,.lead,.profile p{word-break:auto-phrase}
         <tr><th>設立</th><td>2024年5月</td></tr>
         <tr><th>所在地</th><td>東京都新宿区</td></tr>
         <tr><th>法人番号</th><td>3011101107300</td></tr>
-        <tr><th>事業内容</th><td>声の標本・声のサービスの企画・開発・制作<br>企画・コピー・SNS・PRの受託</td></tr>
+        <tr><th>事業内容</th><td>SNSの企画設計・コピーライティング・デザインの受託<br>アートプロダクト（声標本ほか）の企画・制作<br>ウェブサービスの企画・開発<br>表現活動（音楽・ナレーション・出演・登壇）</td></tr>
       </table>
     </div>
   </section>
@@ -265,8 +386,148 @@ h2,h3,.lead,.profile p{word-break:auto-phrase}
 <footer>
   <div class="wrap">
     <span>© nanoca inc. 株式会社ナノカ</span>
-    <span>VOICE × SCIENCE × ART</span>
+    <span>ナノカは、いいわけする会社。</span>
   </div>
 </footer>
+</div>
+<button class="to-deck" id="toDeck" type="button">スワイプで見る</button>
+<script>
+(function(){
+var D=[{"kind": "top", "chip": "NANOCA INC.", "line": "ナノカは、<br>いいわけする会社。", "note": "声にしたい、言葉にしたい、<wbr><span style=\"white-space:nowrap\">踏み出したいに、<\/span><wbr><span style=\"white-space:nowrap\">“良い言い分け”を。<\/span>", "foot": "興味ある？", "rname": "ナノカは、いいわけする会社。", "bname": "ナノカのしごとってなんナノカ？", "back": "<p class=\"poem2\">こうなのか、そうなのか、<br>ああなのか、どうなのか。<\/p><p class=\"poem2\">たくさんの言い訳をかんがえると、<br>あなたが次に、間に合う理由になる。<\/p>"}, {"kind": "info", "chip": "いいわけの、言い分け", "line": "“良い訳”を、つくる。<br>“言い訳”を、なくす。", "name": "ナノカの「いいわけ」は、ふたつ", "rname": "いいわけの、言い分け", "back": "<p>踏み出す理由になる“良い訳”を、つくること。<\/p><p>やらない理由になる“言い訳”を、なくすこと。<\/p><p>ここから先は、そのしごとを1枚ずつ。<\/p>"}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "ことば", "lab": "つくった良い訳", "line": "耳だけの番組を、指で止めて「見てみる」理由に。", "name": "コエトワ", "sub": "ラジオ大阪 ／ 協業", "tag": "継続中", "back": "<dl><dt>だれの<\/dt><dd>声の価値をひもとくラジオ番組の（ラジオ大阪・YouTube同時配信）<\/dd><dt>なにを<\/dt><dd>SNSと、切り抜き動画を<\/dd><dt>どうした<\/dt><dd>SNSマーケティングコンサルタントとして、SNSの運用と縦型の切り抜き動画を担当。音声だけの番組の切り抜きが、1本で数千〜1万回を超えて再生されています。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">耳だけの番組を、指で止めて「見てみる」理由に。<\/dd><\/dl>", "link": null}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "ことば", "lab": "つくった良い訳", "line": "商品を口実に、誰かと話したくなる。試したくなる。", "name": "企業のことば", "sub": "KEY MESSAGE ／ NAMING ／ VERTICAL VIDEO", "tag": "社名は伏せています", "back": "<dl><dt>だれの<\/dt><dd>大手食品メーカー・化粧品ブランド・家電メーカーの<\/dd><dt>なにを<\/dt><dd>商品の伝え方を<\/dd><dt>どうした<\/dt><dd><ul><li>キーメッセージ（ハッシュタグが商品パッケージに掲載）<\/li><li>愛称の発案（関連動画 486万回再生）<\/li><li>縦型動画の構成（広告の成果で社内の過去最高を更新）<\/li><\/ul><\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">商品を口実に、誰かと話したくなる。試したくなる。<\/dd><\/dl>", "link": null}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "ことば", "lab": "つくった良い訳", "line": "「ゆかりがない」を、「出る理由」に変えた。", "name": "出演のお願いの提案書", "sub": "PROPOSAL", "tag": "", "back": "<dl><dt>だれの<\/dt><dd>自治体と俳優のタイアップの<\/dd><dt>なにを<\/dt><dd>出演のお願いを<\/dd><dt>どうした<\/dt><dd>一度は見送られた出演交渉の提案書を、ひと晩で制作。ご本人の承諾につながり、マネージャーの方から「ラブレターでした」と言っていただきました。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">「ゆかりがない」を、「出る理由」に変えた。<\/dd><\/dl>", "link": null}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "ことば", "lab": "つくった良い訳", "line": "通りがかった人が足を止めて、VTuberの熱に触れる理由。", "name": "ClaN Entertainment", "sub": "日本テレビグループ ／ VTuberエンターテインメント", "tag": "", "back": "<dl><dt>だれの<\/dt><dd>VTuberエンターテインメント事業の<\/dd><dt>なにを<\/dt><dd>展示ブースと、配信の画面を<\/dd><dt>どうした<\/dt><dd>「VTuberがとにかく熱い、ということを大きなパネルにしたい」というご相談に、コンテンツ東京（東京ビッグサイト）のブースの巨大パネルを企画・デザイン。VTuber事務所と食品メーカーのタイアップ配信の画面デザインも手がけました。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">通りがかった人が足を止めて、VTuberの熱に触れる理由。<\/dd><\/dl>", "link": null}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "かたち", "lab": "つくった良い訳", "line": "記念日や贈りものを口実に、後回しにしていた「声を残す」を、今日にする。", "name": "声標本", "sub": "KOE-HYOHON ／ 科学監修：心理学の博士", "tag": "最初のご依頼の準備中", "back": "<dl><dt>だれの<\/dt><dd>大切な人の声を、手元に置いておきたい人の<\/dd><dt>なにを<\/dt><dd>声を<\/dd><dt>どうした<\/dt><dd>録音して音の特徴を測り、乱数を使わない決まった規則で、その人だけの一点物のかたちへ翻訳。代表の手で花を添えてお届けする受注制作です。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">記念日や贈りものを口実に、後回しにしていた「声を残す」を、今日にする。<\/dd><\/dl>", "link": ["https://nanoca-japan.github.io/koe-hyohon/", "声標本を見る →"]}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "かたち", "lab": "つくった良い訳", "line": "初対面でも、声の話からはじめられる。", "name": "声名刺", "sub": "KOE-MEISHI", "tag": "対面で体験", "back": "<dl><dt>だれの<\/dt><dd>お会いした方の<\/dd><dt>なにを<\/dt><dd>その場のひとことを<\/dd><dt>どうした<\/dt><dd>名刺のQRを読み取って吹き込むと、声のかたちが一枚になります。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">初対面でも、声の話からはじめられる。<\/dd><\/dl>", "link": null}, {"kind": "nn", "chip": "02　“言い訳”を、なくす", "chipsub": "ウェブサービス", "lab": "なくした言い訳", "line": "「何を送っても、流れて気づかれないかも」", "name": "ぽちコメ", "sub": "ぽちっと配信屋", "tag": "公開中", "back": "<dl><dt>だれの<\/dt><dd>配信者と、リスナーの<\/dd><dt>なにを<\/dt><dd>コメントとスパチャを<\/dd><dt>どうした<\/dt><dd>わんコメで使える演出テンプレートに。コメントが泡や雪、風船やハートになって画面で動き、スパチャは金額で7段階に。赤スパは「3・2・1」で記念写真。推しマークで作るオーダーメイドも。<\/dd><dt class=\"k\">なくした言い訳<\/dt><dd class=\"k\">「何を送っても、流れて気づかれないかも」<\/dd><\/dl>", "link": ["https://pochittolive.booth.pm/", "ぽちコメを見る（BOOTH）→"]}, {"kind": "nn", "chip": "02　“言い訳”を、なくす", "chipsub": "ウェブサービス", "lab": "なくした言い訳", "line": "「どの歌から聴けばいいか、わからない」", "name": "forTUNE STOCK", "sub": "ぽちっと配信屋", "tag": "公開中", "back": "<dl><dt>だれの<\/dt><dd>歌い手・VTuberと、リスナーの<\/dd><dt>なにを<\/dt><dd>音を<\/dd><dt>どうした<\/dt><dd>音の診断とアーカイブ。アーティストごとの「店舗」で、リスナーが何度でも、その人の音と出会いなおせます。<\/dd><dt class=\"k\">なくした言い訳<\/dt><dd class=\"k\">「どの歌から聴けばいいか、わからない」<\/dd><\/dl>", "link": ["https://nanoca-japan.github.io/fortunestock/", "forTUNE STOCK を見る →"]}, {"kind": "nn", "chip": "02　“言い訳”を、なくす", "chipsub": "ウェブサービス", "lab": "なくした言い訳", "line": "「MIX師さんの予定が合わないから、まだ出せない」", "name": "Takeme2mix Studio", "sub": "テイクミー・トゥ・ミックス スタジオ", "tag": "公開中", "back": "<dl><dt>だれの<\/dt><dd>歌い手の<\/dd><dt>なにを<\/dt><dd>歌とインストを<\/dd><dt>どうした<\/dt><dd>預けるだけで、ピッチ補正からマスタリングまで済んだ2MIXの候補を4つ。YouTube・ショート用の動画まで。はじめての1曲は無料です（メールアドレスの確認だけ・1つのアドレスで1回）。<\/dd><dt class=\"k\">なくした言い訳<\/dt><dd class=\"k\">「MIX師さんの予定が合わないから、まだ出せない」<\/dd><\/dl>", "link": ["https://takeme2mix.com/?utm_source=nanoca_hp", "Takeme2mix Studio を見る →"]}, {"kind": "info", "chip": "所属", "line": "声遊楽プロジェクトの、<br>公式Teamです。", "name": "声遊楽プロジェクト 公式Team", "sub": "企画・発信パートナー ／ 2026年11月〜", "back": "<p>ナノカは、声の研究を社会とともに進める「声遊楽プロジェクト」の公式Teamに所属しています。<\/p>", "link": ["https://seiyugaku.jp/team", "声遊楽プロジェクトのTeam →"]}, {"kind": "info", "chip": "代表", "line": "「いいわけ」の<br>アーティスト。", "name": "大浦 詩帆", "sub": "OURA SHIHO ／ 株式会社ナノカ 代表", "back": "<p>声とことばと手で、作品をつくっています。伝えたい相手はいるのに、届ける理由が見つからなくて後回しにしてしまう。そんな一歩の前に、声にする・動きだすための“いいわけ”をつくるのが、わたしの仕事です。<\/p><dl><dt>顔を出さない表現<\/dt><dd>名義を伏せて、作詞・作曲・編曲と歌（名義は非公開）<\/dd><dt>顔を出す表現<\/dt><dd>ナレーション／YouTube出演／登壇／モデル<\/dd><dt>企画<\/dt><dd>SNS・PRの実務を約10年。日本語・中国語・英語<\/dd><\/dl>"}, {"kind": "info", "chip": "COMING SOON", "lab": "つぎの、いいわけ", "line": "声を、そっと<br>身につける。", "name": "HIO", "sub": "coming soon", "back": "<p>くわしくは、もうすこし先に。<\/p><p>まだ、わかんなくていい。<\/p>"}],CONTACT="https://docs.google.com/forms/d/e/1FAIpQLSdRgX-u-eE5KU1qkhRmx0d37y7mv2VDnHoKipM0QugViYm18A/viewform",WAVE="<svg class=\"wave2\" viewBox=\"0 0 520 260\" aria-hidden=\"true\">\n      <defs><linearGradient id=\"g2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#E8C98A\"/><stop offset=\".55\" stop-color=\"#D98AA0\"/><stop offset=\"1\" stop-color=\"#7FBFB4\"/><\/linearGradient><\/defs>\n      <g fill=\"none\" stroke=\"url(#g2)\" stroke-linecap=\"round\">\n        <path d=\"M10 130 C60 60 90 200 140 130 S220 40 270 130 S350 220 400 130 S470 70 510 130\" stroke-width=\"3\"/>\n        <path d=\"M10 130 C70 90 100 175 150 130 S230 75 280 130 S360 190 410 130 S475 100 510 130\" stroke-width=\"2\" opacity=\".6\"/>\n        <path d=\"M10 130 C80 110 110 150 160 130 S240 105 290 130 S370 160 420 130 S480 118 510 130\" stroke-width=\"1.5\" opacity=\".4\"/>\n      <\/g>\n    <\/svg>";
+var $=function(id){return document.getElementById(id)};
+var body=document.body,stage=$('dkStage'),say=$('dkSay'),cnt=$('dkCount'),bar=$('dkBar'),acts=$('dkActs'),deck=$('deck'),sadEl=$('dkSad');
+var fine=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+var HINT=fine?'← → キーでも。スペースで、めくる':'左右にスワイプ。タップで、めくる';
+var NO=['じゃあ、こうなのか。','じゃあ、そうなのか。','じゃあ、ああなのか。','じゃあ、どうなのか。'],YES=['うれしい。','ありがとう。','よかった。'];
+var queue=[],pos=0,res={},hist=[],els=[],nNo=0,nYes=0,sayT=0,again=false,first=true,deadF=false;
+function wav(i){
+  var w=320,h=84,n=80,p='',f1=1.4+(i%4)*.45,f2=3.2+((i*7)%5)*.6,ph=i*1.3;
+  for(var k=0;k<=n;k++){var x=k/n,env=Math.pow(Math.sin(Math.PI*x),.8),y=h/2+env*(Math.sin(x*6.283*f1+ph)*h*.3+Math.sin(x*6.283*f2+ph*1.7)*h*.13);p+=(k?'L':'M')+(x*w).toFixed(1)+' '+y.toFixed(1)}
+  return '<svg class="sw-wave" viewBox="0 0 320 84" aria-hidden="true"><path d="'+p+'" fill="none" stroke="url(#gw)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+}
+
+function speak(t,hint){
+  clearTimeout(sayT);say.textContent=t;say.classList.toggle('hint',!!hint);
+  if(!hint)sayT=setTimeout(function(){speak(HINT,true)},1500);
+}
+function make(i){
+  var d=D[i],a=document.createElement('article');
+  a.className='sw k-'+d.kind+(again?' flip':'');
+  var line=d.kind==='nn'?'<s>'+d.line+'</s>':d.line;
+  var who='<b>'+(d.bname||d.name)+'</b>'+(d.sub?'<small>'+d.sub+'</small>':'');
+  a.innerHTML='<div class="sw-in"><div class="sw-face sw-front">'+(d.kind==='top'?WAVE:'')+
+    '<div class="sw-chip">'+d.chip+(d.chipsub?'<small>'+d.chipsub+'</small>':'')+'</div>'+(d.kind==='top'?'':wav(i))+
+    '<div class="sw-main">'+(d.lab?'<div class="sw-lab">'+d.lab+'</div>':'')+'<p class="sw-line">'+line+'</p>'+(d.note?'<p class="sw-note">'+d.note+'</p>':'')+'</div>'+
+    '<div class="sw-foot"><div>'+(d.foot?'<b>'+d.foot+'</b>':'<b>'+d.name+'</b>'+(d.sub?'<small>'+d.sub+'</small>':''))+'</div></div></div>'+
+    '<div class="sw-face sw-back"><div class="sw-bh">'+(d.tag?'<span class="tag">'+d.tag+'</span>':'')+who+'</div><div class="sw-bb">'+d.back+'</div>'+
+    (d.link?'<a class="btn" href="'+d.link[0]+'" target="_blank" rel="noopener">'+d.link[1]+'</a>':'')+'</div></div>'+
+    '<span class="stamp yes" aria-hidden="true">興味ある</span><span class="stamp no" aria-hidden="true">興味ない</span>';
+  if(first&&i===0&&!again){a.classList.add('nudge');first=false}
+  bind(a);return a;
+}
+function layout(){
+  els.forEach(function(e,k){e.classList.remove('p0','p1','p2');e.classList.add('p'+k);e.setAttribute('aria-hidden',k?'true':'false')});
+  var n=queue.length;cnt.textContent=Math.min(pos+1,n)+' / '+n;bar.style.width=(n?pos/n*100:0)+'%';
+}
+function fill(){
+  while(els.length<3&&pos+els.length<queue.length){var e=make(queue[pos+els.length]);els.push(e);stage.insertBefore(e,stage.firstChild);}
+  layout();
+}
+function start(q,ag){
+  queue=q;pos=0;hist=[];els=[];again=!!ag;stage.innerHTML='';acts.hidden=false;fill();speak(HINT,true);
+}
+function decide(yes){
+  if(deadF||!els.length)return;
+  var e=els.shift(),i=queue[pos];res[i]=yes?'y':'n';hist.push(i);pos++;
+  e.classList.remove('drag','nudge');e.style.transform='';e.classList.add(yes?'go-yes':'go-no');
+  setTimeout(function(){if(e.parentNode)e.parentNode.removeChild(e)},reduce?0:360);
+  if(i===0&&!yes){sad(reduce?0:420);return}
+  if(pos>=queue.length){layout();setTimeout(finish,reduce?0:300);return;}
+  fill();
+  speak(i===0&&yes&&!again?'うれしい。じゃあ、いいわけさせて。':(yes?YES[nYes++%YES.length]:NO[nNo++%NO.length]));
+}
+function all(){return D.map(function(_,i){return i})}
+function sad(wait){
+  // ぜんぶ興味ない（最初の1枚で興味ない、も含む）→「かなしい。」＋言い訳を選ぶ。
+  deadF=true;clearTimeout(sayT);
+  setTimeout(function(){
+    sadEl.innerHTML='<p class="dk-dead" role="status">かなしい。</p><div class="dk-ex"><p>言い訳を選ぶ</p>'+
+      '<button type="button" data-x="0">間違った</button><button type="button" data-x="1">ちょっとやってみたかった</button>'+
+      '<button type="button" data-x="2">左スワイプに慣れている</button><button type="button" data-x="3">本当に興味がない</button></div>';
+    deck.classList.add('dead');
+  },wait);
+}
+sadEl.onclick=function(e){
+  var b=e.target.closest('button');if(!b)return;
+  if(b.getAttribute('data-x')==='3'){
+    // 本当に興味がない → 静かにお祈りして、終わり（押せるものは何もない。再読み込みで最初から）。
+    sadEl.innerHTML='<div class="dk-pray" role="status"><p>貴社の益々のご発展をお祈り申し上げます。</p><p class="sg">株式会社ナノカ<br>代表取締役社長 大浦詩帆</p></div>';
+    return;
+  }
+  // ほかの言い訳なら、最初に戻してあげる。
+  sadEl.innerHTML='';deck.classList.remove('dead');deadF=false;res={};nNo=nYes=0;start(all());speak('それは、いい言い訳。');
+};
+function li(i){var d=D[i],n=d.rname||d.name;return '<li>'+(d.link?'<a href="'+d.link[0]+'" target="_blank" rel="noopener">'+n+'</a>':n)+'</li>'}
+function finish(){
+  els=[];acts.hidden=true;bar.style.width='100%';cnt.textContent='';clearTimeout(sayT);say.textContent='';
+  var ys=[],ns=[];D.forEach(function(d,i){if(res[i]==='y')ys.push(i);else if(res[i]==='n')ns.push(i)});
+  if(!ys.some(function(i){return i!==0})){sad(0);return}
+  var t,s;
+  if(!ns.length){t='ぜんぶ、興味ある。';s='うれしい。次は、あなたのいいわけを一緒に考えたいです。'}
+  else{t=ys.length+'こ、興味あり。';s=ns.length+'こは、興味ない。それも、正直でいい。'}
+  var h='<div class="rs"><p class="rs-k">RESULT</p><h2>'+t+'</h2><p class="rs-s">'+s+'</p>';
+  if(ys.length)h+='<div class="rs-g"><h3>興味ある</h3><ul>'+ys.map(li).join('')+'</ul></div>';
+  if(ns.length)h+='<div class="rs-g n"><h3>興味ない</h3><ul>'+ns.map(li).join('')+'</ul><button class="rs-again" id="rsAgain" type="button">この'+ns.length+'こを、もういちど いいわけさせて</button></div>';
+  h+='<div class="rs-cta"><a class="btn solid" href="'+CONTACT+'" target="_blank" rel="noopener">いいわけの、ご相談はこちら →</a></div></div>';
+  stage.innerHTML=h;
+  var ag=$('rsAgain');if(ag)ag.onclick=function(){start(ns,true)};
+}
+function bind(a){
+  var pid=null,sx=0,sy=0,dx=0,dy=0,t0=0,drag=false;
+  a.addEventListener('pointerdown',function(e){
+    if(a!==els[0]||e.button>0||e.target.closest('a'))return;
+    a.classList.remove('nudge');pid=e.pointerId;sx=e.clientX;sy=e.clientY;dx=dy=0;t0=Date.now();drag=false;
+    try{a.setPointerCapture(pid)}catch(_){}
+  });
+  a.addEventListener('pointermove',function(e){
+    if(e.pointerId!==pid)return;dx=e.clientX-sx;dy=e.clientY-sy;
+    if(!drag){if(Math.abs(dx)<8||Math.abs(dy)>Math.abs(dx)*1.3)return;drag=true;a.classList.add('drag')}
+    a.style.transform='translate('+dx+'px,'+dy*.2+'px) rotate('+dx*.05+'deg)';
+    var k=Math.min(1,Math.abs(dx)/90);a.style.setProperty('--y',dx>0?k:0);a.style.setProperty('--n',dx<0?k:0);
+  });
+  function end(e,cancel){
+    if(e.pointerId!==pid)return;pid=null;a.classList.remove('drag');a.style.removeProperty('--y');a.style.removeProperty('--n');
+    var v=Math.abs(dx)/Math.max(1,Date.now()-t0);
+    if(!cancel&&drag&&(Math.abs(dx)>90||(v>.5&&Math.abs(dx)>30))){decide(dx>0);return}
+    a.style.transform='';
+    if(!cancel&&!drag&&Math.abs(dx)<8&&Math.abs(dy)<8&&!e.target.closest('a'))a.classList.toggle('flip');
+  }
+  a.addEventListener('pointerup',function(e){end(e,false)});
+  a.addEventListener('pointercancel',function(e){end(e,true)});
+}
+function mode(m,id){
+  body.classList.toggle('mode-list',m==='list');body.classList.toggle('mode-deck',m!=='list');
+  try{history.replaceState(null,'',m==='list'?'#'+(id||'list'):location.pathname+location.search)}catch(_){}
+  if(m==='list'){var el=id&&$(id);if(el)el.scrollIntoView();else window.scrollTo(0,0)}
+}
+$('btnYes').onclick=function(){decide(true)};
+$('btnNo').onclick=function(){decide(false)};
+$('toList').onclick=function(){mode('list')};
+$('toDeck').onclick=function(){mode('deck')};
+$('dkLogo').onclick=function(e){e.preventDefault();res={};nNo=nYes=0;start(D.map(function(_,i){return i}))};
+document.addEventListener('keydown',function(e){
+  if(deadF||!body.classList.contains('mode-deck')||e.metaKey||e.ctrlKey||e.altKey)return;
+  var t=e.target.tagName;
+  if(e.key==='ArrowRight'){decide(true);e.preventDefault()}
+  else if(e.key==='ArrowLeft'){decide(false);e.preventDefault()}
+  else if((e.key===' '||e.key==='Enter')&&t!=='BUTTON'&&t!=='A'&&els[0]){els[0].classList.toggle('flip');e.preventDefault()}
+});
+window.addEventListener('hashchange',function(){
+  var h=location.hash.slice(1);if(!deadF&&h&&body.classList.contains('mode-deck'))mode('list',h);
+});
+start(D.map(function(_,i){return i}));
+})();
+</script>
 </body>
 </html>
