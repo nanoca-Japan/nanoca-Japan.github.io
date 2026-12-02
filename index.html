@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>株式会社ナノカ｜nanoca inc.</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap&text=%E5%BC%8A%E7%A4%BE%E3%81%AE%E6%8A%9C%E7%B2%8B%E4%BA%8B%E4%BE%8B%E3%81%A7%E3%80%81%E4%BE%A1%E5%80%A4%E8%A6%B3%E3%81%99%E3%82%8A%E3%81%82%E3%82%8F%E3%81%9B%EF%BC%81%E3%83%8A%E3%83%8E%E3%82%AB%E3%81%AE%E3%82%8F%E3%81%8F%E3%82%8F%E3%81%8FWORKCHE%20">
 <meta name="description" content="株式会社ナノカ（nanoca inc.・東京都新宿区）は、いいわけする会社です。“良い訳”をつくる企画・コピー・アートプロダクトと、“言い訳”をなくすウェブサービス。声標本 KOE-HYOHON、ぽちっと配信屋、Takeme2mix Studio。">
 <meta property="og:title" content="株式会社ナノカ｜nanoca inc.">
 <meta property="og:description" content="ナノカは、いいわけする会社。声にしたい、言葉にしたい、踏み出したいに、“良い言い分け”を。">
@@ -103,19 +104,40 @@ h2,h3,.lead,.profile p{word-break:auto-phrase}
 .big .bt{font-family:var(--f-mincho);font-weight:700;font-size:clamp(26px,3.6vw,34px);margin:4px 0 4px;line-height:1.4;word-break:auto-phrase}
 .big .bl{color:var(--sub);font-size:16px;margin:0 0 8px}
 .sub{margin-top:30px}
+#services{padding-bottom:0}
+#services+section{border-top:0}
+.acc{border-top:1px solid var(--line)}
+.acc:last-of-type{border-bottom:1px solid var(--line)}
+.acc summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:14px;padding:22px 4px;-webkit-tap-highlight-color:transparent}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .no{font-family:var(--f-mincho);font-size:15px;color:var(--gold);font-weight:700;letter-spacing:.1em}
+.acc summary .bt{font-family:var(--f-mincho);font-weight:700;font-size:clamp(22px,3.2vw,30px);line-height:1.4}
+.acc summary::after{content:"";margin-left:auto;flex:none;width:10px;height:10px;border-right:2px solid var(--sub);border-bottom:2px solid var(--sub);transform:rotate(45deg) translateY(-3px);transition:transform .25s;align-self:center}
+.acc[open] summary::after{transform:rotate(-135deg) translateY(-3px)}
+.acc .services{padding:2px 0 30px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 .sub .axis{display:inline-block;font-size:12px;letter-spacing:.22em;color:var(--gold);font-weight:700}
 .sub .st{font-family:var(--f-mincho);font-weight:700;font-size:21px;margin:4px 0 14px}
 .sub .services{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
-dl.ex{display:grid;grid-template-columns:8em 1fr;gap:6px 12px;margin:6px 0 0;font-size:14.5px;line-height:1.75}
+dl.ex{display:grid;grid-template-columns:10.5em 1fr;gap:6px 12px;margin:6px 0 0;font-size:14.5px;line-height:1.75}
 dl.ex dt{color:var(--sub);font-size:12.5px;letter-spacing:.08em;padding-top:2px}
 dl.ex dd{margin:0}
 dl.ex dt.ii{color:var(--rose);font-weight:700}
-dl.ex dd.ii{font-family:var(--f-mincho);font-size:16.5px;line-height:1.7;color:var(--rose);font-weight:700}
+dl.ex dd.ii{font-family:var(--f-gothic);font-size:16.5px;line-height:1.75;color:var(--ink);font-weight:700}
+dl.ex dd em{font-style:normal;color:var(--rose)}
+dl.ex dd.ii,dl.ex dd.nn{word-break:auto-phrase}
+.js .fit{white-space:nowrap;overflow:hidden}
+ul.svc{list-style:none;margin:0;padding:0}
+ul.svc li{padding:6px 0;border-top:1px solid var(--line)}
+ul.svc li:first-child{border-top:0;padding-top:0}
+ul.svc b{display:block;font-size:13.5px}
+ul.svc a{margin-left:6px;font-size:12.5px}
+dl.ex dd s{text-decoration:none;background:linear-gradient(var(--teal),var(--teal)) 0 56%/100% 2px no-repeat}
 dl.ex dt.nn{color:var(--teal);font-weight:700}
-dl.ex dd.nn{font-family:var(--f-mincho);font-size:16.5px;line-height:1.7;color:var(--teal);font-weight:700}
+dl.ex dd.nn{font-family:var(--f-gothic);font-size:16.5px;line-height:1.75;color:var(--ink);font-weight:700}
 dl.ex dd ul{margin:0;padding-left:1.1em}
+dl.ex dd a{white-space:nowrap}
 @media (max-width:520px){dl.ex{grid-template-columns:1fr;gap:0}dl.ex dt{padding-top:10px}}
-.poem{font-family:var(--f-mincho);font-weight:500;font-size:clamp(18px,2.4vw,22px);line-height:2.15;margin:0;word-break:auto-phrase}
+.poem{font-family:var(--f-gothic);font-weight:500;font-size:clamp(17px,2.2vw,20px);line-height:2.1;letter-spacing:.04em;margin:0;word-break:auto-phrase}
 .hero .eyebrow{letter-spacing:.24em}
 .team{display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}
 @media (max-width:640px){.team{grid-template-columns:1fr}}
@@ -125,6 +147,13 @@ dl.ex dd ul{margin:0;padding-left:1.1em}
 .arts li{display:grid;grid-template-columns:9em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.8}
 .arts li b{font-size:13px;color:var(--gold);letter-spacing:.06em}
 @media (max-width:520px){.arts li{grid-template-columns:1fr;gap:2px}}
+.profile ul.plist{list-style:none;margin:0;padding:0;border-top:0;color:var(--ink);font-size:14.5px}
+.plist>li{display:grid;grid-template-columns:12.5em 1fr;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);line-height:1.75}
+.plist>li>b{font-size:12.5px;color:var(--sub);font-weight:500;letter-spacing:.04em;padding-top:2px}
+.plist small{display:block;font-size:12.5px;color:var(--sub)}
+.profile .plist ul,.plist ul{margin:2px 0 0;padding-left:1.1em;font-size:13.5px;color:var(--sub)}
+@media (max-width:560px){.plist>li{grid-template-columns:1fr;gap:0}}
+.hio-mark{display:inline-block;height:22px;width:auto;vertical-align:-6px;color:var(--ink)}
 .soon{display:inline-block;font-size:11px;letter-spacing:.14em;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--rose-soft);color:var(--rose);margin-left:6px;vertical-align:2px}
 
 /* ===== スワイプ版 ===== */
@@ -140,9 +169,8 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
 .dk-col{max-width:456px;width:100%;margin:0 auto;padding:0 18px}
 .dk-bar{height:3px;background:var(--line);border-radius:3px;overflow:hidden}
 .dk-bar i{display:block;height:100%;width:0;background:var(--ink);border-radius:3px;transition:width .3s}
-.dk-line{display:grid;grid-template-columns:5.6em 1fr 5.6em;align-items:center;height:42px;font-size:12.5px;color:var(--sub)}
+.dk-line{display:flex;justify-content:center;align-items:center;gap:22px;height:40px}
 .dk-say{text-align:center;font-family:var(--f-mincho);font-size:15px;color:var(--ink);white-space:nowrap;transition:opacity .2s}
-.dk-say.hint{font-family:var(--f-gothic);font-size:12px;color:var(--sub);letter-spacing:.04em}
 .dk-stage{position:relative;min-height:0;max-width:456px;width:100%;margin:0 auto}
 .sw{position:absolute;inset:0;margin:auto;width:min(calc(100% - 36px),420px);height:min(calc(100% - 26px),620px);perspective:1400px;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:grab;transition:transform .32s cubic-bezier(.2,.8,.2,1),opacity .32s;will-change:transform}
 .sw.drag{transition:none;cursor:grabbing}
@@ -153,10 +181,65 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
 .sw.go-yes{transform:translate(130vw,-4vh) rotate(18deg);opacity:0;transition:transform .34s ease-in,opacity .34s ease-in;pointer-events:none;z-index:4}
 .sw.go-no{transform:translate(-130vw,-4vh) rotate(-18deg);opacity:0;transition:transform .34s ease-in,opacity .34s ease-in;pointer-events:none;z-index:4}
 .sw-in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.sw.flip .sw-in{transform:rotateY(180deg)}
-.sw-face{position:absolute;inset:0;display:flex;flex-direction:column;padding:24px 24px 20px;border-radius:26px;background:var(--paper);border:1px solid var(--line);box-shadow:0 22px 44px -22px rgba(43,39,48,.38);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
-.sw-back{transform:rotateY(180deg);overflow-y:auto;gap:12px}
+.sw-face{position:absolute;inset:0;display:flex;flex-direction:column;padding:24px 24px 20px;border-radius:26px;background:var(--paper);border:1px solid var(--line);box-shadow:0 22px 44px -22px rgba(43,39,48,.38);backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow-x:hidden;overflow-y:auto;scrollbar-width:none}
 .sw-chip{font-size:11.5px;letter-spacing:.14em;font-weight:700;color:var(--gold)}
+.k-ii .sw-chip{color:var(--rose)}.k-nn .sw-chip{color:var(--teal)}
+.sw-split{display:grid;gap:12px;margin:auto 0;padding:6px 0}
+.sw-split>div{padding:16px 18px 15px;border-radius:16px}
+.sw-split .ii{background:var(--rose-soft)}.sw-split .nn{background:var(--teal-soft)}
+.sw-split .no{font-size:12px;font-weight:700;letter-spacing:.12em}
+.sw-split .ii .no{color:var(--rose)}.sw-split .nn .no{color:var(--teal)}
+.sw-split .sw-line{font-size:clamp(19px,5.6vw,24px);line-height:1.5;margin:6px 0 8px}
+.sw-split .ds{font-size:12.5px;line-height:1.7;color:var(--sub);margin:0;word-break:auto-phrase}
+.hl{position:relative;display:inline-block}
+.heart{position:absolute;right:-21px;top:-19px;width:27px;height:27px;transform:rotate(14deg);overflow:visible}
+.heart path{fill:none;stroke:var(--rose);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:64;stroke-dashoffset:64;transition:stroke-dashoffset .9s .35s ease-out}
+.sw.p0 .heart path,.sw.go-yes .heart path,.sw.go-no .heart path{stroke-dashoffset:0}
+.sw-band{display:flex;align-items:baseline;gap:8px;margin:-24px -24px 0;padding:14px 24px 12px;border-radius:25px 25px 0 0;font-size:12.5px;font-weight:700;letter-spacing:.05em}
+.sw-band b{letter-spacing:.12em}
+.sw-band small{margin-left:auto;font-size:11px;font-weight:500;letter-spacing:.1em}
+.k-ii .sw-band{background:var(--rose-soft);color:var(--rose)}.k-nn .sw-band{background:var(--teal-soft);color:var(--teal)}
+.k-ii .sw-line,.k-nn .sw-line{font-size:clamp(17px,5vw,21px);line-height:1.72;text-wrap:wrap}
+.js .fit{white-space:nowrap;overflow:hidden}
+.sw-line em{font-style:normal;color:var(--rose)}
+.sw-did{margin-top:16px;padding-top:12px;border-top:1px solid var(--line)}
+.sw-did b{display:block;font-size:11px;letter-spacing:.12em;color:var(--sub);font-weight:700;margin-bottom:4px}
+.sw-did div,.sw-did ul{margin:0;font-size:13px;line-height:1.75;color:var(--ink)}
+.sw-did ul{padding-left:1.1em}
+.sw-logo{display:block;width:64%;max-width:240px;margin:30px 0 0;color:var(--ink)}
+.sw-logo svg,.rs-logo svg{display:block;width:100%;height:auto}
+.rs-logo{display:block;width:96px;color:var(--ink);margin:2px 0 2px}
+.k-hio .sw-front{background:
+  linear-gradient(118deg,transparent 36%,rgba(255,255,255,.55) 45%,rgba(255,255,255,0) 54%),
+  radial-gradient(110% 80% at 10% 6%,#9FB6C6,transparent 64%),
+  radial-gradient(100% 75% at 94% 92%,#D3A99A,transparent 64%),
+  radial-gradient(75% 60% at 88% 16%,#B3AACF,transparent 62%),
+  #C9C4C0;border-color:rgba(255,255,255,.85);color:var(--ink);justify-content:flex-start}
+.hio-glass{position:absolute;inset:0;border-radius:inherit;background:rgba(248,247,245,.8);backdrop-filter:blur(16px) saturate(1.05);-webkit-backdrop-filter:blur(16px) saturate(1.05);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -18px 40px -30px rgba(60,60,80,.25);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22125%2061%20427%20244%22%20role%3D%22img%22%20aria-label%3D%22HIO%20by%20nanoca%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%227%22%3E%3Cpath%20d%3D%22M132%2072V233M283%2072V233M341%2072V233M132%20153A103.6%20103.6%200%200%201%20283%20153%22/%3E%3Ccircle%20cx%3D%22460%22%20cy%3D%22152.3%22%20r%3D%2284.3%22/%3E%3C/g%3E%3Cpath%20fill%3D%22%23000%22%20d%3D%22M226.8%20301.3C226.0%20301.0%20225.9%20300.7%20225.9%20299.9C225.9%20298.6%20226.5%20298.0%20227.8%20298.3C229.0%20298.5%20229.5%20298.3%20230.3%20297.4C230.6%20296.9%20230.9%20296.4%20231.0%20296.1C231.1%20295.8%20231.3%20295.3%20231.5%20294.9C232.0%20294.0%20232.0%20293.2%20231.5%20292.4C231.3%20292.1%20231.1%20291.5%20231.0%20291.2C230.9%20290.8%20230.7%20290.2%20230.5%20289.8C230.3%20289.4%20230.0%20288.8%20229.9%20288.5C229.8%20288.1%20229.6%20287.6%20229.4%20287.4C229.3%20287.1%20229.1%20286.7%20229.0%20286.3C228.9%20286.0%20228.7%20285.4%20228.5%20285.1C228.3%20284.7%20228.1%20284.1%20227.9%20283.8C227.8%20283.4%20227.6%20282.8%20227.4%20282.6C227.3%20282.3%20227.1%20281.8%20227.0%20281.4C226.9%20281.1%20226.7%20280.4%20226.4%20280.0C226.0%20279.1%20225.7%20278.0%20225.8%20277.6C225.8%20277.4%20226.0%20277.2%20226.3%20277.1C226.7%20277.0%20228.1%20277.0%20228.5%20277.1C228.9%20277.3%20229.8%20278.8%20230.1%20279.7C230.2%20280.2%20230.4%20280.8%20230.6%20281.1C230.7%20281.4%20230.9%20281.9%20231.0%20282.3C231.1%20282.6%20231.3%20283.2%20231.5%20283.5C231.6%20283.8%20231.9%20284.4%20232.0%20284.9C232.1%20285.4%20232.4%20286.0%20232.5%20286.2C232.7%20286.5%20232.9%20287.0%20233.0%20287.4C233.3%20289.0%20234.2%20288.5%20234.9%20286.2C235.0%20285.7%20235.3%20285.1%20235.4%20284.7C235.6%20284.4%20235.8%20283.8%20235.9%20283.4C236.1%20282.9%20236.3%20282.3%20236.4%20282.0C236.6%20281.7%20236.8%20281.1%20236.9%20280.7C237.1%20280.3%20237.3%20279.7%20237.4%20279.5C237.5%20279.3%20237.8%20278.7%20237.9%20278.3C238.3%20277.4%20238.6%20277.1%20239.7%20277.0C240.9%20276.9%20241.2%20277.2%20241.1%20278.0C241.1%20278.4%20240.9%20279.1%20240.7%20279.6C240.4%20280.0%20240.1%20280.9%20240.0%20281.4C239.9%20282.0%20239.6%20282.6%20239.5%20282.9C239.4%20283.1%20239.2%20283.7%20239.1%20284.1C238.9%20284.6%20238.7%20285.2%20238.5%20285.6C238.3%20286.0%20238.1%20286.6%20238.0%20287.0C237.9%20287.4%20237.7%20287.9%20237.6%20288.3C237.4%20288.6%20237.2%20289.2%20237.1%20289.7C236.9%20290.2%20236.7%20290.8%20236.6%20291.1C236.4%20291.4%20236.2%20292.1%20236.1%20292.5C235.9%20293.0%20235.7%20293.5%20235.6%20293.8C235.4%20294.1%20235.2%20294.7%20235.0%20295.2C234.8%20295.7%20234.6%20296.2%20234.5%20296.4C234.3%20296.6%20234.1%20297.0%20234.0%20297.4C233.9%20297.8%20233.6%20298.4%20233.3%20298.8C233.1%20299.1%20232.9%20299.4%20232.9%20299.5C232.9%20299.5%20232.5%20299.9%20232.1%20300.2C230.6%20301.6%20228.3%20302.0%20226.8%20301.3ZM411.6%20294.6C411.4%20294.5%20410.7%20294.4%20410.0%20294.2C408.8%20294.0%20408.6%20293.9%20407.7%20293.3C406.6%20292.6%20405.3%20291.3%20404.6%20290.2C404.1%20289.3%20403.6%20287.4%20403.4%20285.8C403.3%20284.7%20404.0%20281.8%20404.4%20281.2C404.6%20281.0%20404.8%20280.6%20404.9%20280.4C405.2%20279.9%20406.8%20278.3%20407.4%20278.0C407.7%20277.8%20408.1%20277.6%20408.3%20277.4C408.7%20277.1%20411.2%20276.5%20412.2%20276.5C413.3%20276.5%20415.6%20277.0%20416.2%20277.4C416.4%20277.5%20416.8%20277.8%20417.1%20277.9C417.9%20278.4%20419.6%20280.1%20420.0%20281.0C420.1%20281.4%20420.4%20282.0%20420.6%20282.4C420.9%20283.0%20420.9%20283.1%20420.9%20285.6C420.9%20288.1%20420.9%20288.1%20420.4%20289.1C420.3%20289.2%20420.1%20289.6%20420.0%20290.0C419.6%20290.8%20417.9%20292.7%20417.2%20293.0C416.9%20293.2%20416.5%20293.4%20416.3%20293.6C415.7%20294.1%20412.4%20294.7%20411.6%20294.6ZM194.3%20294.1C193.2%20293.9%20192.9%20293.7%20192.4%20293.3C191.7%20292.6%20191.3%20292.6%20191.0%20293.1C190.6%20293.9%20190.6%20293.9%20189.7%20294.0C188.7%20294.1%20187.9%20294.0%20187.7%20293.6C187.6%20293.3%20187.6%20270.4%20187.8%20269.7C187.9%20269.0%20188.4%20268.8%20189.5%20268.9C190.9%20269.1%20190.9%20268.8%20190.9%20273.7C191.0%20276.0%20191.1%20278.0%20191.1%20278.1C191.3%20278.5%20191.6%20278.4%20192.5%20277.8C193.5%20277.1%20193.6%20277.0%20195.1%20276.9C196.6%20276.7%20198.7%20276.9%20199.5%20277.3C199.8%20277.4%20200.3%20277.7%20200.6%20277.9C201.4%20278.4%20202.7%20279.7%20203.3%20280.7C204.1%20282.0%20204.8%20285.0%20204.7%20286.1C204.5%20287.2%20204.0%20289.0%20203.8%20289.4C203.1%20291.0%20201.7%20292.6%20200.7%20293.1C200.5%20293.3%20200.1%20293.5%20199.8%20293.7C199.3%20294.0%20197.0%20294.5%20196.1%20294.5C195.8%20294.5%20195.0%20294.3%20194.3%20294.1ZM449.9%20294.2C449.2%20294.0%20448.4%20293.8%20448.2%20293.6C448.1%20293.5%20447.7%20293.3%20447.5%20293.1C446.9%20292.8%20445.2%20291.0%20444.9%20290.4C444.7%20290.1%20444.5%20289.7%20444.4%20289.5C444.1%20289.1%20443.6%20286.7%20443.6%20285.5C443.6%20283.9%20444.0%20282.0%20444.7%20280.9C445.3%20279.8%20446.7%20278.4%20447.7%20277.8C448.1%20277.6%20448.5%20277.4%20448.7%20277.3C449.2%20277.0%20451.2%20276.6%20452.0%20276.6C452.4%20276.6%20453.4%20276.7%20454.1%20276.9C455.4%20277.1%20455.6%20277.2%20456.5%20277.7C458.3%20278.9%20458.4%20279.3%20457.4%20280.4C456.5%20281.4%20456.1%20281.4%20455.0%20280.5C454.5%20280.1%20453.1%20279.8%20451.7%20279.9C450.4%20280.1%20450.0%20280.2%20449.2%20280.9C448.5%20281.4%20448.3%20281.7%20447.8%20282.7L447.2%20283.8L447.2%20285.6L447.2%20287.4L447.8%20288.5C449.0%20290.7%20451.0%20291.5%20453.6%20291.1C454.4%20290.9%20454.7%20290.8%20455.2%20290.4C456.2%20289.7%20456.6%20289.7%20457.5%20290.5C458.0%20291.0%20458.1%20291.2%20458.1%20291.5C458.1%20292.1%20457.7%20292.7%20457.0%20293.0C456.7%20293.2%20456.3%20293.4%20456.0%20293.6C455.6%20294.0%20453.1%20294.5%20452.0%20294.5C451.5%20294.5%20450.6%20294.3%20449.9%20294.2ZM328.2%20294.1C326.0%20293.6%20324.3%20291.5%20324.3%20289.1C324.3%20287.6%20325.4%20285.8%20327.1%20284.5C327.9%20283.9%20331.1%20283.4%20333.3%20283.6L334.7%20283.6L335.1%20283.2C335.7%20282.7%20335.7%20282.4%20335.3%20281.5C334.6%20280.1%20334.1%20279.9%20331.8%20279.9C329.8%20279.8%20329.1%20280.0%20328.3%20280.8C327.5%20281.5%20327.1%20281.5%20326.5%20281.0C326.1%20280.6%20325.5%20279.7%20325.5%20279.5C325.5%20279.1%20326.3%20278.4%20327.3%20277.8C328.3%20277.2%20328.6%20277.1%20330.0%20276.8C331.8%20276.4%20332.5%20276.4%20334.4%20276.9C336.3%20277.3%20337.5%20278.3%20338.4%20280.2L338.9%20281.2L338.9%20287.3C339.0%20294.5%20339.1%20294.0%20337.7%20294.1C336.7%20294.2%20336.3%20294.0%20336.1%20293.5C335.7%20292.6%20335.3%20292.6%20334.3%20293.4C333.2%20294.3%20330.5%20294.6%20328.2%20294.1ZM484.1%20294.2C483.0%20293.9%20482.8%20293.8%20482.0%20293.2C479.5%20291.2%20479.4%20287.6%20481.6%20285.4C483.1%20284.0%20484.7%20283.6%20488.5%20283.6C490.8%20283.5%20490.9%20283.5%20491.0%20282.6C491.1%20281.8%20491.0%20281.5%20490.2%20280.7C489.5%20279.8%20488.9%20279.7%20487.1%20279.8C485.3%20279.9%20484.6%20280.1%20484.0%20280.7C483.6%20281.1%20483.4%20281.2%20483.0%20281.2C482.5%20281.2%20482.4%20281.1%20481.8%20280.4C481.4%20280.0%20481.1%20279.6%20481.1%20279.5C481.1%20279.1%20482.1%20278.2%20483.1%20277.6C483.9%20277.1%20486.0%20276.6%20487.6%20276.6C488.5%20276.6%20490.7%20277.0%20491.1%20277.3C492.5%20278.0%20493.8%20279.5%20494.1%20280.7C494.2%20281.1%20494.3%20283.1%20494.3%20287.4C494.4%20293.3%20494.4%20293.5%20494.1%20293.7C493.5%20294.3%20492.1%20294.2%20491.6%20293.4C491.1%20292.6%20490.6%20292.6%20489.7%20293.4C488.7%20294.2%20485.9%20294.6%20484.1%20294.2ZM297.3%20293.9C297.1%20293.8%20296.9%20293.7%20296.8%20293.7C296.8%20293.7%20296.8%20291.2%20296.8%20288.1L296.7%20282.4L296.3%20281.7C295.5%20280.3%20294.8%20279.9%20293.3%20279.9C291.5%20279.9%20290.8%20280.2%20289.8%20281.5C289.0%20282.6%20289.0%20282.5%20288.9%20288.2C288.8%20294.3%20288.9%20293.9%20287.3%20294.0C286.3%20294.0%20286.2%20294.0%20286.0%20293.7L285.7%20293.4L285.7%20285.4L285.7%20277.5L286.0%20277.2C286.3%20277.0%20286.5%20277.0%20287.3%20277.0C288.2%20277.1%20288.3%20277.1%20288.6%20277.4C289.4%20278.4%20289.4%20278.4%20290.2%20277.8C290.8%20277.2%20291.1%20277.1%20292.6%20276.8C295.8%20276.2%20298.1%20277.3%20299.5%20280.0L300.1%20281.0L300.0%20287.3C300.0%20294.6%20300.1%20294.0%20298.6%20294.1C298.0%20294.1%20297.5%20294.1%20297.3%20293.9ZM365.0%20294.0C364.4%20293.9%20364.2%20293.6%20364.2%20292.9C364.2%20292.6%20364.2%20289.0%20364.2%20284.8L364.2%20277.4L364.5%20277.2C364.9%20276.9%20366.1%20276.8%20366.7%20277.0C367.2%20277.1%20367.3%20277.2%20367.5%20277.7C367.8%20278.5%20368.3%20278.4%20369.2%20277.6C369.6%20277.2%20369.9%20277.1%20371.0%20276.8L372.4%20276.4L373.7%20276.7C375.3%20276.9%20375.6%20277.1%20376.4%20277.6C377.3%20278.3%20377.8%20279.0%20378.4%20280.1L378.9%20281.2L379.0%20287.3C379.0%20292.5%20379.0%20293.4%20378.8%20293.7C378.7%20293.9%20378.5%20294.0%20377.7%20294.0C376.6%20294.1%20375.9%20294.0%20375.7%20293.6C375.6%20293.4%20375.5%20292.4%20375.5%20288.2C375.5%20283.1%20375.5%20283.0%20375.2%20282.2C375.0%20281.6%20374.8%20281.2%20374.5%20280.9C373.6%20280.1%20373.5%20280.0%20371.8%20280.0C370.1%20280.0%20369.8%20280.1%20369.0%20280.9C367.7%20282.4%20367.6%20282.7%20367.6%20288.6C367.6%20292.0%20367.6%20293.3%20367.5%20293.5C367.2%20294.0%20366.1%20294.3%20365.0%20294.0ZM488.4%20291.2C489.0%20290.9%20489.4%20290.7%20490.0%20290.1C490.8%20289.2%20491.0%20288.9%20491.0%20287.6C491.0%20286.3%20490.9%20286.1%20489.7%20286.1C487.8%20286.1%20486.6%20286.3%20485.4%20286.8C484.4%20287.3%20484.4%20287.3%20483.9%20288.1C483.4%20289.0%20483.3%20289.0%20483.5%20289.5C483.7%20290.3%20484.2%20290.8%20484.9%20291.2C485.6%20291.6%20485.7%20291.6%20486.6%20291.6C487.2%20291.5%20487.8%20291.4%20488.4%20291.2ZM332.8%20291.2C333.9%20290.9%20334.8%20290.0%20335.3%20288.7C335.7%20287.6%20335.8%20286.8%20335.4%20286.5C335.1%20286.2%20335.0%20286.2%20333.2%20286.2C331.2%20286.2%20331.2%20286.2%20330.2%20286.6C329.2%20287.1%20328.2%20288.0%20328.0%20288.6C327.7%20289.6%20328.5%20290.7%20329.9%20291.2C330.9%20291.5%20331.6%20291.5%20332.8%20291.2ZM197.5%20291.1C198.7%20290.6%20199.5%20289.9%20200.2%20288.6L200.8%20287.4L200.8%20285.5L200.8%20283.6L200.3%20282.5C199.7%20281.3%20199.0%20280.6%20198.0%20280.2C197.5%20279.9%20195.5%20279.9%20194.5%20280.0C193.6%20280.2%20192.5%20281.1%20191.8%20282.2C191.0%20283.4%20191.0%20283.7%20191.0%20286.1L191.1%20288.0L191.6%20288.8C192.4%20290.1%20193.2%20290.7%20194.4%20291.1C195.8%20291.4%20196.5%20291.4%20197.5%20291.1ZM413.9%20291.0C414.6%20290.8%20415.6%20290.1%20416.3%20289.3C417.5%20288.0%20418.1%20284.9%20417.4%20283.7C417.3%20283.4%20417.1%20283.0%20417.1%20282.8C416.9%20282.2%20415.2%20280.5%20414.5%20280.2C413.9%20279.9%20411.9%20279.8%20410.9%20280.0C409.6%20280.2%20408.6%20281.0%20407.8%20282.5L407.2%20283.6L407.2%20285.5L407.2%20287.4L407.7%20288.5C408.3%20289.5%20408.6%20289.8%20409.9%20290.7C410.5%20291.1%20412.7%20291.3%20413.9%20291.0Z%22/%3E%3C/svg%3E") 50% 44%/62% auto no-repeat,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22125%2061%20427%20244%22%20role%3D%22img%22%20aria-label%3D%22HIO%20by%20nanoca%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%227%22%3E%3Cpath%20d%3D%22M132%2072V233M283%2072V233M341%2072V233M132%20153A103.6%20103.6%200%200%201%20283%20153%22/%3E%3Ccircle%20cx%3D%22460%22%20cy%3D%22152.3%22%20r%3D%2284.3%22/%3E%3C/g%3E%3Cpath%20fill%3D%22%23000%22%20d%3D%22M226.8%20301.3C226.0%20301.0%20225.9%20300.7%20225.9%20299.9C225.9%20298.6%20226.5%20298.0%20227.8%20298.3C229.0%20298.5%20229.5%20298.3%20230.3%20297.4C230.6%20296.9%20230.9%20296.4%20231.0%20296.1C231.1%20295.8%20231.3%20295.3%20231.5%20294.9C232.0%20294.0%20232.0%20293.2%20231.5%20292.4C231.3%20292.1%20231.1%20291.5%20231.0%20291.2C230.9%20290.8%20230.7%20290.2%20230.5%20289.8C230.3%20289.4%20230.0%20288.8%20229.9%20288.5C229.8%20288.1%20229.6%20287.6%20229.4%20287.4C229.3%20287.1%20229.1%20286.7%20229.0%20286.3C228.9%20286.0%20228.7%20285.4%20228.5%20285.1C228.3%20284.7%20228.1%20284.1%20227.9%20283.8C227.8%20283.4%20227.6%20282.8%20227.4%20282.6C227.3%20282.3%20227.1%20281.8%20227.0%20281.4C226.9%20281.1%20226.7%20280.4%20226.4%20280.0C226.0%20279.1%20225.7%20278.0%20225.8%20277.6C225.8%20277.4%20226.0%20277.2%20226.3%20277.1C226.7%20277.0%20228.1%20277.0%20228.5%20277.1C228.9%20277.3%20229.8%20278.8%20230.1%20279.7C230.2%20280.2%20230.4%20280.8%20230.6%20281.1C230.7%20281.4%20230.9%20281.9%20231.0%20282.3C231.1%20282.6%20231.3%20283.2%20231.5%20283.5C231.6%20283.8%20231.9%20284.4%20232.0%20284.9C232.1%20285.4%20232.4%20286.0%20232.5%20286.2C232.7%20286.5%20232.9%20287.0%20233.0%20287.4C233.3%20289.0%20234.2%20288.5%20234.9%20286.2C235.0%20285.7%20235.3%20285.1%20235.4%20284.7C235.6%20284.4%20235.8%20283.8%20235.9%20283.4C236.1%20282.9%20236.3%20282.3%20236.4%20282.0C236.6%20281.7%20236.8%20281.1%20236.9%20280.7C237.1%20280.3%20237.3%20279.7%20237.4%20279.5C237.5%20279.3%20237.8%20278.7%20237.9%20278.3C238.3%20277.4%20238.6%20277.1%20239.7%20277.0C240.9%20276.9%20241.2%20277.2%20241.1%20278.0C241.1%20278.4%20240.9%20279.1%20240.7%20279.6C240.4%20280.0%20240.1%20280.9%20240.0%20281.4C239.9%20282.0%20239.6%20282.6%20239.5%20282.9C239.4%20283.1%20239.2%20283.7%20239.1%20284.1C238.9%20284.6%20238.7%20285.2%20238.5%20285.6C238.3%20286.0%20238.1%20286.6%20238.0%20287.0C237.9%20287.4%20237.7%20287.9%20237.6%20288.3C237.4%20288.6%20237.2%20289.2%20237.1%20289.7C236.9%20290.2%20236.7%20290.8%20236.6%20291.1C236.4%20291.4%20236.2%20292.1%20236.1%20292.5C235.9%20293.0%20235.7%20293.5%20235.6%20293.8C235.4%20294.1%20235.2%20294.7%20235.0%20295.2C234.8%20295.7%20234.6%20296.2%20234.5%20296.4C234.3%20296.6%20234.1%20297.0%20234.0%20297.4C233.9%20297.8%20233.6%20298.4%20233.3%20298.8C233.1%20299.1%20232.9%20299.4%20232.9%20299.5C232.9%20299.5%20232.5%20299.9%20232.1%20300.2C230.6%20301.6%20228.3%20302.0%20226.8%20301.3ZM411.6%20294.6C411.4%20294.5%20410.7%20294.4%20410.0%20294.2C408.8%20294.0%20408.6%20293.9%20407.7%20293.3C406.6%20292.6%20405.3%20291.3%20404.6%20290.2C404.1%20289.3%20403.6%20287.4%20403.4%20285.8C403.3%20284.7%20404.0%20281.8%20404.4%20281.2C404.6%20281.0%20404.8%20280.6%20404.9%20280.4C405.2%20279.9%20406.8%20278.3%20407.4%20278.0C407.7%20277.8%20408.1%20277.6%20408.3%20277.4C408.7%20277.1%20411.2%20276.5%20412.2%20276.5C413.3%20276.5%20415.6%20277.0%20416.2%20277.4C416.4%20277.5%20416.8%20277.8%20417.1%20277.9C417.9%20278.4%20419.6%20280.1%20420.0%20281.0C420.1%20281.4%20420.4%20282.0%20420.6%20282.4C420.9%20283.0%20420.9%20283.1%20420.9%20285.6C420.9%20288.1%20420.9%20288.1%20420.4%20289.1C420.3%20289.2%20420.1%20289.6%20420.0%20290.0C419.6%20290.8%20417.9%20292.7%20417.2%20293.0C416.9%20293.2%20416.5%20293.4%20416.3%20293.6C415.7%20294.1%20412.4%20294.7%20411.6%20294.6ZM194.3%20294.1C193.2%20293.9%20192.9%20293.7%20192.4%20293.3C191.7%20292.6%20191.3%20292.6%20191.0%20293.1C190.6%20293.9%20190.6%20293.9%20189.7%20294.0C188.7%20294.1%20187.9%20294.0%20187.7%20293.6C187.6%20293.3%20187.6%20270.4%20187.8%20269.7C187.9%20269.0%20188.4%20268.8%20189.5%20268.9C190.9%20269.1%20190.9%20268.8%20190.9%20273.7C191.0%20276.0%20191.1%20278.0%20191.1%20278.1C191.3%20278.5%20191.6%20278.4%20192.5%20277.8C193.5%20277.1%20193.6%20277.0%20195.1%20276.9C196.6%20276.7%20198.7%20276.9%20199.5%20277.3C199.8%20277.4%20200.3%20277.7%20200.6%20277.9C201.4%20278.4%20202.7%20279.7%20203.3%20280.7C204.1%20282.0%20204.8%20285.0%20204.7%20286.1C204.5%20287.2%20204.0%20289.0%20203.8%20289.4C203.1%20291.0%20201.7%20292.6%20200.7%20293.1C200.5%20293.3%20200.1%20293.5%20199.8%20293.7C199.3%20294.0%20197.0%20294.5%20196.1%20294.5C195.8%20294.5%20195.0%20294.3%20194.3%20294.1ZM449.9%20294.2C449.2%20294.0%20448.4%20293.8%20448.2%20293.6C448.1%20293.5%20447.7%20293.3%20447.5%20293.1C446.9%20292.8%20445.2%20291.0%20444.9%20290.4C444.7%20290.1%20444.5%20289.7%20444.4%20289.5C444.1%20289.1%20443.6%20286.7%20443.6%20285.5C443.6%20283.9%20444.0%20282.0%20444.7%20280.9C445.3%20279.8%20446.7%20278.4%20447.7%20277.8C448.1%20277.6%20448.5%20277.4%20448.7%20277.3C449.2%20277.0%20451.2%20276.6%20452.0%20276.6C452.4%20276.6%20453.4%20276.7%20454.1%20276.9C455.4%20277.1%20455.6%20277.2%20456.5%20277.7C458.3%20278.9%20458.4%20279.3%20457.4%20280.4C456.5%20281.4%20456.1%20281.4%20455.0%20280.5C454.5%20280.1%20453.1%20279.8%20451.7%20279.9C450.4%20280.1%20450.0%20280.2%20449.2%20280.9C448.5%20281.4%20448.3%20281.7%20447.8%20282.7L447.2%20283.8L447.2%20285.6L447.2%20287.4L447.8%20288.5C449.0%20290.7%20451.0%20291.5%20453.6%20291.1C454.4%20290.9%20454.7%20290.8%20455.2%20290.4C456.2%20289.7%20456.6%20289.7%20457.5%20290.5C458.0%20291.0%20458.1%20291.2%20458.1%20291.5C458.1%20292.1%20457.7%20292.7%20457.0%20293.0C456.7%20293.2%20456.3%20293.4%20456.0%20293.6C455.6%20294.0%20453.1%20294.5%20452.0%20294.5C451.5%20294.5%20450.6%20294.3%20449.9%20294.2ZM328.2%20294.1C326.0%20293.6%20324.3%20291.5%20324.3%20289.1C324.3%20287.6%20325.4%20285.8%20327.1%20284.5C327.9%20283.9%20331.1%20283.4%20333.3%20283.6L334.7%20283.6L335.1%20283.2C335.7%20282.7%20335.7%20282.4%20335.3%20281.5C334.6%20280.1%20334.1%20279.9%20331.8%20279.9C329.8%20279.8%20329.1%20280.0%20328.3%20280.8C327.5%20281.5%20327.1%20281.5%20326.5%20281.0C326.1%20280.6%20325.5%20279.7%20325.5%20279.5C325.5%20279.1%20326.3%20278.4%20327.3%20277.8C328.3%20277.2%20328.6%20277.1%20330.0%20276.8C331.8%20276.4%20332.5%20276.4%20334.4%20276.9C336.3%20277.3%20337.5%20278.3%20338.4%20280.2L338.9%20281.2L338.9%20287.3C339.0%20294.5%20339.1%20294.0%20337.7%20294.1C336.7%20294.2%20336.3%20294.0%20336.1%20293.5C335.7%20292.6%20335.3%20292.6%20334.3%20293.4C333.2%20294.3%20330.5%20294.6%20328.2%20294.1ZM484.1%20294.2C483.0%20293.9%20482.8%20293.8%20482.0%20293.2C479.5%20291.2%20479.4%20287.6%20481.6%20285.4C483.1%20284.0%20484.7%20283.6%20488.5%20283.6C490.8%20283.5%20490.9%20283.5%20491.0%20282.6C491.1%20281.8%20491.0%20281.5%20490.2%20280.7C489.5%20279.8%20488.9%20279.7%20487.1%20279.8C485.3%20279.9%20484.6%20280.1%20484.0%20280.7C483.6%20281.1%20483.4%20281.2%20483.0%20281.2C482.5%20281.2%20482.4%20281.1%20481.8%20280.4C481.4%20280.0%20481.1%20279.6%20481.1%20279.5C481.1%20279.1%20482.1%20278.2%20483.1%20277.6C483.9%20277.1%20486.0%20276.6%20487.6%20276.6C488.5%20276.6%20490.7%20277.0%20491.1%20277.3C492.5%20278.0%20493.8%20279.5%20494.1%20280.7C494.2%20281.1%20494.3%20283.1%20494.3%20287.4C494.4%20293.3%20494.4%20293.5%20494.1%20293.7C493.5%20294.3%20492.1%20294.2%20491.6%20293.4C491.1%20292.6%20490.6%20292.6%20489.7%20293.4C488.7%20294.2%20485.9%20294.6%20484.1%20294.2ZM297.3%20293.9C297.1%20293.8%20296.9%20293.7%20296.8%20293.7C296.8%20293.7%20296.8%20291.2%20296.8%20288.1L296.7%20282.4L296.3%20281.7C295.5%20280.3%20294.8%20279.9%20293.3%20279.9C291.5%20279.9%20290.8%20280.2%20289.8%20281.5C289.0%20282.6%20289.0%20282.5%20288.9%20288.2C288.8%20294.3%20288.9%20293.9%20287.3%20294.0C286.3%20294.0%20286.2%20294.0%20286.0%20293.7L285.7%20293.4L285.7%20285.4L285.7%20277.5L286.0%20277.2C286.3%20277.0%20286.5%20277.0%20287.3%20277.0C288.2%20277.1%20288.3%20277.1%20288.6%20277.4C289.4%20278.4%20289.4%20278.4%20290.2%20277.8C290.8%20277.2%20291.1%20277.1%20292.6%20276.8C295.8%20276.2%20298.1%20277.3%20299.5%20280.0L300.1%20281.0L300.0%20287.3C300.0%20294.6%20300.1%20294.0%20298.6%20294.1C298.0%20294.1%20297.5%20294.1%20297.3%20293.9ZM365.0%20294.0C364.4%20293.9%20364.2%20293.6%20364.2%20292.9C364.2%20292.6%20364.2%20289.0%20364.2%20284.8L364.2%20277.4L364.5%20277.2C364.9%20276.9%20366.1%20276.8%20366.7%20277.0C367.2%20277.1%20367.3%20277.2%20367.5%20277.7C367.8%20278.5%20368.3%20278.4%20369.2%20277.6C369.6%20277.2%20369.9%20277.1%20371.0%20276.8L372.4%20276.4L373.7%20276.7C375.3%20276.9%20375.6%20277.1%20376.4%20277.6C377.3%20278.3%20377.8%20279.0%20378.4%20280.1L378.9%20281.2L379.0%20287.3C379.0%20292.5%20379.0%20293.4%20378.8%20293.7C378.7%20293.9%20378.5%20294.0%20377.7%20294.0C376.6%20294.1%20375.9%20294.0%20375.7%20293.6C375.6%20293.4%20375.5%20292.4%20375.5%20288.2C375.5%20283.1%20375.5%20283.0%20375.2%20282.2C375.0%20281.6%20374.8%20281.2%20374.5%20280.9C373.6%20280.1%20373.5%20280.0%20371.8%20280.0C370.1%20280.0%20369.8%20280.1%20369.0%20280.9C367.7%20282.4%20367.6%20282.7%20367.6%20288.6C367.6%20292.0%20367.6%20293.3%20367.5%20293.5C367.2%20294.0%20366.1%20294.3%20365.0%20294.0ZM488.4%20291.2C489.0%20290.9%20489.4%20290.7%20490.0%20290.1C490.8%20289.2%20491.0%20288.9%20491.0%20287.6C491.0%20286.3%20490.9%20286.1%20489.7%20286.1C487.8%20286.1%20486.6%20286.3%20485.4%20286.8C484.4%20287.3%20484.4%20287.3%20483.9%20288.1C483.4%20289.0%20483.3%20289.0%20483.5%20289.5C483.7%20290.3%20484.2%20290.8%20484.9%20291.2C485.6%20291.6%20485.7%20291.6%20486.6%20291.6C487.2%20291.5%20487.8%20291.4%20488.4%20291.2ZM332.8%20291.2C333.9%20290.9%20334.8%20290.0%20335.3%20288.7C335.7%20287.6%20335.8%20286.8%20335.4%20286.5C335.1%20286.2%20335.0%20286.2%20333.2%20286.2C331.2%20286.2%20331.2%20286.2%20330.2%20286.6C329.2%20287.1%20328.2%20288.0%20328.0%20288.6C327.7%20289.6%20328.5%20290.7%20329.9%20291.2C330.9%20291.5%20331.6%20291.5%20332.8%20291.2ZM197.5%20291.1C198.7%20290.6%20199.5%20289.9%20200.2%20288.6L200.8%20287.4L200.8%20285.5L200.8%20283.6L200.3%20282.5C199.7%20281.3%20199.0%20280.6%20198.0%20280.2C197.5%20279.9%20195.5%20279.9%20194.5%20280.0C193.6%20280.2%20192.5%20281.1%20191.8%20282.2C191.0%20283.4%20191.0%20283.7%20191.0%20286.1L191.1%20288.0L191.6%20288.8C192.4%20290.1%20193.2%20290.7%20194.4%20291.1C195.8%20291.4%20196.5%20291.4%20197.5%20291.1ZM413.9%20291.0C414.6%20290.8%20415.6%20290.1%20416.3%20289.3C417.5%20288.0%20418.1%20284.9%20417.4%20283.7C417.3%20283.4%20417.1%20283.0%20417.1%20282.8C416.9%20282.2%20415.2%20280.5%20414.5%20280.2C413.9%20279.9%20411.9%20279.8%20410.9%20280.0C409.6%20280.2%20408.6%20281.0%20407.8%20282.5L407.2%20283.6L407.2%20285.5L407.2%20287.4L407.7%20288.5C408.3%20289.5%20408.6%20289.8%20409.9%20290.7C410.5%20291.1%20412.7%20291.3%20413.9%20291.0Z%22/%3E%3C/svg%3E") 50% 44%/62% auto no-repeat exclude,linear-gradient(#000 0 0)}
+.hio-edge{position:absolute;left:50%;top:44%;width:62%;transform:translate(-50%,-44%);pointer-events:none}
+.hio-edge svg{display:block;width:100%;height:auto;color:rgba(255,255,255,.18);filter:drop-shadow(0 1px .5px rgba(30,30,50,.28))}
+.k-hio .sw-chip{position:relative;z-index:2;color:#8C8A94;letter-spacing:.24em}
+.hio-soon{position:absolute;z-index:2;left:0;right:0;top:66%;margin:0;text-align:center;font-size:11px;letter-spacing:.34em;color:#8C8A94;font-weight:700}
+.pray-gate{display:none}
+html.prayed body>*{display:none!important}
+html.prayed body>.pray-gate{display:grid!important;place-items:center;min-height:100vh;min-height:100dvh;padding:24px;background:var(--bg)}
+html.prayed body{overflow:hidden}
+.uq-open{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);font:inherit;font-size:10px;letter-spacing:.12em;color:var(--sub);opacity:.55;background:none;border:0;padding:6px 8px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.uq{position:fixed;left:50%;bottom:calc(44px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(340px,calc(100vw - 32px));background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 40px -20px rgba(43,39,48,.45);padding:14px;font-size:13.5px}
+.uq[hidden]{display:none}
+html.prayed.uq-on body>.pray-gate{align-items:start;padding-top:9vh}
+.uq-log{max-height:34vh}
+.uq-log{max-height:40vh;overflow-y:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px}
+.uq-log p{margin:0;padding:8px 12px;border-radius:12px;line-height:1.6;max-width:85%;word-break:break-word}
+.uq-log .b{align-self:flex-start;background:var(--bg);color:var(--ink)}
+.uq-log .u{align-self:flex-end;background:var(--ink);color:var(--bg)}
+.uq-f{display:flex;gap:8px}
+.uq-f input{flex:1;min-width:0;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}
+.uq-f button{font:inherit;font-size:13px;font-weight:700;padding:8px 14px;border:0;border-radius:10px;background:var(--ink);color:var(--bg);cursor:pointer}
+.uq-f[hidden]{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .sw-chip small{display:inline-block;margin-left:10px;padding:1px 9px;border:1px solid currentColor;border-radius:999px;font-size:10.5px;letter-spacing:.1em;font-weight:700}
 .sw-main{margin:auto 0;padding:8px 0}
 .sw-lab{font-size:12px;letter-spacing:.12em;font-weight:700;color:var(--rose);margin-bottom:10px}
@@ -189,20 +272,45 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
 .sw-bb dt:first-child{margin-top:0}
 .sw-bb dd{margin:0}
 .sw-bb dt.k{color:var(--rose);font-weight:700}
-.sw-bb dd.k{font-family:var(--f-mincho);font-weight:700;font-size:15.5px;color:var(--rose)}
-.k-nn .sw-bb dt.k,.k-nn .sw-bb dd.k{color:var(--teal)}
+.sw-bb dd.k{font-family:var(--f-mincho);font-weight:700;font-size:16px;line-height:1.75;color:var(--ink)}
+.sw-bb dd.k em{font-style:normal;color:var(--rose)}
+.sw-bb dd.k{word-break:auto-phrase}
+.sw-bb dd.k s{text-decoration:none;background:linear-gradient(var(--teal),var(--teal)) 0 56%/100% 2px no-repeat}
+.k-nn .sw-bb dt.k{color:var(--teal)}
 .sw-bb ul{margin:0;padding-left:1.1em}
+.sw-bb ul.svc{padding:0;list-style:none}
+.sw-bb ul.plist{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line);font-size:13.5px}
+.sw-bb .plist>li{display:block;padding:7px 0;border-bottom:1px solid var(--line);line-height:1.65}
+.sw-bb .plist>li>b{display:block;font-size:11px;color:var(--sub);font-weight:500;letter-spacing:.06em}
+.sw-bb .plist small{display:block;font-size:12px;color:var(--sub)}
+.sw-bb .plist ul{margin:2px 0 0;padding-left:1.1em;font-size:12.5px;color:var(--sub)}
 .sw-bb .poem2{font-family:var(--f-mincho);font-size:17px;line-height:2.05;margin:0 0 14px}
-.sw-back .btn{align-self:flex-start;font-size:13px;padding:7px 15px;user-select:none}
 .stamp{position:absolute;top:26px;z-index:5;padding:3px 12px;border:2.5px solid;border-radius:10px;font-weight:700;font-size:19px;letter-spacing:.06em;background:rgba(255,255,255,.94);pointer-events:none;opacity:0}
-.stamp.yes{left:20px;transform:rotate(-9deg);color:var(--teal);opacity:var(--y,0)}
-.stamp.no{right:20px;transform:rotate(9deg);color:var(--rose);opacity:var(--n,0)}
+.stamp.yes{left:20px;transform:rotate(-9deg);color:var(--ink);opacity:var(--y,0)}
+.stamp.no{right:20px;transform:rotate(9deg);color:var(--sub);opacity:var(--n,0)}
 .sw.go-yes .stamp.yes,.sw.go-no .stamp.no{opacity:1}
 .dk-actions{display:flex;justify-content:space-between;max-width:456px;width:100%;margin:0 auto;padding:0 24px calc(12px + env(safe-area-inset-bottom))}
 .dk-actions[hidden]{display:none}
+.dk-title{text-align:center;padding:2px 0 8px;line-height:1.35;font-family:"Zen Maru Gothic",var(--f-gothic)}
+.dk-title span{display:block;font-size:11px;letter-spacing:.1em;color:var(--gold);font-weight:700}
+.dk-title b{display:block;font-size:18px;font-weight:900;letter-spacing:.05em;margin-top:2px}
+.dk-title .wk{font-style:normal;display:inline-block;margin:0 3px}
+.dk-title .wk i{font-style:normal;display:inline-block;font-size:1.22em;color:#D9822B;animation:wk 2.4s ease-in-out infinite}
+.dk-title .wk i:nth-child(1){transform:rotate(-13deg);animation-delay:0s}
+.dk-title .wk i:nth-child(2){transform:rotate(10deg);animation-delay:.12s}
+.dk-title .wk i:nth-child(3){transform:rotate(-9deg);animation-delay:.24s}
+.dk-title .wk i:nth-child(4){transform:rotate(13deg);animation-delay:.36s}
+@keyframes wk{0%,70%,100%{translate:0 0}80%{translate:0 -4px}90%{translate:0 0}}
+@media (prefers-reduced-motion:reduce){.dk-title .wk i{animation:none}}
+@media (max-height:680px){.dk-title{padding-bottom:4px}.dk-title span{font-size:10px}.dk-title b{font-size:16px}}
+.dk-prog{display:flex;align-items:center;height:12px}
+.dk-prog .dk-bar{flex:1}
+.dk-reset,.rs-reset{font:inherit;font-size:11.5px;letter-spacing:.08em;color:var(--sub);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;white-space:nowrap}
+.dk-reset.off{visibility:hidden}
+.rs-reset{display:block;margin:0 auto 8px;padding:10px 6px}
 .dk-btn{font:inherit;font-weight:700;font-size:14px;letter-spacing:.08em;background:none;border:0;padding:12px 4px;cursor:pointer;display:flex;align-items:center;gap:8px}
-.dk-btn.no{color:var(--rose)}
-.dk-btn.yes{color:var(--teal)}
+.dk-btn.no{color:var(--sub)}
+.dk-btn.yes{color:var(--ink)}
 .dk-btn span{font-weight:400}
 .dk-sad{display:none}
 .deck-view.dead{grid-template-rows:1fr;place-items:center}
@@ -222,6 +330,30 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
 .rs-k{font-size:12px;letter-spacing:.3em;color:var(--gold);font-weight:700;margin:0 0 6px}
 .rs h2{font-family:var(--f-mincho);font-size:clamp(28px,8vw,36px);line-height:1.45;margin:0 0 6px}
 .rs-s{margin:0 0 20px;color:var(--sub);font-size:15px}
+.rs-d{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;margin-bottom:12px;display:flex;flex-direction:column;gap:12px}
+.rs-d.k-top{border-color:var(--ink)}
+.rs-d .btn{align-self:flex-start;font-size:13px;padding:7px 15px}
+.rs-h{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--teal);margin:22px 0 10px}
+.deck-view.rs-on{grid-template-rows:auto minmax(0,1fr)}
+.deck-view.rs-on .dk-col{display:none}
+.deck-view.rs-on .dk-stage{max-width:920px}
+.rs-ch{margin:18px 0 6px}
+.rs-cb{border-radius:14px;padding:12px 16px;margin-bottom:10px;font-size:13.5px;font-weight:700;letter-spacing:.04em}
+.rs-cb b{margin-right:8px;letter-spacing:.12em}
+.rs-cb small{display:block;font-size:12px;font-weight:500;letter-spacing:.02em;margin-top:2px;color:var(--sub)}
+.rs-ch.ii .rs-cb{background:var(--rose-soft);color:var(--rose)}.rs-ch.nn .rs-cb{background:var(--teal-soft);color:var(--teal)}
+.rs-more{margin-top:18px}
+@media (min-width:760px){.rs{padding:24px 24px 48px}.rs-cases{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}.rs-cases .rs-d{margin:0}.rs-more{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:12px;align-items:start}.rs-more .rep{grid-column:2;grid-row:1/span 2}.rs-more .rs-d{margin:0}}
+.rs-banner{padding:30px 0 4px}
+.rs-banner[hidden]{display:none}
+.rs-banner p{margin:0;font-family:var(--f-mincho);font-weight:700;font-size:clamp(20px,5.6vw,27px);letter-spacing:.04em;line-height:1.6}
+.rs-banner b{font-size:1.2em;margin-right:2px}
+.dim{position:relative}
+.bz{filter:blur(7px);opacity:.42;user-select:none;-webkit-user-select:none;pointer-events:none}
+[data-k] *{transition:opacity .7s,filter .7s}
+.rescue{position:absolute;top:10px;right:10px;z-index:3;font:inherit;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 14px;cursor:pointer;box-shadow:0 6px 16px -8px rgba(43,39,48,.4);transition:opacity .45s,color .3s;white-space:nowrap}
+.rescue.ok{color:var(--rose)}
+.rescue.bye{opacity:0;pointer-events:none}
 .rs-g{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-bottom:12px}
 .rs-g h3{font-size:12px;letter-spacing:.14em;margin:0 0 8px;color:var(--teal)}
 .rs-g.n h3{color:var(--rose)}
@@ -229,33 +361,36 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
 .rs-g li{padding:5px 0;border-top:1px solid var(--line)}
 .rs-g li:first-child{border-top:0}
 .rs-g li a{text-underline-offset:3px}
-.rs-again{font:inherit;font-size:13px;color:var(--rose);background:none;border:0;padding:10px 0 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.rs-again{font:inherit;font-size:13px;color:var(--ink);background:none;border:0;padding:10px 0 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .rs-cta{display:flex;justify-content:center;margin:18px 0 12px}
 .to-deck{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:20;font:inherit;font-size:13px;font-weight:700;color:var(--bg);background:var(--ink);border:0;border-radius:999px;padding:11px 18px;cursor:pointer;box-shadow:0 10px 24px -10px rgba(43,39,48,.6)}
 .js body.mode-deck .to-deck{display:none}
 @media (max-height:660px){.sw-wave{display:none}}
-@media (max-height:620px){.sw-face{padding:18px 20px 16px}.sw-line{font-size:21px}.k-top .sw-front .sw-line{font-size:27px}}
+@media (max-height:700px){.sw-face{padding:18px 20px 16px}.sw-band{margin:-18px -20px 0;padding:11px 20px 9px}.k-ii .sw-line,.k-nn .sw-line{font-size:17px;line-height:1.5}.sw-did{margin-top:10px;padding-top:8px}.sw-did div,.sw-did ul{font-size:12px;line-height:1.6}.sw-foot{padding-top:10px}.sw-foot b{font-size:16px}}
+@media (max-height:600px){.sw-face{overflow-y:auto}.sw-split>div{padding:12px 14px}.sw-split .sw-line{font-size:18px}}
+@media (max-height:620px){.sw-face{padding:18px 20px 16px}.sw-band{margin:-18px -20px 0;padding:12px 20px 10px}.sw-line{font-size:21px}.k-ii .sw-line,.k-nn .sw-line{font-size:17px}.sw-did{margin-top:10px;padding-top:8px}.k-top .sw-front .sw-line{font-size:27px}}
 @media (prefers-reduced-motion:reduce){.sw,.sw-in,.dk-bar i,.sw-line s{transition:none!important}.sw.nudge,.dk-dead,.dk-ex,.dk-pray{animation:none}}
 </style>
-<script>document.documentElement.className='js';</script>
+<script>document.documentElement.className='js';(function(){try{if(/[?&#]unlock\b/.test(location.search+location.hash)){localStorage.removeItem('nanoca-pray')}else if(/(^|\.)nanoca-japan\.github\.io$/.test(location.hostname)&&localStorage.getItem('nanoca-pray')){document.documentElement.className+=' prayed'}}catch(e){}})();</script>
 </head>
 <body>
+<div class="pray-gate" id="prayGate"><div class="dk-pray" ><p>貴社の益々のご発展をお祈り申し上げます。</p><p class="sg">株式会社ナノカ<br>代表取締役社長 大浦詩帆</p></div><button class="uq-open" id="uqOpen" type="button">いいわけして解除依頼</button><div class="uq" id="uq" hidden><div class="uq-log" id="uqLog" aria-live="polite"></div><form class="uq-f" id="uqF"><input id="uqIn" autocomplete="off" aria-label="入力"><button type="submit">送る</button></form></div></div>
 <script>document.body.className=/^#[a-z]/.test(location.hash)?'mode-list':'mode-deck';</script>
 
 <div class="deck-view" id="deck">
   <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gw" x1="0" x2="1"><stop offset="0" stop-color="#E8C98A"/><stop offset=".55" stop-color="#D98AA0"/><stop offset="1" stop-color="#7FBFB4"/></linearGradient></defs></svg>
   <div class="dk-top">
-    <a class="logo" href="#" id="dkLogo">nanoca<small>株式会社ナノカ</small></a>
+    <a class="logo" href="#" id="dkLogo">nanoca inc.<small>株式会社ナノカ</small></a>
     <button class="dk-link" id="toList" type="button">快適に読みたい人向けボタン</button>
   </div>
   <div class="dk-col">
-    <div class="dk-bar" aria-hidden="true"><i id="dkBar"></i></div>
-    <div class="dk-line"><span id="dkCount"></span><span class="dk-say hint" id="dkSay" aria-live="polite"></span><span></span></div>
+    <div class="dk-title"><span>弊社の抜粋事例で、価値観すりあわせ！</span><b>ナノカの<i class="wk"><i>わ</i><i>く</i><i>わ</i><i>く</i></i>WORK CHECK</b></div><div class="dk-prog"><div class="dk-bar" aria-hidden="true"><i id="dkBar"></i></div></div>
+    <div class="dk-line"><span class="dk-say" id="dkSay" hidden></span><button class="dk-reset off" id="btnUndo" type="button">ひとつ戻る</button><button class="dk-reset off" id="btnReset" type="button">最初に戻る</button></div>
   </div>
-  <div class="dk-stage" id="dkStage" aria-label="ナノカのしごとのカード。右へスワイプで「興味ある」、左へスワイプで「興味ない」。タップかスペースキーで、くわしい面にめくれます。"></div>
+  <div class="dk-stage" id="dkStage" aria-label="ナノカのしごとのカード。右へスワイプで「わくわくする」、左へスワイプで「わくわくしない」。わくわくするを選んだカードは、最後にくわしく読めます。"></div>
   <div class="dk-actions" id="dkActs">
-    <button class="dk-btn no" id="btnNo" type="button"><span aria-hidden="true">←</span>興味ない</button>
-    <button class="dk-btn yes" id="btnYes" type="button">興味ある<span aria-hidden="true">→</span></button>
+    <button class="dk-btn no" id="btnNo" type="button"><span aria-hidden="true">←</span>わくわくしない</button>
+    <button class="dk-btn yes" id="btnYes" type="button">わくわくする<span aria-hidden="true">→</span></button>
   </div>
   <div class="dk-sad" id="dkSad"></div>
 </div>
@@ -263,17 +398,17 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#">nanoca<small>株式会社ナノカ</small></a>
+    <a class="logo" href="#">nanoca inc.<small>株式会社ナノカ</small></a>
     <nav class="menu" aria-label="ページ内のメニュー">
       <a href="#about">ナノカについて</a>
       <a href="#services">しごと</a>
-      <a href="#team">所属</a>
-      <a href="#profile">代表</a>
+      <a href="#team">参画プロジェクト</a>
       <a href="#company">会社概要</a>
+      <a href="#profile">代表</a>
       <a href="#contact">お問い合わせ</a>
     </nav>
   </div>
-</header>
+</header><div class="rs-banner" id="rsBanner" hidden><div class="wrap"><p><span style="white-space:nowrap"><b id="rsCount">0</b>回わくわくしました、</span><span style="white-space:nowrap">良い日です。</span></p></div></div>
 
 <main>
   <div class="hero">
@@ -286,7 +421,7 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
       </g>
     </svg>
     <div class="wrap">
-      <div class="eyebrow">NANOCA INC.</div>
+      <div class="eyebrow">nanoca inc.</div>
       <h1>ナノカは、<br>いいわけする会社。</h1>
       <p>声にしたい、言葉にしたい、<wbr>踏み出したいに、<wbr><span style="white-space:nowrap">“良い言い分け”を。</span></p>
     </div>
@@ -295,69 +430,45 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
   <section id="about">
     <div class="wrap">
       <p class="sec-label">ABOUT</p>
-      <h2>ナノカのしごとってなんナノカ？</h2>
-      <p class="poem">こうなのか、そうなのか、ああなのか、どうなのか。<br>たくさんの言い訳をかんがえると、<br>あなたが次に、間に合う理由になる。</p>
+      <h2>ナノカの想いってなんナノカ？</h2>
+      <p class="poem">こうなのか、そうなのか、ああなのか、どうなのか。<br>“いいわけ”を考えることから逃げなければ、<br>だれかのなにかに、まだ間に合う理由になる。</p>
+    </div>
+  </section>
+
+  <section id="concept">
+    <div class="wrap">
+      <p class="sec-label">CONCEPT</p>
+      <h2>いいわけの、言い分け</h2>
+      <p class="lead" style="margin-bottom:0">ナノカの“いいわけ”には、ふたつの言い分けがあります。踏み出す理由になる“良い訳”を、つくること。やらない理由になる“言い訳”を、なくすこと。</p>
     </div>
   </section>
 
   <section id="services">
     <div class="wrap">
       <p class="sec-label">WORKS</p>
-      <h2>いいわけの、言い分け</h2>
-      <p class="lead" style="margin-bottom:0">ナノカの「いいわけ」には、ふたつの言い分けがあります。踏み出す理由になる“良い訳”を、つくること。やらない理由になる“言い訳”を、なくすこと。</p>
-
-      <div class="big first">
-        <div class="no">01</div>
-        <div class="bt">“良い訳”を、つくる</div>
-        <p class="bl">踏み出す理由を、ことばとかたちに。</p>
-        <div class="sub"><span class="axis">ことば｜SNSの企画設計・コピーライティング・デザイン</span><h4 class="st">伝えたい人と一緒に、受け取る人が動きたくなる理由を考える</h4><div class="services"><article class="card"><span class="tag">継続中</span><h3>コエトワ<small>ラジオ大阪 ／ 協業</small></h3><dl class="ex"><dt>だれの</dt><dd>声の価値をひもとくラジオ番組の（ラジオ大阪・YouTube同時配信）</dd><dt>なにを</dt><dd>SNSと、切り抜き動画を</dd><dt>どうした</dt><dd>SNSマーケティングコンサルタントとして、SNSの運用と縦型の切り抜き動画を担当。音声だけの番組の切り抜きが、1本で数千〜1万回を超えて再生されています。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">耳だけの番組を、指で止めて「見てみる」理由に。</dd></dl></article><article class="card"><span class="tag">社名は伏せています</span><h3>企業のことば<small>KEY MESSAGE ／ NAMING ／ VERTICAL VIDEO</small></h3><dl class="ex"><dt>だれの</dt><dd>大手食品メーカー・化粧品ブランド・家電メーカーの</dd><dt>なにを</dt><dd>商品の伝え方を</dd><dt>どうした</dt><dd><ul><li>キーメッセージ（ハッシュタグが商品パッケージに掲載）</li><li>愛称の発案（関連動画 486万回再生）</li><li>縦型動画の構成（広告の成果で社内の過去最高を更新）</li></ul></dd><dt class="ii">つくった良い訳</dt><dd class="ii">商品を口実に、誰かと話したくなる。試したくなる。</dd></dl></article><article class="card"><h3>出演のお願いの提案書<small>PROPOSAL</small></h3><dl class="ex"><dt>だれの</dt><dd>自治体と俳優のタイアップの</dd><dt>なにを</dt><dd>出演のお願いを</dd><dt>どうした</dt><dd>一度は見送られた出演交渉の提案書を、ひと晩で制作。ご本人の承諾につながり、マネージャーの方から「ラブレターでした」と言っていただきました。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">「ゆかりがない」を、「出る理由」に変えた。</dd></dl></article><article class="card"><h3>ClaN Entertainment<small>日本テレビグループ ／ VTuberエンターテインメント</small></h3><dl class="ex"><dt>だれの</dt><dd>VTuberエンターテインメント事業の</dd><dt>なにを</dt><dd>展示ブースと、配信の画面を</dd><dt>どうした</dt><dd>「VTuberがとにかく熱い、ということを大きなパネルにしたい」というご相談に、コンテンツ東京（東京ビッグサイト）のブースの巨大パネルを企画・デザイン。VTuber事務所と食品メーカーのタイアップ配信の画面デザインも手がけました。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">通りがかった人が足を止めて、VTuberの熱に触れる理由。</dd></dl></article></div></div>
-        <div class="sub"><span class="axis">かたち｜アートプロダクト</span><h4 class="st">声を測って、かたちに遺す</h4><div class="services"><article class="card"><span class="tag prep">最初のご依頼の準備中</span><h3>声標本<small>KOE-HYOHON ／ 科学監修：心理学の博士</small></h3><dl class="ex"><dt>だれの</dt><dd>大切な人の声を、手元に置いておきたい人の</dd><dt>なにを</dt><dd>声を</dd><dt>どうした</dt><dd>録音して音の特徴を測り、乱数を使わない決まった規則で、その人だけの一点物のかたちへ翻訳。代表の手で花を添えてお届けする受注制作です。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">記念日や贈りものを口実に、後回しにしていた「声を残す」を、今日にする。</dd></dl><div class="more"><a class="btn" href="https://nanoca-japan.github.io/koe-hyohon/" target="_blank" rel="noopener">声標本を見る →</a></div></article><article class="card"><span class="tag">対面で体験</span><h3>声名刺<small>KOE-MEISHI</small></h3><dl class="ex"><dt>だれの</dt><dd>お会いした方の</dd><dt>なにを</dt><dd>その場のひとことを</dd><dt>どうした</dt><dd>名刺のQRを読み取って吹き込むと、声のかたちが一枚になります。</dd><dt class="ii">つくった良い訳</dt><dd class="ii">初対面でも、声の話からはじめられる。</dd></dl></article></div></div>
-      </div>
-
-      <div class="big">
-        <div class="no">02</div>
-        <div class="bt">“言い訳”を、なくす</div>
-        <p class="bl">やらない理由を、道具で消す。</p>
-        <div class="sub"><span class="axis">ウェブサービス｜ぽちっと配信屋</span><h4 class="st">配信者とリスナーのあいだに</h4><div class="services"><article class="card"><span class="tag">公開中</span><h3>ぽちコメ<small>ぽちっと配信屋</small></h3><dl class="ex"><dt>だれの</dt><dd>配信者と、リスナーの</dd><dt>なにを</dt><dd>コメントとスパチャを</dd><dt>どうした</dt><dd>わんコメで使える演出テンプレートに。コメントが泡や雪、風船やハートになって画面で動き、スパチャは金額で7段階に。赤スパは「3・2・1」で記念写真。推しマークで作るオーダーメイドも。</dd><dt class="nn">なくした言い訳</dt><dd class="nn">「何を送っても、流れて気づかれないかも」</dd></dl><div class="more"><a class="btn" href="https://pochittolive.booth.pm/" target="_blank" rel="noopener">ぽちコメを見る（BOOTH）→</a></div></article><article class="card"><span class="tag">公開中</span><h3>forTUNE STOCK<small>ぽちっと配信屋</small></h3><dl class="ex"><dt>だれの</dt><dd>歌い手・VTuberと、リスナーの</dd><dt>なにを</dt><dd>音を</dd><dt>どうした</dt><dd>音の診断とアーカイブ。アーティストごとの「店舗」で、リスナーが何度でも、その人の音と出会いなおせます。</dd><dt class="nn">なくした言い訳</dt><dd class="nn">「どの歌から聴けばいいか、わからない」</dd></dl><div class="more"><a class="btn" href="https://nanoca-japan.github.io/fortunestock/" target="_blank" rel="noopener">forTUNE STOCK を見る →</a></div></article></div></div>
-        <div class="sub"><span class="axis">ウェブサービス｜歌い手のために</span><h4 class="st">歌を出す日を、待たせない</h4><div class="services"><article class="card"><span class="tag">公開中</span><h3>Takeme2mix Studio<small>テイクミー・トゥ・ミックス スタジオ</small></h3><dl class="ex"><dt>だれの</dt><dd>歌い手の</dd><dt>なにを</dt><dd>歌とインストを</dd><dt>どうした</dt><dd>預けるだけで、ピッチ補正からマスタリングまで済んだ2MIXの候補を4つ。YouTube・ショート用の動画まで。はじめての1曲は無料です（メールアドレスの確認だけ・1つのアドレスで1回）。</dd><dt class="nn">なくした言い訳</dt><dd class="nn">「MIX師さんの予定が合わないから、まだ出せない」</dd></dl><div class="more"><a class="btn" href="https://takeme2mix.com/?utm_source=nanoca_hp" target="_blank" rel="noopener">Takeme2mix Studio を見る →</a></div></article></div></div>
-      </div>
+      <details class="acc">
+        <summary><span class="no">01</span><span class="bt">“良い訳”を、つくる</span></summary>
+        <div class="services"><article class="card" data-k="コエトワ"><span class="tag">継続中</span><h3>コエトワ<small>VoiStock PTE. LTD. ／ ラジオ大阪</small></h3><dl class="ex"><dt class="ii">番組SNSの良い訳</dt><dd class="ii fit">「音声だけ」のラジオ番組を、<br><em>「数万回見られる動画」</em>にしました。</dd><dt>ナノカのしたこと</dt><dd>ラジオを聴かない人にも映像として楽しんでもらえるよう、聴きどころの選び方からテロップや画面の動きまで工夫した縦型の切り抜き動画を制作。愛されるXのIP運用も担当しています。</dd><dt>聴く・見る</dt><dd><a href='https://radiko.jp/r_seasons/10032475' target='_blank' rel='noopener'>radikoで聴く →</a>　<a href='https://www.youtube.com/@koetowa' target='_blank' rel='noopener'>YouTubeで聴く →</a></dd></dl><div class="more"><a class="btn" href="https://www.instagram.com/koetowa_radio/reel/DdvxuQyT_OG/" target="_blank" rel="noopener">縦型動画を見る（福山潤さん回）→</a></div></article><article class="card" data-k="企業のことば"><span class="tag">社名は伏せています</span><h3>企業のことば<small>KEY MESSAGE ／ NAMING ／ VERTICAL VIDEO</small></h3><dl class="ex"><dt class="ii">商品のことばの良い訳</dt><dd class="ii fit">「既存の商品」の良さを、<br><em>「口に出したくなる言葉と見せ方」</em>で<br>新鮮に伝えなおしました。</dd><dt>ナノカのしたこと</dt><dd><ul><li>キーメッセージ（ハッシュタグが商品パッケージに掲載）</li><li>愛称の発案（関連動画 486万回再生）</li><li>縦型動画の構成（広告の成果で社内の過去最高を更新）</li></ul></dd><dt>くわしく</dt><dd>大手食品メーカー・化粧品ブランド・家電メーカーのお仕事です。</dd></dl></article><article class="card" data-k="出演のお願いの提案書"><h3>出演のお願いの提案書<small>PROPOSAL</small></h3><dl class="ex"><dt class="ii">キャスティングの良い訳</dt><dd class="ii fit">「所縁がないから出演NG」を、<br><em>「出演OKと感謝の気持ち」</em>に<br>変えました。</dd><dt>ナノカのしたこと</dt><dd>誰も知らなかった所縁と、未来にできる所縁を見つけ、ご本人が知らないからこそ本音で話せる企画内容を提案。</dd><dt>くわしく</dt><dd>自治体と俳優のタイアップで、一度は見送られた出演交渉の提案書を、ひと晩で制作。マネージャーの方から「ラブレターでした」と言っていただきました。</dd></dl></article><article class="card" data-k="ClaN Entertainment"><h3>ClaN Entertainment<small>日本テレビグループ ／ VTuberエンターテインメント</small></h3><dl class="ex"><dt class="ii">展示ブースの良い訳</dt><dd class="ii fit">「VTuberがアツい」の真意を、<br><em>「巨大パネルのデザイン」</em>で<br>誰でもわかるようにしました。</dd><dt>ナノカのしたこと</dt><dd>東京ビッグサイトで開かれた展示会「コンテンツ東京」のブースのパネル内容とデザイン設計を担当し、今注目される事業の言語化と図示化で、“難しくない”興味の入り口をつくりました。</dd><dt>くわしく</dt><dd>VTuber事務所と食品メーカーのタイアップ配信の画面デザインも手がけました。</dd></dl></article><article class="card" data-k="声標本"><span class="tag prep">最初のご依頼の準備中</span><h3>声標本<small>KOE-HYOHON ／ 科学監修：心理学の博士</small></h3><dl class="ex"><dt class="ii">メモリアルの良い訳</dt><dd class="ii fit">「スマホに埋もれていく大切な声」を、<br><em>「世界にひとつの美しいかたち」</em>にして<br>目を合わせられるしくみをつくりました。</dd><dt>ナノカのしたこと</dt><dd>博士の科学監修のもと、声を録音して音の特徴を測り、乱数を使わない決まった規則で造形に変換。その人の声にはその人らしさがありながらも、内容やシチュエーションによって同じ形はひとつとして生まれません。</dd><dt>くわしく</dt><dd>ナノカはこれを「非再現的な再現性」と呼び、グリーフケアや終活、ペット関連、ブライダル関連の商品として販売を予定しています。</dd></dl><div class="more"><a class="btn" href="https://nanoca-japan.github.io/koe-hyohon/" target="_blank" rel="noopener">声標本を見る →</a></div></article></div>
+      </details>
+      <details class="acc">
+        <summary><span class="no">02</span><span class="bt">“言い訳”を、なくす</span></summary>
+        <div class="services"><article class="card" data-k="ぽちっと配信屋"><span class="tag">公開中</span><h3>ぽちっと配信屋<small>配信する人・歌う人の道具屋</small></h3><dl class="ex"><dt class="nn">表現の言い訳</dt><dd class="nn fit"><s>「やりたいけど、スキルも時間もない」</s><br>ライブ配信の演出も、歌のMIXも、<br>みんなが直感的に表現できるように。</dd><dt>ナノカのしたこと</dt><dd>ひとりで配信・歌ってみたをする人のための道具を、「ぽちっと配信屋」としてつくっています。ぽちコメ／ゆきコメ／LIKEaLIVE／推しながき／ぽちもじ／ぽちっと配信キット／Takeme2mix Studio ほか。</dd><dt>くわしく</dt><dd><ul class='svc'><li><b>ぽちコメ</b>「スパチャは嬉しいけど、催促したくない」に。コメントやスパチャが演出になって、自然にリアクションできる配信演出（わんコメで使える版と、わんコメなしのlite）。</li><li><b>ゆきコメ</b>コメントが雪になって降る、冬の配信演出（ファンマ版も）。</li><li><b>LIKEaLIVE</b>声でネオンが光る、歌枠のライブ照明。</li><li><b>推しながき</b>来てくれた人を覚えておくリスナー帳。スパチャの合計とお礼忘れ防止つき。</li><li><b>ぽちもじ</b>ひらがなを書くだけで、自分の字のフォントに。</li><li><b>ぽちっと配信キット</b>MacBookで、ボタンで配信。配信前の点検「ぽちっと健康診断」は無料。</li><li><b>Takeme2mix Studio</b>「歌いたいけどMIXのスキルがない」に。歌とインストをアップするだけで、好みに近い2MIXを選べる。<a href='https://takeme2mix.com/?utm_source=nanoca_hp' target='_blank' rel='noopener'>サイトを見る →</a></li></ul></dd></dl><div class="more"><a class="btn" href="https://pochittolive.booth.pm/" target="_blank" rel="noopener">ぽちっと配信屋を見る（BOOTH）→</a></div></article><article class="card" data-k="forTUNE STOCK"><span class="tag">ベータ版</span><h3>forTUNE STOCK<small>歌い手・VTuberとファンのために</small></h3><dl class="ex"><dt class="nn">セルフPRの言い訳</dt><dd class="nn fit"><s>「何度も聴いてほしいって言えない」</s><br>今の気分にマッチする曲の診断で、<br>ファンが自ら聴いてシェアするように。</dd><dt>ナノカのしたこと</dt><dd>歌い手・VTuberさんごとに、今の気分にマッチする曲の診断サービスをつくりました。ファンが自ら聴いてシェアでき、過去の曲にも何度でも出会いなおせます。</dd></dl><div class="more"><a class="btn" href="https://fortunestock-jp.github.io/clohan/" target="_blank" rel="noopener">ベータ版を見る →</a></div></article></div>
+      </details>
     </div>
   </section>
 
   <section id="team">
     <div class="wrap">
-      <p class="sec-label">TEAM</p>
-      <div class="team">
+      <p class="sec-label">PROJECT</p>
+      <div class="team" data-k="team">
         <div>
-          <h3>声遊楽プロジェクト 公式Team</h3>
-          <p>ナノカは、声の研究を社会とともに進める「声遊楽プロジェクト」の公式Teamに所属しています（企画・発信パートナー・2026年11月〜）。</p>
+          <h3>声遊楽プロジェクト</h3>
+          <p>株式会社ナノカは、声の研究を社会とともに進める「声遊楽プロジェクト」に、公式Teamとして参画しています（企画・発信パートナー・2026年11月〜）。</p>
         </div>
         <div><a class="btn" href="https://seiyugaku.jp/team" target="_blank" rel="noopener">声遊楽プロジェクトのTeam →</a></div>
       </div>
     </div>
   </section>
-
-  <section id="profile">
-    <div class="wrap">
-      <p class="sec-label">PROFILE</p>
-      <div class="profile">
-        <div>
-          <div class="name">大浦 詩帆<small>OURA SHIHO</small></div>
-          <div class="role">「いいわけ」のアーティスト<br>株式会社ナノカ 代表</div>
-        </div>
-        <div>
-          <p>声とことばと手で、作品をつくっています。伝えたい相手はいるのに、届ける理由が見つからなくて後回しにしてしまう。そんな一歩の前に、声にする・動きだすための“いいわけ”をつくるのが、わたしの仕事です。</p>
-          <ul class="arts">
-            <li><b>顔を出さない表現</b><span>名義を伏せて、作詞・作曲・編曲と歌をしています（名義は非公開）。</span></li>
-            <li><b>顔を出す表現</b><span>ナレーション（日台のキャンプ番組「Let's camping」）／YouTube出演（日本の食文化を台湾へ伝えるチャンネルのシリーズ・台湾のYouTuberアワード「走鐘獎」ノミネート）／登壇（ブランドサミット2021ほか）／モデル</span></li>
-            <li><b>HIO<span class="soon">coming soon</span></b><span>声を、そっと身につける。</span></li>
-          </ul>
-          <p>表現者の目で、企画もします。SNS・PRの実務を約10年。台湾最大級のSNSの日本版の立ち上げ、インフルエンサーメディアの編集長を経て独立し、2024年に株式会社ナノカを設立。日本語・中国語・英語。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section id="company">
     <div class="wrap">
       <p class="sec-label">COMPANY</p>
@@ -368,8 +479,29 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
         <tr><th>設立</th><td>2024年5月</td></tr>
         <tr><th>所在地</th><td>東京都新宿区</td></tr>
         <tr><th>法人番号</th><td>3011101107300</td></tr>
-        <tr><th>事業内容</th><td>SNSの企画設計・コピーライティング・デザインの受託<br>アートプロダクト（声標本ほか）の企画・制作<br>ウェブサービスの企画・開発<br>表現活動（音楽・ナレーション・出演・登壇）</td></tr>
+        <tr><th>事業内容</th><td>SNSコミュニケーションのプランニング・コンサルティング・アドバイザリー<br>コピーライティング・デザインの受託制作<br>アートプロダクト（声標本ほか）の企画・製造・販売<br>ウェブサービスの企画・開発・運営<br>表現活動（音楽・ナレーション・出演・登壇）</td></tr>
       </table>
+    </div>
+  </section>
+
+
+  <section id="profile">
+    <div class="wrap">
+      <p class="sec-label">PROFILE</p>
+      <div class="profile" data-k="rep">
+        <div>
+          <div class="name">大浦 詩帆<small>OURA SHIHO</small></div>
+          <div class="role">株式会社ナノカ 代表</div>
+        </div>
+        <div>
+          <ul class="arts">
+            <li><b>顔を出さない表現</b><span>シンガーソングライター（顔出しなしのため名称非公開）</span></li>
+            <li><b>顔を出す表現</b><span>ナレーション（日台のキャンプ番組「Let's camping」）／YouTube出演（日本の食文化を台湾へ伝えるチャンネルのシリーズ・台湾のYouTuberアワード「走鐘獎」ノミネート）／登壇（ブランドサミット2021ほか）／モデル</span></li>
+            <li data-k="hio"><b><svg class="hio-mark" xmlns="http://www.w3.org/2000/svg" viewBox="125 61 427 183" role="img" aria-label="HIO"><g fill="none" stroke="currentColor" stroke-width="7"><path d="M132 72V233M283 72V233M341 72V233M132 153A103.6 103.6 0 0 1 283 153"/><circle cx="460" cy="152.3" r="84.3"/></g></svg><span class="soon">coming soon</span></b><span>和を大切にするアートブランド</span></li>
+          </ul>
+          <ul class="plist"><li><b>誕生日</b><span>7月7日生まれ（覚えやすいですね）</span></li><li><b>出身</b><span>長崎県佐世保市</span></li><li><b>高校</b><span>聖和女子学院高等学校英語科卒<small>※在学時、台湾の崇光女中へ長期留学</small></span></li><li><b>大学</b><span>早稲田大学社会科学部卒<small>※在学時、台湾大学へ学部初の交換留学</small></span></li><li><b>職歴</b><span>SNS・PRの実務を約10年<ul><li>台湾最大級のSNSの日本版の立ち上げ</li><li>インフルエンサーメディアの編集長を経て独立</li><li>2024年に株式会社ナノカを設立</li></ul></span></li><li><b>言語</b><span>日本語（ネイティブ）・中国語・英語</span></li><li><b>資格</b><span>PRSJ認定 PRプランナー補／HSK 5級／情報処理検定 2級／ワープロ実務検定 最高位／タイピングスピード認定試験 最高位</span></li><li><b>特技</b><span>タイピング</span></li><li><b>コンプレックス</b><span>膝小僧の感じ</span></li><li><b>いちばん好きな歌声</b><span>Salyu</span></li><li><b>いちばん好きなキーボード</b><span>『REALFORCE（東プレ）』</span></li><li><b>いちばん好きなドビュッシー</b><span>『ベルガマスク組曲 プレリュード』『塔』</span></li><li><b>いちばん好きな小林賢太郎</b><span>『まる』『TEXT』</span></li><li><b>いちばん好きな星新一</b><span>『ようこそ地球さん』</span></li><li><b>いちばん好きなQuizKnock</b><span><ul><li>河村さんの「2極点」</li><li>ふくらPの「結局つくる側が強い」</li></ul></span></li><li><b>いちばん好きな台湾</b><span><ul><li>人</li><li>蔥抓餅</li></ul></span></li><li><b>夢</b><span>Salyuと一緒に歌う</span></li><li><b>似ていると言われる動物</b><span>鹿</span></li><li><b>ひとこと</b><span>ここまで読んでくれている方、ありがとうございます</span></li></ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -393,13 +525,11 @@ body.mode-deck{overflow:hidden;overscroll-behavior:none}
 <button class="to-deck" id="toDeck" type="button">スワイプで見る</button>
 <script>
 (function(){
-var D=[{"kind": "top", "chip": "NANOCA INC.", "line": "ナノカは、<br>いいわけする会社。", "note": "声にしたい、言葉にしたい、<wbr><span style=\"white-space:nowrap\">踏み出したいに、<\/span><wbr><span style=\"white-space:nowrap\">“良い言い分け”を。<\/span>", "foot": "興味ある？", "rname": "ナノカは、いいわけする会社。", "bname": "ナノカのしごとってなんナノカ？", "back": "<p class=\"poem2\">こうなのか、そうなのか、<br>ああなのか、どうなのか。<\/p><p class=\"poem2\">たくさんの言い訳をかんがえると、<br>あなたが次に、間に合う理由になる。<\/p>"}, {"kind": "info", "chip": "いいわけの、言い分け", "line": "“良い訳”を、つくる。<br>“言い訳”を、なくす。", "name": "ナノカの「いいわけ」は、ふたつ", "rname": "いいわけの、言い分け", "back": "<p>踏み出す理由になる“良い訳”を、つくること。<\/p><p>やらない理由になる“言い訳”を、なくすこと。<\/p><p>ここから先は、そのしごとを1枚ずつ。<\/p>"}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "ことば", "lab": "つくった良い訳", "line": "耳だけの番組を、指で止めて「見てみる」理由に。", "name": "コエトワ", "sub": "ラジオ大阪 ／ 協業", "tag": "継続中", "back": "<dl><dt>だれの<\/dt><dd>声の価値をひもとくラジオ番組の（ラジオ大阪・YouTube同時配信）<\/dd><dt>なにを<\/dt><dd>SNSと、切り抜き動画を<\/dd><dt>どうした<\/dt><dd>SNSマーケティングコンサルタントとして、SNSの運用と縦型の切り抜き動画を担当。音声だけの番組の切り抜きが、1本で数千〜1万回を超えて再生されています。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">耳だけの番組を、指で止めて「見てみる」理由に。<\/dd><\/dl>", "link": null}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "ことば", "lab": "つくった良い訳", "line": "商品を口実に、誰かと話したくなる。試したくなる。", "name": "企業のことば", "sub": "KEY MESSAGE ／ NAMING ／ VERTICAL VIDEO", "tag": "社名は伏せています", "back": "<dl><dt>だれの<\/dt><dd>大手食品メーカー・化粧品ブランド・家電メーカーの<\/dd><dt>なにを<\/dt><dd>商品の伝え方を<\/dd><dt>どうした<\/dt><dd><ul><li>キーメッセージ（ハッシュタグが商品パッケージに掲載）<\/li><li>愛称の発案（関連動画 486万回再生）<\/li><li>縦型動画の構成（広告の成果で社内の過去最高を更新）<\/li><\/ul><\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">商品を口実に、誰かと話したくなる。試したくなる。<\/dd><\/dl>", "link": null}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "ことば", "lab": "つくった良い訳", "line": "「ゆかりがない」を、「出る理由」に変えた。", "name": "出演のお願いの提案書", "sub": "PROPOSAL", "tag": "", "back": "<dl><dt>だれの<\/dt><dd>自治体と俳優のタイアップの<\/dd><dt>なにを<\/dt><dd>出演のお願いを<\/dd><dt>どうした<\/dt><dd>一度は見送られた出演交渉の提案書を、ひと晩で制作。ご本人の承諾につながり、マネージャーの方から「ラブレターでした」と言っていただきました。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">「ゆかりがない」を、「出る理由」に変えた。<\/dd><\/dl>", "link": null}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "ことば", "lab": "つくった良い訳", "line": "通りがかった人が足を止めて、VTuberの熱に触れる理由。", "name": "ClaN Entertainment", "sub": "日本テレビグループ ／ VTuberエンターテインメント", "tag": "", "back": "<dl><dt>だれの<\/dt><dd>VTuberエンターテインメント事業の<\/dd><dt>なにを<\/dt><dd>展示ブースと、配信の画面を<\/dd><dt>どうした<\/dt><dd>「VTuberがとにかく熱い、ということを大きなパネルにしたい」というご相談に、コンテンツ東京（東京ビッグサイト）のブースの巨大パネルを企画・デザイン。VTuber事務所と食品メーカーのタイアップ配信の画面デザインも手がけました。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">通りがかった人が足を止めて、VTuberの熱に触れる理由。<\/dd><\/dl>", "link": null}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "かたち", "lab": "つくった良い訳", "line": "記念日や贈りものを口実に、後回しにしていた「声を残す」を、今日にする。", "name": "声標本", "sub": "KOE-HYOHON ／ 科学監修：心理学の博士", "tag": "最初のご依頼の準備中", "back": "<dl><dt>だれの<\/dt><dd>大切な人の声を、手元に置いておきたい人の<\/dd><dt>なにを<\/dt><dd>声を<\/dd><dt>どうした<\/dt><dd>録音して音の特徴を測り、乱数を使わない決まった規則で、その人だけの一点物のかたちへ翻訳。代表の手で花を添えてお届けする受注制作です。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">記念日や贈りものを口実に、後回しにしていた「声を残す」を、今日にする。<\/dd><\/dl>", "link": ["https://nanoca-japan.github.io/koe-hyohon/", "声標本を見る →"]}, {"kind": "ii", "chip": "01　“良い訳”を、つくる", "chipsub": "かたち", "lab": "つくった良い訳", "line": "初対面でも、声の話からはじめられる。", "name": "声名刺", "sub": "KOE-MEISHI", "tag": "対面で体験", "back": "<dl><dt>だれの<\/dt><dd>お会いした方の<\/dd><dt>なにを<\/dt><dd>その場のひとことを<\/dd><dt>どうした<\/dt><dd>名刺のQRを読み取って吹き込むと、声のかたちが一枚になります。<\/dd><dt class=\"k\">つくった良い訳<\/dt><dd class=\"k\">初対面でも、声の話からはじめられる。<\/dd><\/dl>", "link": null}, {"kind": "nn", "chip": "02　“言い訳”を、なくす", "chipsub": "ウェブサービス", "lab": "なくした言い訳", "line": "「何を送っても、流れて気づかれないかも」", "name": "ぽちコメ", "sub": "ぽちっと配信屋", "tag": "公開中", "back": "<dl><dt>だれの<\/dt><dd>配信者と、リスナーの<\/dd><dt>なにを<\/dt><dd>コメントとスパチャを<\/dd><dt>どうした<\/dt><dd>わんコメで使える演出テンプレートに。コメントが泡や雪、風船やハートになって画面で動き、スパチャは金額で7段階に。赤スパは「3・2・1」で記念写真。推しマークで作るオーダーメイドも。<\/dd><dt class=\"k\">なくした言い訳<\/dt><dd class=\"k\">「何を送っても、流れて気づかれないかも」<\/dd><\/dl>", "link": ["https://pochittolive.booth.pm/", "ぽちコメを見る（BOOTH）→"]}, {"kind": "nn", "chip": "02　“言い訳”を、なくす", "chipsub": "ウェブサービス", "lab": "なくした言い訳", "line": "「どの歌から聴けばいいか、わからない」", "name": "forTUNE STOCK", "sub": "ぽちっと配信屋", "tag": "公開中", "back": "<dl><dt>だれの<\/dt><dd>歌い手・VTuberと、リスナーの<\/dd><dt>なにを<\/dt><dd>音を<\/dd><dt>どうした<\/dt><dd>音の診断とアーカイブ。アーティストごとの「店舗」で、リスナーが何度でも、その人の音と出会いなおせます。<\/dd><dt class=\"k\">なくした言い訳<\/dt><dd class=\"k\">「どの歌から聴けばいいか、わからない」<\/dd><\/dl>", "link": ["https://nanoca-japan.github.io/fortunestock/", "forTUNE STOCK を見る →"]}, {"kind": "nn", "chip": "02　“言い訳”を、なくす", "chipsub": "ウェブサービス", "lab": "なくした言い訳", "line": "「MIX師さんの予定が合わないから、まだ出せない」", "name": "Takeme2mix Studio", "sub": "テイクミー・トゥ・ミックス スタジオ", "tag": "公開中", "back": "<dl><dt>だれの<\/dt><dd>歌い手の<\/dd><dt>なにを<\/dt><dd>歌とインストを<\/dd><dt>どうした<\/dt><dd>預けるだけで、ピッチ補正からマスタリングまで済んだ2MIXの候補を4つ。YouTube・ショート用の動画まで。はじめての1曲は無料です（メールアドレスの確認だけ・1つのアドレスで1回）。<\/dd><dt class=\"k\">なくした言い訳<\/dt><dd class=\"k\">「MIX師さんの予定が合わないから、まだ出せない」<\/dd><\/dl>", "link": ["https://takeme2mix.com/?utm_source=nanoca_hp", "Takeme2mix Studio を見る →"]}, {"kind": "info", "chip": "所属", "line": "声遊楽プロジェクトの、<br>公式Teamです。", "name": "声遊楽プロジェクト 公式Team", "sub": "企画・発信パートナー ／ 2026年11月〜", "back": "<p>ナノカは、声の研究を社会とともに進める「声遊楽プロジェクト」の公式Teamに所属しています。<\/p>", "link": ["https://seiyugaku.jp/team", "声遊楽プロジェクトのTeam →"]}, {"kind": "info", "chip": "代表", "line": "「いいわけ」の<br>アーティスト。", "name": "大浦 詩帆", "sub": "OURA SHIHO ／ 株式会社ナノカ 代表", "back": "<p>声とことばと手で、作品をつくっています。伝えたい相手はいるのに、届ける理由が見つからなくて後回しにしてしまう。そんな一歩の前に、声にする・動きだすための“いいわけ”をつくるのが、わたしの仕事です。<\/p><dl><dt>顔を出さない表現<\/dt><dd>名義を伏せて、作詞・作曲・編曲と歌（名義は非公開）<\/dd><dt>顔を出す表現<\/dt><dd>ナレーション／YouTube出演／登壇／モデル<\/dd><dt>企画<\/dt><dd>SNS・PRの実務を約10年。日本語・中国語・英語<\/dd><\/dl>"}, {"kind": "info", "chip": "COMING SOON", "lab": "つぎの、いいわけ", "line": "声を、そっと<br>身につける。", "name": "HIO", "sub": "coming soon", "back": "<p>くわしくは、もうすこし先に。<\/p><p>まだ、わかんなくていい。<\/p>"}],CONTACT="https://docs.google.com/forms/d/e/1FAIpQLSdRgX-u-eE5KU1qkhRmx0d37y7mv2VDnHoKipM0QugViYm18A/viewform",WAVE="<svg class=\"wave2\" viewBox=\"0 0 520 260\" aria-hidden=\"true\">\n      <defs><linearGradient id=\"g2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#E8C98A\"/><stop offset=\".55\" stop-color=\"#D98AA0\"/><stop offset=\"1\" stop-color=\"#7FBFB4\"/><\/linearGradient><\/defs>\n      <g fill=\"none\" stroke=\"url(#g2)\" stroke-linecap=\"round\">\n        <path d=\"M10 130 C60 60 90 200 140 130 S220 40 270 130 S350 220 400 130 S470 70 510 130\" stroke-width=\"3\"/>\n        <path d=\"M10 130 C70 90 100 175 150 130 S230 75 280 130 S360 190 410 130 S475 100 510 130\" stroke-width=\"2\" opacity=\".6\"/>\n        <path d=\"M10 130 C80 110 110 150 160 130 S240 105 290 130 S370 160 420 130 S480 118 510 130\" stroke-width=\"1.5\" opacity=\".4\"/>\n      <\/g>\n    <\/svg>";
+var D=[{"kind": "top", "chip": "nanoca inc.", "line": "ナノカは、<br>いいわけする会社。", "note": "声にしたい、言葉にしたい、<wbr><span style=\"white-space:nowrap\">踏み出したいに、<\/span><wbr><span style=\"white-space:nowrap\">“良い言い分け”を。<\/span>", "foot": "わくわくする？", "rname": "ナノカは、いいわけする会社。", "bname": "ナノカの想いってなんナノカ？", "back": "<p class=\"poem2\">こうなのか、そうなのか、<br>ああなのか、どうなのか。<\/p><p class=\"poem2\">“いいわけ”を考えることから<br>逃げなければ、<br>だれかのなにかに、<br>まだ間に合う理由になる。<\/p>"}, {"kind": "split", "chip": "いいわけの、言い分け", "name": "ナノカの“いいわけ”は、ふたつ", "rname": "いいわけの、言い分け", "split": "<div class=\"ii\"><span class=\"no\">01<\/span><p class=\"sw-line\"><span class=\"hl\">“良い訳”<svg class=\"heart\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12.2 20.5C8.4 17.6 3.2 13.9 3 9.2 2.8 5.9 5.3 3.9 7.8 4.1c2 .2 3.4 1.6 4.3 3.4.9-2 2.6-3.6 4.8-3.6 2.7 0 4.6 2.3 4.2 5.4-.6 4.4-5.3 7.9-9.4 11.6\"/><\/svg><\/span>を、つくる。<\/p><p class=\"ds\">踏み出す理由になる、ことばとかたち。<\/p><\/div><div class=\"nn\"><span class=\"no\">02<\/span><p class=\"sw-line\"><s>“言い訳”<\/s>を、なくす。<\/p><p class=\"ds\">やらない理由を消す、ウェブサービス。<\/p><\/div>", "back": "<p>踏み出す理由になる“良い訳”を、つくること。<\/p><p>やらない理由になる“言い訳”を、なくすこと。<\/p><p>ここから先は、そのしごとを1枚ずつ。<\/p>"}, {"kind": "ii", "band": "<b>01<\/b>“良い訳”を、つくる<small>ことば<\/small>", "chip": "", "key": "コエトワ", "lab": "番組SNSの良い訳", "line": "「音声だけ」のラジオ番組を、<br><em>「数万回見られる動画」<\/em>にしました。", "did": "ラジオを聴かない人にも映像として楽しんでもらえるよう、聴きどころの選び方からテロップや画面の動きまで工夫した縦型の切り抜き動画を制作。愛されるXのIP運用も担当しています。", "name": "コエトワ", "sub": "VoiStock PTE. LTD. ／ ラジオ大阪", "tag": "継続中", "back": "<dl><dt class=\"k\">番組SNSの良い訳<\/dt><dd class=\"k fit\">「音声だけ」のラジオ番組を、<br><em>「数万回見られる動画」<\/em>にしました。<\/dd><dt>ナノカのしたこと<\/dt><dd>ラジオを聴かない人にも映像として楽しんでもらえるよう、聴きどころの選び方からテロップや画面の動きまで工夫した縦型の切り抜き動画を制作。愛されるXのIP運用も担当しています。<\/dd><dt>聴く・見る<\/dt><dd><a href='https://radiko.jp/r_seasons/10032475' target='_blank' rel='noopener'>radikoで聴く →<\/a>　<a href='https://www.youtube.com/@koetowa' target='_blank' rel='noopener'>YouTubeで聴く →<\/a><\/dd><\/dl>", "link": ["https://www.instagram.com/koetowa_radio/reel/DdvxuQyT_OG/", "縦型動画を見る（福山潤さん回）→"]}, {"kind": "ii", "band": "<b>01<\/b>“良い訳”を、つくる<small>ことば<\/small>", "chip": "", "key": "企業のことば", "lab": "商品のことばの良い訳", "line": "「既存の商品」の良さを、<br><em>「口に出したくなる言葉と見せ方」<\/em>で<br>新鮮に伝えなおしました。", "did": "<ul><li>キーメッセージ（ハッシュタグが商品パッケージに掲載）<\/li><li>愛称の発案（関連動画 486万回再生）<\/li><li>縦型動画の構成（広告の成果で社内の過去最高を更新）<\/li><\/ul>", "name": "企業のことば", "sub": "KEY MESSAGE ／ NAMING ／ VERTICAL VIDEO", "tag": "社名は伏せています", "back": "<dl><dt class=\"k\">商品のことばの良い訳<\/dt><dd class=\"k fit\">「既存の商品」の良さを、<br><em>「口に出したくなる言葉と見せ方」<\/em>で<br>新鮮に伝えなおしました。<\/dd><dt>ナノカのしたこと<\/dt><dd><ul><li>キーメッセージ（ハッシュタグが商品パッケージに掲載）<\/li><li>愛称の発案（関連動画 486万回再生）<\/li><li>縦型動画の構成（広告の成果で社内の過去最高を更新）<\/li><\/ul><\/dd><dt>くわしく<\/dt><dd>大手食品メーカー・化粧品ブランド・家電メーカーのお仕事です。<\/dd><\/dl>", "link": null}, {"kind": "ii", "band": "<b>01<\/b>“良い訳”を、つくる<small>ことば<\/small>", "chip": "", "key": "出演のお願いの提案書", "lab": "キャスティングの良い訳", "line": "「所縁がないから出演NG」を、<br><em>「出演OKと感謝の気持ち」<\/em>に<br>変えました。", "did": "誰も知らなかった所縁と、未来にできる所縁を見つけ、ご本人が知らないからこそ本音で話せる企画内容を提案。", "name": "出演のお願いの提案書", "sub": "PROPOSAL", "tag": "", "back": "<dl><dt class=\"k\">キャスティングの良い訳<\/dt><dd class=\"k fit\">「所縁がないから出演NG」を、<br><em>「出演OKと感謝の気持ち」<\/em>に<br>変えました。<\/dd><dt>ナノカのしたこと<\/dt><dd>誰も知らなかった所縁と、未来にできる所縁を見つけ、ご本人が知らないからこそ本音で話せる企画内容を提案。<\/dd><dt>くわしく<\/dt><dd>自治体と俳優のタイアップで、一度は見送られた出演交渉の提案書を、ひと晩で制作。マネージャーの方から「ラブレターでした」と言っていただきました。<\/dd><\/dl>", "link": null}, {"kind": "ii", "band": "<b>01<\/b>“良い訳”を、つくる<small>ことば<\/small>", "chip": "", "key": "ClaN Entertainment", "lab": "展示ブースの良い訳", "line": "「VTuberがアツい」の真意を、<br><em>「巨大パネルのデザイン」<\/em>で<br>誰でもわかるようにしました。", "did": "東京ビッグサイトで開かれた展示会「コンテンツ東京」のブースのパネル内容とデザイン設計を担当し、今注目される事業の言語化と図示化で、“難しくない”興味の入り口をつくりました。", "name": "ClaN Entertainment", "sub": "日本テレビグループ ／ VTuberエンターテインメント", "tag": "", "back": "<dl><dt class=\"k\">展示ブースの良い訳<\/dt><dd class=\"k fit\">「VTuberがアツい」の真意を、<br><em>「巨大パネルのデザイン」<\/em>で<br>誰でもわかるようにしました。<\/dd><dt>ナノカのしたこと<\/dt><dd>東京ビッグサイトで開かれた展示会「コンテンツ東京」のブースのパネル内容とデザイン設計を担当し、今注目される事業の言語化と図示化で、“難しくない”興味の入り口をつくりました。<\/dd><dt>くわしく<\/dt><dd>VTuber事務所と食品メーカーのタイアップ配信の画面デザインも手がけました。<\/dd><\/dl>", "link": null}, {"kind": "ii", "band": "<b>01<\/b>“良い訳”を、つくる<small>かたち<\/small>", "chip": "", "key": "声標本", "lab": "メモリアルの良い訳", "line": "「スマホに埋もれていく大切な声」を、<br><em>「世界にひとつの美しいかたち」<\/em>にして<br>目を合わせられるしくみをつくりました。", "did": "博士の科学監修のもと、声を録音して音の特徴を測り、乱数を使わない決まった規則で造形に変換。その人の声にはその人らしさがありながらも、内容やシチュエーションによって同じ形はひとつとして生まれません。", "name": "声標本", "sub": "KOE-HYOHON ／ 科学監修：心理学の博士", "tag": "最初のご依頼の準備中", "back": "<dl><dt class=\"k\">メモリアルの良い訳<\/dt><dd class=\"k fit\">「スマホに埋もれていく大切な声」を、<br><em>「世界にひとつの美しいかたち」<\/em>にして<br>目を合わせられるしくみをつくりました。<\/dd><dt>ナノカのしたこと<\/dt><dd>博士の科学監修のもと、声を録音して音の特徴を測り、乱数を使わない決まった規則で造形に変換。その人の声にはその人らしさがありながらも、内容やシチュエーションによって同じ形はひとつとして生まれません。<\/dd><dt>くわしく<\/dt><dd>ナノカはこれを「非再現的な再現性」と呼び、グリーフケアや終活、ペット関連、ブライダル関連の商品として販売を予定しています。<\/dd><\/dl>", "link": ["https://nanoca-japan.github.io/koe-hyohon/", "声標本を見る →"]}, {"kind": "nn", "band": "<b>02<\/b>“言い訳”を、なくす<small>ウェブサービス<\/small>", "chip": "", "key": "ぽちっと配信屋", "lab": "表現の言い訳", "line": "<s>「やりたいけど、スキルも時間もない」<\/s><br>ライブ配信の演出も、歌のMIXも、<br>みんなが直感的に表現できるように。", "did": "ひとりで配信・歌ってみたをする人のための道具を、「ぽちっと配信屋」としてつくっています。ぽちコメ／ゆきコメ／LIKEaLIVE／推しながき／ぽちもじ／ぽちっと配信キット／Takeme2mix Studio ほか。", "name": "ぽちっと配信屋", "sub": "配信する人・歌う人の道具屋", "tag": "公開中", "back": "<dl><dt class=\"k\">表現の言い訳<\/dt><dd class=\"k fit\"><s>「やりたいけど、スキルも時間もない」<\/s><br>ライブ配信の演出も、歌のMIXも、<br>みんなが直感的に表現できるように。<\/dd><dt>ナノカのしたこと<\/dt><dd>ひとりで配信・歌ってみたをする人のための道具を、「ぽちっと配信屋」としてつくっています。ぽちコメ／ゆきコメ／LIKEaLIVE／推しながき／ぽちもじ／ぽちっと配信キット／Takeme2mix Studio ほか。<\/dd><dt>くわしく<\/dt><dd><ul class='svc'><li><b>ぽちコメ<\/b>「スパチャは嬉しいけど、催促したくない」に。コメントやスパチャが演出になって、自然にリアクションできる配信演出（わんコメで使える版と、わんコメなしのlite）。<\/li><li><b>ゆきコメ<\/b>コメントが雪になって降る、冬の配信演出（ファンマ版も）。<\/li><li><b>LIKEaLIVE<\/b>声でネオンが光る、歌枠のライブ照明。<\/li><li><b>推しながき<\/b>来てくれた人を覚えておくリスナー帳。スパチャの合計とお礼忘れ防止つき。<\/li><li><b>ぽちもじ<\/b>ひらがなを書くだけで、自分の字のフォントに。<\/li><li><b>ぽちっと配信キット<\/b>MacBookで、ボタンで配信。配信前の点検「ぽちっと健康診断」は無料。<\/li><li><b>Takeme2mix Studio<\/b>「歌いたいけどMIXのスキルがない」に。歌とインストをアップするだけで、好みに近い2MIXを選べる。<a href='https://takeme2mix.com/?utm_source=nanoca_hp' target='_blank' rel='noopener'>サイトを見る →<\/a><\/li><\/ul><\/dd><\/dl>", "link": ["https://pochittolive.booth.pm/", "ぽちっと配信屋を見る（BOOTH）→"]}, {"kind": "nn", "band": "<b>02<\/b>“言い訳”を、なくす<small>ウェブサービス<\/small>", "chip": "", "key": "forTUNE STOCK", "lab": "セルフPRの言い訳", "line": "<s>「何度も聴いてほしいって言えない」<\/s><br>今の気分にマッチする曲の診断で、<br>ファンが自ら聴いてシェアするように。", "did": "歌い手・VTuberさんごとに、今の気分にマッチする曲の診断サービスをつくりました。ファンが自ら聴いてシェアでき、過去の曲にも何度でも出会いなおせます。", "name": "forTUNE STOCK", "sub": "歌い手・VTuberとファンのために", "tag": "ベータ版", "back": "<dl><dt class=\"k\">セルフPRの言い訳<\/dt><dd class=\"k fit\"><s>「何度も聴いてほしいって言えない」<\/s><br>今の気分にマッチする曲の診断で、<br>ファンが自ら聴いてシェアするように。<\/dd><dt>ナノカのしたこと<\/dt><dd>歌い手・VTuberさんごとに、今の気分にマッチする曲の診断サービスをつくりました。ファンが自ら聴いてシェアでき、過去の曲にも何度でも出会いなおせます。<\/dd><\/dl>", "link": ["https://fortunestock-jp.github.io/clohan/", "ベータ版を見る →"]}, {"kind": "info", "key": "team", "chip": "参画プロジェクト", "line": "株式会社ナノカは、<br>「声遊楽プロジェクト」の<br>公式Teamです。", "name": "声遊楽プロジェクト", "sub": "企画・発信パートナー ／ 2026年11月〜", "back": "<p>株式会社ナノカは、声の研究を社会とともに進める「声遊楽プロジェクト」に、公式Teamとして参画しています。<\/p>", "link": ["https://seiyugaku.jp/team", "声遊楽プロジェクトのTeam →"]}, {"kind": "info", "key": "rep", "chip": "代表", "line": "わたし個人は、<br>表現者です。<br>素敵な時代ですね。", "cls": "rep", "name": "大浦 詩帆", "sub": "OURA SHIHO ／ 株式会社ナノカ 代表", "back": "<dl><dt>顔を出さない表現<\/dt><dd>シンガーソングライター（顔出しなしのため名称非公開）<\/dd><dt>顔を出す表現<\/dt><dd>ナレーション／YouTube出演／登壇／モデル<\/dd><\/dl><ul class=\"plist\"><li><b>誕生日<\/b><span>7月7日生まれ（覚えやすいですね）<\/span><\/li><li><b>出身<\/b><span>長崎県佐世保市<\/span><\/li><li><b>高校<\/b><span>聖和女子学院高等学校英語科卒<small>※在学時、台湾の崇光女中へ長期留学<\/small><\/span><\/li><li><b>大学<\/b><span>早稲田大学社会科学部卒<small>※在学時、台湾大学へ学部初の交換留学<\/small><\/span><\/li><li><b>職歴<\/b><span>SNS・PRの実務を約10年<ul><li>台湾最大級のSNSの日本版の立ち上げ<\/li><li>インフルエンサーメディアの編集長を経て独立<\/li><li>2024年に株式会社ナノカを設立<\/li><\/ul><\/span><\/li><li><b>言語<\/b><span>日本語（ネイティブ）・中国語・英語<\/span><\/li><li><b>資格<\/b><span>PRSJ認定 PRプランナー補／HSK 5級／情報処理検定 2級／ワープロ実務検定 最高位／タイピングスピード認定試験 最高位<\/span><\/li><li><b>特技<\/b><span>タイピング<\/span><\/li><li><b>コンプレックス<\/b><span>膝小僧の感じ<\/span><\/li><li><b>いちばん好きな歌声<\/b><span>Salyu<\/span><\/li><li><b>いちばん好きなキーボード<\/b><span>『REALFORCE（東プレ）』<\/span><\/li><li><b>いちばん好きなドビュッシー<\/b><span>『ベルガマスク組曲 プレリュード』『塔』<\/span><\/li><li><b>いちばん好きな小林賢太郎<\/b><span>『まる』『TEXT』<\/span><\/li><li><b>いちばん好きな星新一<\/b><span>『ようこそ地球さん』<\/span><\/li><li><b>いちばん好きなQuizKnock<\/b><span><ul><li>河村さんの「2極点」<\/li><li>ふくらPの「結局つくる側が強い」<\/li><\/ul><\/span><\/li><li><b>いちばん好きな台湾<\/b><span><ul><li>人<\/li><li>蔥抓餅<\/li><\/ul><\/span><\/li><li><b>夢<\/b><span>Salyuと一緒に歌う<\/span><\/li><li><b>似ていると言われる動物<\/b><span>鹿<\/span><\/li><li><b>ひとこと<\/b><span>ここまで読んでくれている方、ありがとうございます<\/span><\/li><\/ul>"}, {"kind": "hio", "key": "hio", "chip": "ART BRAND", "line": "", "name": "HIO", "sub": "coming soon", "rname": "HIO", "logo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"125 61 427 244\" role=\"img\" aria-label=\"HIO by nanoca\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\"><path d=\"M132 72V233M283 72V233M341 72V233M132 153A103.6 103.6 0 0 1 283 153\"/><circle cx=\"460\" cy=\"152.3\" r=\"84.3\"/><\/g><path fill=\"currentColor\" d=\"M226.8 301.3C226.0 301.0 225.9 300.7 225.9 299.9C225.9 298.6 226.5 298.0 227.8 298.3C229.0 298.5 229.5 298.3 230.3 297.4C230.6 296.9 230.9 296.4 231.0 296.1C231.1 295.8 231.3 295.3 231.5 294.9C232.0 294.0 232.0 293.2 231.5 292.4C231.3 292.1 231.1 291.5 231.0 291.2C230.9 290.8 230.7 290.2 230.5 289.8C230.3 289.4 230.0 288.8 229.9 288.5C229.8 288.1 229.6 287.6 229.4 287.4C229.3 287.1 229.1 286.7 229.0 286.3C228.9 286.0 228.7 285.4 228.5 285.1C228.3 284.7 228.1 284.1 227.9 283.8C227.8 283.4 227.6 282.8 227.4 282.6C227.3 282.3 227.1 281.8 227.0 281.4C226.9 281.1 226.7 280.4 226.4 280.0C226.0 279.1 225.7 278.0 225.8 277.6C225.8 277.4 226.0 277.2 226.3 277.1C226.7 277.0 228.1 277.0 228.5 277.1C228.9 277.3 229.8 278.8 230.1 279.7C230.2 280.2 230.4 280.8 230.6 281.1C230.7 281.4 230.9 281.9 231.0 282.3C231.1 282.6 231.3 283.2 231.5 283.5C231.6 283.8 231.9 284.4 232.0 284.9C232.1 285.4 232.4 286.0 232.5 286.2C232.7 286.5 232.9 287.0 233.0 287.4C233.3 289.0 234.2 288.5 234.9 286.2C235.0 285.7 235.3 285.1 235.4 284.7C235.6 284.4 235.8 283.8 235.9 283.4C236.1 282.9 236.3 282.3 236.4 282.0C236.6 281.7 236.8 281.1 236.9 280.7C237.1 280.3 237.3 279.7 237.4 279.5C237.5 279.3 237.8 278.7 237.9 278.3C238.3 277.4 238.6 277.1 239.7 277.0C240.9 276.9 241.2 277.2 241.1 278.0C241.1 278.4 240.9 279.1 240.7 279.6C240.4 280.0 240.1 280.9 240.0 281.4C239.9 282.0 239.6 282.6 239.5 282.9C239.4 283.1 239.2 283.7 239.1 284.1C238.9 284.6 238.7 285.2 238.5 285.6C238.3 286.0 238.1 286.6 238.0 287.0C237.9 287.4 237.7 287.9 237.6 288.3C237.4 288.6 237.2 289.2 237.1 289.7C236.9 290.2 236.7 290.8 236.6 291.1C236.4 291.4 236.2 292.1 236.1 292.5C235.9 293.0 235.7 293.5 235.6 293.8C235.4 294.1 235.2 294.7 235.0 295.2C234.8 295.7 234.6 296.2 234.5 296.4C234.3 296.6 234.1 297.0 234.0 297.4C233.9 297.8 233.6 298.4 233.3 298.8C233.1 299.1 232.9 299.4 232.9 299.5C232.9 299.5 232.5 299.9 232.1 300.2C230.6 301.6 228.3 302.0 226.8 301.3ZM411.6 294.6C411.4 294.5 410.7 294.4 410.0 294.2C408.8 294.0 408.6 293.9 407.7 293.3C406.6 292.6 405.3 291.3 404.6 290.2C404.1 289.3 403.6 287.4 403.4 285.8C403.3 284.7 404.0 281.8 404.4 281.2C404.6 281.0 404.8 280.6 404.9 280.4C405.2 279.9 406.8 278.3 407.4 278.0C407.7 277.8 408.1 277.6 408.3 277.4C408.7 277.1 411.2 276.5 412.2 276.5C413.3 276.5 415.6 277.0 416.2 277.4C416.4 277.5 416.8 277.8 417.1 277.9C417.9 278.4 419.6 280.1 420.0 281.0C420.1 281.4 420.4 282.0 420.6 282.4C420.9 283.0 420.9 283.1 420.9 285.6C420.9 288.1 420.9 288.1 420.4 289.1C420.3 289.2 420.1 289.6 420.0 290.0C419.6 290.8 417.9 292.7 417.2 293.0C416.9 293.2 416.5 293.4 416.3 293.6C415.7 294.1 412.4 294.7 411.6 294.6ZM194.3 294.1C193.2 293.9 192.9 293.7 192.4 293.3C191.7 292.6 191.3 292.6 191.0 293.1C190.6 293.9 190.6 293.9 189.7 294.0C188.7 294.1 187.9 294.0 187.7 293.6C187.6 293.3 187.6 270.4 187.8 269.7C187.9 269.0 188.4 268.8 189.5 268.9C190.9 269.1 190.9 268.8 190.9 273.7C191.0 276.0 191.1 278.0 191.1 278.1C191.3 278.5 191.6 278.4 192.5 277.8C193.5 277.1 193.6 277.0 195.1 276.9C196.6 276.7 198.7 276.9 199.5 277.3C199.8 277.4 200.3 277.7 200.6 277.9C201.4 278.4 202.7 279.7 203.3 280.7C204.1 282.0 204.8 285.0 204.7 286.1C204.5 287.2 204.0 289.0 203.8 289.4C203.1 291.0 201.7 292.6 200.7 293.1C200.5 293.3 200.1 293.5 199.8 293.7C199.3 294.0 197.0 294.5 196.1 294.5C195.8 294.5 195.0 294.3 194.3 294.1ZM449.9 294.2C449.2 294.0 448.4 293.8 448.2 293.6C448.1 293.5 447.7 293.3 447.5 293.1C446.9 292.8 445.2 291.0 444.9 290.4C444.7 290.1 444.5 289.7 444.4 289.5C444.1 289.1 443.6 286.7 443.6 285.5C443.6 283.9 444.0 282.0 444.7 280.9C445.3 279.8 446.7 278.4 447.7 277.8C448.1 277.6 448.5 277.4 448.7 277.3C449.2 277.0 451.2 276.6 452.0 276.6C452.4 276.6 453.4 276.7 454.1 276.9C455.4 277.1 455.6 277.2 456.5 277.7C458.3 278.9 458.4 279.3 457.4 280.4C456.5 281.4 456.1 281.4 455.0 280.5C454.5 280.1 453.1 279.8 451.7 279.9C450.4 280.1 450.0 280.2 449.2 280.9C448.5 281.4 448.3 281.7 447.8 282.7L447.2 283.8L447.2 285.6L447.2 287.4L447.8 288.5C449.0 290.7 451.0 291.5 453.6 291.1C454.4 290.9 454.7 290.8 455.2 290.4C456.2 289.7 456.6 289.7 457.5 290.5C458.0 291.0 458.1 291.2 458.1 291.5C458.1 292.1 457.7 292.7 457.0 293.0C456.7 293.2 456.3 293.4 456.0 293.6C455.6 294.0 453.1 294.5 452.0 294.5C451.5 294.5 450.6 294.3 449.9 294.2ZM328.2 294.1C326.0 293.6 324.3 291.5 324.3 289.1C324.3 287.6 325.4 285.8 327.1 284.5C327.9 283.9 331.1 283.4 333.3 283.6L334.7 283.6L335.1 283.2C335.7 282.7 335.7 282.4 335.3 281.5C334.6 280.1 334.1 279.9 331.8 279.9C329.8 279.8 329.1 280.0 328.3 280.8C327.5 281.5 327.1 281.5 326.5 281.0C326.1 280.6 325.5 279.7 325.5 279.5C325.5 279.1 326.3 278.4 327.3 277.8C328.3 277.2 328.6 277.1 330.0 276.8C331.8 276.4 332.5 276.4 334.4 276.9C336.3 277.3 337.5 278.3 338.4 280.2L338.9 281.2L338.9 287.3C339.0 294.5 339.1 294.0 337.7 294.1C336.7 294.2 336.3 294.0 336.1 293.5C335.7 292.6 335.3 292.6 334.3 293.4C333.2 294.3 330.5 294.6 328.2 294.1ZM484.1 294.2C483.0 293.9 482.8 293.8 482.0 293.2C479.5 291.2 479.4 287.6 481.6 285.4C483.1 284.0 484.7 283.6 488.5 283.6C490.8 283.5 490.9 283.5 491.0 282.6C491.1 281.8 491.0 281.5 490.2 280.7C489.5 279.8 488.9 279.7 487.1 279.8C485.3 279.9 484.6 280.1 484.0 280.7C483.6 281.1 483.4 281.2 483.0 281.2C482.5 281.2 482.4 281.1 481.8 280.4C481.4 280.0 481.1 279.6 481.1 279.5C481.1 279.1 482.1 278.2 483.1 277.6C483.9 277.1 486.0 276.6 487.6 276.6C488.5 276.6 490.7 277.0 491.1 277.3C492.5 278.0 493.8 279.5 494.1 280.7C494.2 281.1 494.3 283.1 494.3 287.4C494.4 293.3 494.4 293.5 494.1 293.7C493.5 294.3 492.1 294.2 491.6 293.4C491.1 292.6 490.6 292.6 489.7 293.4C488.7 294.2 485.9 294.6 484.1 294.2ZM297.3 293.9C297.1 293.8 296.9 293.7 296.8 293.7C296.8 293.7 296.8 291.2 296.8 288.1L296.7 282.4L296.3 281.7C295.5 280.3 294.8 279.9 293.3 279.9C291.5 279.9 290.8 280.2 289.8 281.5C289.0 282.6 289.0 282.5 288.9 288.2C288.8 294.3 288.9 293.9 287.3 294.0C286.3 294.0 286.2 294.0 286.0 293.7L285.7 293.4L285.7 285.4L285.7 277.5L286.0 277.2C286.3 277.0 286.5 277.0 287.3 277.0C288.2 277.1 288.3 277.1 288.6 277.4C289.4 278.4 289.4 278.4 290.2 277.8C290.8 277.2 291.1 277.1 292.6 276.8C295.8 276.2 298.1 277.3 299.5 280.0L300.1 281.0L300.0 287.3C300.0 294.6 300.1 294.0 298.6 294.1C298.0 294.1 297.5 294.1 297.3 293.9ZM365.0 294.0C364.4 293.9 364.2 293.6 364.2 292.9C364.2 292.6 364.2 289.0 364.2 284.8L364.2 277.4L364.5 277.2C364.9 276.9 366.1 276.8 366.7 277.0C367.2 277.1 367.3 277.2 367.5 277.7C367.8 278.5 368.3 278.4 369.2 277.6C369.6 277.2 369.9 277.1 371.0 276.8L372.4 276.4L373.7 276.7C375.3 276.9 375.6 277.1 376.4 277.6C377.3 278.3 377.8 279.0 378.4 280.1L378.9 281.2L379.0 287.3C379.0 292.5 379.0 293.4 378.8 293.7C378.7 293.9 378.5 294.0 377.7 294.0C376.6 294.1 375.9 294.0 375.7 293.6C375.6 293.4 375.5 292.4 375.5 288.2C375.5 283.1 375.5 283.0 375.2 282.2C375.0 281.6 374.8 281.2 374.5 280.9C373.6 280.1 373.5 280.0 371.8 280.0C370.1 280.0 369.8 280.1 369.0 280.9C367.7 282.4 367.6 282.7 367.6 288.6C367.6 292.0 367.6 293.3 367.5 293.5C367.2 294.0 366.1 294.3 365.0 294.0ZM488.4 291.2C489.0 290.9 489.4 290.7 490.0 290.1C490.8 289.2 491.0 288.9 491.0 287.6C491.0 286.3 490.9 286.1 489.7 286.1C487.8 286.1 486.6 286.3 485.4 286.8C484.4 287.3 484.4 287.3 483.9 288.1C483.4 289.0 483.3 289.0 483.5 289.5C483.7 290.3 484.2 290.8 484.9 291.2C485.6 291.6 485.7 291.6 486.6 291.6C487.2 291.5 487.8 291.4 488.4 291.2ZM332.8 291.2C333.9 290.9 334.8 290.0 335.3 288.7C335.7 287.6 335.8 286.8 335.4 286.5C335.1 286.2 335.0 286.2 333.2 286.2C331.2 286.2 331.2 286.2 330.2 286.6C329.2 287.1 328.2 288.0 328.0 288.6C327.7 289.6 328.5 290.7 329.9 291.2C330.9 291.5 331.6 291.5 332.8 291.2ZM197.5 291.1C198.7 290.6 199.5 289.9 200.2 288.6L200.8 287.4L200.8 285.5L200.8 283.6L200.3 282.5C199.7 281.3 199.0 280.6 198.0 280.2C197.5 279.9 195.5 279.9 194.5 280.0C193.6 280.2 192.5 281.1 191.8 282.2C191.0 283.4 191.0 283.7 191.0 286.1L191.1 288.0L191.6 288.8C192.4 290.1 193.2 290.7 194.4 291.1C195.8 291.4 196.5 291.4 197.5 291.1ZM413.9 291.0C414.6 290.8 415.6 290.1 416.3 289.3C417.5 288.0 418.1 284.9 417.4 283.7C417.3 283.4 417.1 283.0 417.1 282.8C416.9 282.2 415.2 280.5 414.5 280.2C413.9 279.9 411.9 279.8 410.9 280.0C409.6 280.2 408.6 281.0 407.8 282.5L407.2 283.6L407.2 285.5L407.2 287.4L407.7 288.5C408.3 289.5 408.6 289.8 409.9 290.7C410.5 291.1 412.7 291.3 413.9 291.0Z\"/><\/svg>", "hlogo": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"125 61 427 183\" role=\"img\" aria-label=\"HIO\"><g fill=\"none\" stroke=\"currentColor\" stroke-width=\"7\"><path d=\"M132 72V233M283 72V233M341 72V233M132 153A103.6 103.6 0 0 1 283 153\"/><circle cx=\"460\" cy=\"152.3\" r=\"84.3\"/><\/g><\/svg>", "back": "<p>和を大切にするアートブランドです。くわしいことは、公開のときにお知らせします。<\/p>"}],CONTACT="https://docs.google.com/forms/d/e/1FAIpQLSdRgX-u-eE5KU1qkhRmx0d37y7mv2VDnHoKipM0QugViYm18A/viewform",WAVE="<svg class=\"wave2\" viewBox=\"0 0 520 260\" aria-hidden=\"true\">\n      <defs><linearGradient id=\"g2\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#E8C98A\"/><stop offset=\".55\" stop-color=\"#D98AA0\"/><stop offset=\"1\" stop-color=\"#7FBFB4\"/><\/linearGradient><\/defs>\n      <g fill=\"none\" stroke=\"url(#g2)\" stroke-linecap=\"round\">\n        <path d=\"M10 130 C60 60 90 200 140 130 S220 40 270 130 S350 220 400 130 S470 70 510 130\" stroke-width=\"3\"/>\n        <path d=\"M10 130 C70 90 100 175 150 130 S230 75 280 130 S360 190 410 130 S475 100 510 130\" stroke-width=\"2\" opacity=\".6\"/>\n        <path d=\"M10 130 C80 110 110 150 160 130 S240 105 290 130 S370 160 420 130 S480 118 510 130\" stroke-width=\"1.5\" opacity=\".4\"/>\n      <\/g>\n    <\/svg>";
 var $=function(id){return document.getElementById(id)};
-var body=document.body,stage=$('dkStage'),say=$('dkSay'),cnt=$('dkCount'),bar=$('dkBar'),acts=$('dkActs'),deck=$('deck'),sadEl=$('dkSad');
+var body=document.body,stage=$('dkStage'),say=$('dkSay'),bar=$('dkBar'),acts=$('dkActs'),deck=$('deck'),sadEl=$('dkSad');
 var fine=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
-var HINT=fine?'← → キーでも。スペースで、めくる':'左右にスワイプ。タップで、めくる';
-var NO=['じゃあ、こうなのか。','じゃあ、そうなのか。','じゃあ、ああなのか。','じゃあ、どうなのか。'],YES=['うれしい。','ありがとう。','よかった。'];
 var queue=[],pos=0,res={},hist=[],els=[],nNo=0,nYes=0,sayT=0,again=false,first=true,deadF=false;
 function wav(i){
   var w=320,h=84,n=80,p='',f1=1.4+(i%4)*.45,f2=3.2+((i*7)%5)*.6,ph=i*1.3;
@@ -407,35 +537,46 @@ function wav(i){
   return '<svg class="sw-wave" viewBox="0 0 320 84" aria-hidden="true"><path d="'+p+'" fill="none" stroke="url(#gw)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 }
 
-function speak(t,hint){
-  clearTimeout(sayT);say.textContent=t;say.classList.toggle('hint',!!hint);
-  if(!hint)sayT=setTimeout(function(){speak(HINT,true)},1500);
+function speak(t){
+  clearTimeout(sayT);say.textContent=t;
+  if(t)sayT=setTimeout(function(){say.textContent=''},1500);
 }
 function make(i){
   var d=D[i],a=document.createElement('article');
-  a.className='sw k-'+d.kind+(again?' flip':'');
-  var line=d.kind==='nn'?'<s>'+d.line+'</s>':d.line;
-  var who='<b>'+(d.bname||d.name)+'</b>'+(d.sub?'<small>'+d.sub+'</small>':'');
-  a.innerHTML='<div class="sw-in"><div class="sw-face sw-front">'+(d.kind==='top'?WAVE:'')+
-    '<div class="sw-chip">'+d.chip+(d.chipsub?'<small>'+d.chipsub+'</small>':'')+'</div>'+(d.kind==='top'?'':wav(i))+
-    '<div class="sw-main">'+(d.lab?'<div class="sw-lab">'+d.lab+'</div>':'')+'<p class="sw-line">'+line+'</p>'+(d.note?'<p class="sw-note">'+d.note+'</p>':'')+'</div>'+
-    '<div class="sw-foot"><div>'+(d.foot?'<b>'+d.foot+'</b>':'<b>'+d.name+'</b>'+(d.sub?'<small>'+d.sub+'</small>':''))+'</div></div></div>'+
-    '<div class="sw-face sw-back"><div class="sw-bh">'+(d.tag?'<span class="tag">'+d.tag+'</span>':'')+who+'</div><div class="sw-bb">'+d.back+'</div>'+
-    (d.link?'<a class="btn" href="'+d.link[0]+'" target="_blank" rel="noopener">'+d.link[1]+'</a>':'')+'</div></div>'+
-    '<span class="stamp yes" aria-hidden="true">興味ある</span><span class="stamp no" aria-hidden="true">興味ない</span>';
+  a.className='sw k-'+d.kind;
+  var line=d.line,f;
+  if(d.kind==='hio')f='<div class="sw-chip">'+d.chip+'</div><div class="hio-glass" aria-hidden="true"></div><div class="hio-edge" aria-hidden="true">'+d.logo+'</div><p class="hio-soon">COMING SOON</p><span class="vh">HIO（coming soon）</span>';
+  else if(d.kind==='split')f='<div class="sw-chip">'+d.chip+'</div><div class="sw-split">'+d.split+'</div><div class="sw-foot"><div><b>'+d.name+'</b></div></div>';
+  else f=(d.band?'<div class="sw-band">'+d.band+'</div>':(d.kind==='top'?WAVE:'')+'<div class="sw-chip">'+d.chip+'</div>'+(d.logo?'<div class="sw-logo">'+d.logo+'</div>':(d.kind==='top'?'':wav(i))))+
+    '<div class="sw-main">'+(d.lab?'<div class="sw-lab">'+d.lab+'</div>':'')+'<p class="sw-line'+(d.did?' fit':'')+'">'+line+'</p>'+(d.note?'<p class="sw-note">'+d.note+'</p>':'')+(d.did?'<div class="sw-did"><b>ナノカのしたこと</b><div>'+d.did+'</div></div>':'')+'</div>'+
+    (d.logo?'':'<div class="sw-foot"><div>'+(d.foot?'<b>'+d.foot+'</b>':'<b>'+d.name+'</b>'+(d.sub?'<small>'+d.sub+'</small>':''))+'</div></div>');
+  a.innerHTML='<div class="sw-in"><div class="sw-face sw-front">'+f+'</div></div>'+
+    '<span class="stamp yes" aria-hidden="true">わくわくする</span><span class="stamp no" aria-hidden="true">わくわくしない</span>';
   if(first&&i===0&&!again){a.classList.add('nudge');first=false}
   bind(a);return a;
 }
 function layout(){
   els.forEach(function(e,k){e.classList.remove('p0','p1','p2');e.classList.add('p'+k);e.setAttribute('aria-hidden',k?'true':'false')});
-  var n=queue.length;cnt.textContent=Math.min(pos+1,n)+' / '+n;bar.style.width=(n?pos/n*100:0)+'%';
+  bar.style.width=(queue.length?pos/queue.length*100:0)+'%';
+  $('btnReset').classList.toggle('off',pos===0&&!again);
+  $('btnUndo').classList.toggle('off',pos===0);
 }
+function fitEl(el){el.style.fontSize='';var w=el.clientWidth;if(!w)return;var sw=el.scrollWidth;if(sw>w){el.style.fontSize=(parseFloat(getComputedStyle(el).fontSize)*w/sw*0.985)+'px'}}
+function fitAll(r){[].forEach.call((r||document).querySelectorAll('.fit'),fitEl)}
 function fill(){
-  while(els.length<3&&pos+els.length<queue.length){var e=make(queue[pos+els.length]);els.push(e);stage.insertBefore(e,stage.firstChild);}
+  while(els.length<3&&pos+els.length<queue.length){var e=make(queue[pos+els.length]);els.push(e);stage.insertBefore(e,stage.firstChild);fitAll(e);}
   layout();
 }
 function start(q,ag){
-  queue=q;pos=0;hist=[];els=[];again=!!ag;stage.innerHTML='';acts.hidden=false;fill();speak(HINT,true);
+  queue=q;pos=0;hist=[];els=[];again=!!ag;stage.innerHTML='';deck.classList.remove('rs-on');acts.hidden=false;fill();
+}
+function undo(){
+  // ひとつ戻る：まちがえて選んだときのために、直前のカードを、出ていった側から戻す。
+  if(deadF||pos===0||!acts.offsetParent)return;
+  var i=queue[--pos],was=res[i];delete res[i];hist.pop();
+  stage.innerHTML='';els=[];fill();
+  var e=els[0];
+  if(e&&!reduce){e.classList.add('drag',was==='y'?'go-yes':'go-no');void e.offsetWidth;e.classList.remove('drag','go-yes','go-no')}
 }
 function decide(yes){
   if(deadF||!els.length)return;
@@ -445,7 +586,6 @@ function decide(yes){
   if(i===0&&!yes){sad(reduce?0:420);return}
   if(pos>=queue.length){layout();setTimeout(finish,reduce?0:300);return;}
   fill();
-  speak(i===0&&yes&&!again?'うれしい。じゃあ、いいわけさせて。':(yes?YES[nYes++%YES.length]:NO[nNo++%NO.length]));
 }
 function all(){return D.map(function(_,i){return i})}
 function sad(wait){
@@ -461,27 +601,60 @@ function sad(wait){
 sadEl.onclick=function(e){
   var b=e.target.closest('button');if(!b)return;
   if(b.getAttribute('data-x')==='3'){
-    // 本当に興味がない → 静かにお祈りして、終わり（押せるものは何もない。再読み込みで最初から）。
+    // 本当に興味がない → 静かにお祈りして、終わり。このブラウザでは、もうサイトに入れない（?unlock を付けて開くと解除）。
+    try{localStorage.setItem('nanoca-pray','1')}catch(_){}
     sadEl.innerHTML='<div class="dk-pray" role="status"><p>貴社の益々のご発展をお祈り申し上げます。</p><p class="sg">株式会社ナノカ<br>代表取締役社長 大浦詩帆</p></div>';
     return;
   }
   // ほかの言い訳なら、最初に戻してあげる。
-  sadEl.innerHTML='';deck.classList.remove('dead');deadF=false;res={};nNo=nYes=0;start(all());speak('それは、いい言い訳。');
+  sadEl.innerHTML='';deck.classList.remove('dead');deadF=false;res={};nNo=nYes=0;start(all());
 };
+function detail(i){
+  var d=D[i];
+  return '<div class="rs-d k-'+d.kind+(d.cls?' '+d.cls:'')+'"><div class="sw-bh">'+(d.tag?'<span class="tag">'+d.tag+'</span>':'')+(d.hlogo?'<span class="rs-logo" aria-label="HIO">'+d.hlogo+'</span>':'<b>'+(d.bname||d.name)+'</b>')+(d.sub&&!d.bname?'<small>'+d.sub+'</small>':'')+'</div>'+
+    '<div class="sw-bb">'+d.back+'</div>'+(d.link?'<a class="btn" href="'+d.link[0]+'" target="_blank" rel="noopener">'+d.link[1]+'</a>':'')+'</div>';
+}
+var GT={ii:['01','“良い訳”を、つくる','踏み出す理由になる、ことばとかたち。'],nn:['02','“言い訳”を、なくす','やらない理由を消す、ウェブサービス。']};
+function chap(g,l){if(!l.length)return '';return '<div class="rs-ch '+g+'"><div class="rs-cb"><b>'+GT[g][0]+'</b>'+GT[g][1]+'<small>'+GT[g][2]+'</small></div><div class="rs-cases">'+l.map(detail).join('')+'</div></div>'}
 function li(i){var d=D[i],n=d.rname||d.name;return '<li>'+(d.link?'<a href="'+d.link[0]+'" target="_blank" rel="noopener">'+n+'</a>':n)+'</li>'}
+var done=false,wk=0;
 function finish(){
-  els=[];acts.hidden=true;bar.style.width='100%';cnt.textContent='';clearTimeout(sayT);say.textContent='';
-  var ys=[],ns=[];D.forEach(function(d,i){if(res[i]==='y')ys.push(i);else if(res[i]==='n')ns.push(i)});
+  els=[];acts.hidden=true;clearTimeout(sayT);say.textContent='';
+  var ys=[];D.forEach(function(d,i){if(res[i]==='y')ys.push(i)});
   if(!ys.some(function(i){return i!==0})){sad(0);return}
-  var t,s;
-  if(!ns.length){t='ぜんぶ、興味ある。';s='うれしい。次は、あなたのいいわけを一緒に考えたいです。'}
-  else{t=ys.length+'こ、興味あり。';s=ns.length+'こは、興味ない。それも、正直でいい。'}
-  var h='<div class="rs"><p class="rs-k">RESULT</p><h2>'+t+'</h2><p class="rs-s">'+s+'</p>';
-  if(ys.length)h+='<div class="rs-g"><h3>興味ある</h3><ul>'+ys.map(li).join('')+'</ul></div>';
-  if(ns.length)h+='<div class="rs-g n"><h3>興味ない</h3><ul>'+ns.map(li).join('')+'</ul><button class="rs-again" id="rsAgain" type="button">この'+ns.length+'こを、もういちど いいわけさせて</button></div>';
-  h+='<div class="rs-cta"><a class="btn solid" href="'+CONTACT+'" target="_blank" rel="noopener">いいわけの、ご相談はこちら →</a></div></div>';
-  stage.innerHTML=h;
-  var ag=$('rsAgain');if(ag)ag.onclick=function(){start(ns,true)};
+  showResult(ys.length);
+}
+function setCount(){var b=$('rsCount');if(b)b.textContent=wk}
+function veil(el,on){
+  // わくわくしないを選んだところは、見出しだけ残して、あとはぼかして読めなくする（inertで選択・検索・読み上げもできない）。
+  [].forEach.call(el.children,function(c){
+    if(c.classList.contains('rescue'))return;
+    var head=c.matches('h3,.name')||(el.tagName==='LI'&&c.tagName==='B');
+    if(head)return;
+    if(c.querySelector('h3,.name')){veil(c,on);return}
+    c.classList.toggle('bz',on);if(on)c.setAttribute('inert','');else c.removeAttribute('inert');
+  });
+}
+function clearResult(){
+  done=false;var bn=$('rsBanner');if(bn)bn.hidden=true;
+  [].forEach.call(document.querySelectorAll('#list .dim'),function(el){veil(el,false)});
+  [].forEach.call(document.querySelectorAll('#list .rescue'),function(r){r.remove()});
+  [].forEach.call(document.querySelectorAll('#list .dim'),function(el){el.classList.remove('dim')});
+}
+function showResult(n){
+  // 結果は「快適に読みたい人向け」の一覧と同じ見た目で。わくわくしないを選んだところは灰色にして、「やっぱり気になる」で戻せる。
+  clearResult();done=true;wk=n;setCount();$('rsBanner').hidden=false;
+  [].forEach.call(document.querySelectorAll('#list details.acc'),function(d){d.open=true});
+  D.forEach(function(d,i){
+    if(res[i]!=='n'||!d.key)return;
+    var el=document.querySelector('#list [data-k="'+d.key+'"]');if(!el)return;
+    el.classList.add('dim');veil(el,true);
+    var b=document.createElement('button');b.type='button';b.className='rescue';b.textContent='やっぱり気になる';
+    b.onclick=function(){if(b.classList.contains('ok'))return;b.textContent='良い言い訳ですね。';b.classList.add('ok');el.classList.remove('dim');veil(el,false);wk++;setCount();
+      setTimeout(function(){b.classList.add('bye');setTimeout(function(){b.remove()},500)},1500)};
+    el.insertBefore(b,el.firstChild);
+  });
+  mode('list');
 }
 function bind(a){
   var pid=null,sx=0,sy=0,dx=0,dy=0,t0=0,drag=false;
@@ -501,32 +674,64 @@ function bind(a){
     var v=Math.abs(dx)/Math.max(1,Date.now()-t0);
     if(!cancel&&drag&&(Math.abs(dx)>90||(v>.5&&Math.abs(dx)>30))){decide(dx>0);return}
     a.style.transform='';
-    if(!cancel&&!drag&&Math.abs(dx)<8&&Math.abs(dy)<8&&!e.target.closest('a'))a.classList.toggle('flip');
   }
   a.addEventListener('pointerup',function(e){end(e,false)});
   a.addEventListener('pointercancel',function(e){end(e,true)});
 }
 function mode(m,id){
+  if(m!=='list'&&done){restart()}
   body.classList.toggle('mode-list',m==='list');body.classList.toggle('mode-deck',m!=='list');
   try{history.replaceState(null,'',m==='list'?'#'+(id||'list'):location.pathname+location.search)}catch(_){}
-  if(m==='list'){var el=id&&$(id);if(el)el.scrollIntoView();else window.scrollTo(0,0)}
+  if(m==='list'){fitAll($('list'));var el=id&&$(id);if(el)el.scrollIntoView();else window.scrollTo(0,0)}
 }
 $('btnYes').onclick=function(){decide(true)};
 $('btnNo').onclick=function(){decide(false)};
 $('toList').onclick=function(){mode('list')};
 $('toDeck').onclick=function(){mode('deck')};
-$('dkLogo').onclick=function(e){e.preventDefault();res={};nNo=nYes=0;start(D.map(function(_,i){return i}))};
+function restart(){clearResult();res={};nNo=nYes=0;start(D.map(function(_,i){return i}))}
+$('dkLogo').onclick=function(e){e.preventDefault();restart()};
+$('btnReset').onclick=restart;
+$('btnUndo').onclick=undo;
+stage.addEventListener('click',function(e){if(e.target.id==='rsReset')restart()});
 document.addEventListener('keydown',function(e){
   if(deadF||!body.classList.contains('mode-deck')||e.metaKey||e.ctrlKey||e.altKey)return;
   var t=e.target.tagName;
-  if(e.key==='ArrowRight'){decide(true);e.preventDefault()}
+  if(e.key==='Backspace'&&t!=='INPUT'){undo();e.preventDefault()}
+  else if(e.key==='ArrowRight'){decide(true);e.preventDefault()}
   else if(e.key==='ArrowLeft'){decide(false);e.preventDefault()}
-  else if((e.key===' '||e.key==='Enter')&&t!=='BUTTON'&&t!=='A'&&els[0]){els[0].classList.toggle('flip');e.preventDefault()}
 });
 window.addEventListener('hashchange',function(){
   var h=location.hash.slice(1);if(!deadF&&h&&body.classList.contains('mode-deck'))mode('list',h);
 });
 start(D.map(function(_,i){return i}));
+(function(){
+  // お祈りのあとにまた来た人へ。小さな「いいわけして解除依頼」→ 会話でお問い合わせフォームに送る（届いたら ?unlock のリンクを返せば解除）。
+  var o=$('uqOpen'),box=$('uq'),log=$('uqLog'),f=$('uqF'),inp=$('uqIn');if(!o)return;
+  var POST='https://docs.google.com/forms/d/e/1FAIpQLSdRgX-u-eE5KU1qkhRmx0d37y7mv2VDnHoKipM0QugViYm18A/formResponse',
+      VIEW='https://docs.google.com/forms/d/e/1FAIpQLSdRgX-u-eE5KU1qkhRmx0d37y7mv2VDnHoKipM0QugViYm18A/viewform';
+  var step=0,ans={};
+  var Q=[['良い言い訳を、どうぞ。','言い訳'],['メールアドレスを、どうぞ。','メールアドレス']];
+  function say(t,who){var p=document.createElement('p');p.className=who||'b';p.textContent=t;log.appendChild(p);log.scrollTop=log.scrollHeight;return p}
+  function ask(){say(Q[step][0]);inp.placeholder=Q[step][1];inp.type=step===1?'email':'text';inp.value='';inp.focus()}
+  o.onclick=function(){var r=document.documentElement;if(!box.hidden){box.hidden=true;r.classList.remove('uq-on');return}box.hidden=false;r.classList.add('uq-on');if(!log.childNodes.length)ask();else inp.focus()};
+  f.onsubmit=function(e){
+    e.preventDefault();var v=inp.value.trim();if(!v)return;
+    if(step===1&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){say(v,'u');say('メールアドレスの形で、もう一度。');inp.value='';return}
+    say(v,'u');ans[step]=v;step++;
+    if(step===1){setTimeout(function(){say('なるほど、それはいいわけですね。');setTimeout(ask,700)},350);return}
+    if(step<Q.length){setTimeout(ask,350);return}
+    f.hidden=true;
+    var fd=new FormData();
+    fd.append('entry.669714716','（解除依頼）');fd.append('entry.1643920502',ans[1]);
+    fd.append('entry.1922621229','そのほか');fd.append('entry.698181382','【解除依頼】'+ans[0]);
+    fetch(POST,{method:'POST',mode:'no-cors',body:fd}).then(function(){setTimeout(function(){say('解除まで今しばらくお待ちください。')},400)})
+      .catch(function(){var p=say('送れませんでした。こちらからどうぞ。');var a=document.createElement('a');a.href=VIEW;a.target='_blank';a.rel='noopener';a.textContent=' お問い合わせフォーム →';p.appendChild(a)});
+  };
+})();
+fitAll();
+[].forEach.call(document.querySelectorAll('#list details'),function(d){d.addEventListener('toggle',function(){fitAll(d)})});
+var rT;window.addEventListener('resize',function(){clearTimeout(rT);rT=setTimeout(function(){fitAll()},120)});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){fitAll()});
 })();
 </script>
 </body>
